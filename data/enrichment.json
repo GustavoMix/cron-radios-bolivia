@@ -122,23 +122,6 @@
   "ok": true,
   "website": "https://www.radioaymara.com/"
  },
- "2e0080ef-dd8b-481b-a7f7-9bba15b6a59d": {
-  "checked": 1794415587,
-  "color": "#fdc42d",
-  "cover_url": "",
-  "description": "La primera transmisión partidaria en el país. Con el relato de Marcelo De la Cruz y un grupo de periodistas",
-  "links": {
-   "facebook": "https://www.facebook.com/elderribador.bolivia",
-   "instagram": "https://instagram.com/el.derribador",
-   "tiktok": "https://www.tiktok.com/@el.derribador",
-   "twitter": "https://twitter.com/ElDerribador",
-   "whatsapp": "https://wa.me/77773723",
-   "youtube": "https://www.youtube.com/@ElDerribadorBolivia"
-  },
-  "logo_url": "https://elderribadorradio.disweb.top/icons/icon-180.png",
-  "ok": true,
-  "website": "https://elderribadorradio.disweb.top/"
- },
  "31cd1741-fc0d-40a2-8f3a-5af71801dfc7": {
   "checked": 1794413659,
   "color": "",
@@ -460,20 +443,6 @@
   "logo_url": "",
   "ok": true,
   "website": "https://bo.radiodisney.com/"
- },
- "958dcc6f-9d6e-466b-b967-5a8f15beaeb0": {
-  "checked": 1794413666,
-  "color": "",
-  "cover_url": "",
-  "description": "Escucha Radio Horizontes FM 91.3 y AM 1440 en vivo. Mira Horizontes TV, consulta el clima de Sucre y mantente conectado. La radio de los artistas.",
-  "links": {
-   "facebook": "https://www.facebook.com/RadioTvHorizontesSucre",
-   "whatsapp": "https://wa.me/59172886676",
-   "youtube": "https://www.youtube.com/@horizontessucre"
-  },
-  "logo_url": "https://cdn-profiles.tunein.com/s303807/images/logod.jpg",
-  "ok": true,
-  "website": "https://www.horizontes.com.bo/"
  },
  "961e4d72-0601-11e8-ae97-52543be04c81": {
   "checked": 1794415586,
@@ -864,16 +833,6 @@
   "ok": true,
   "website": "https://energy.boliviasitios.com"
  },
- "rg-FxfZVibj": {
-  "checked": 1794576762,
-  "color": "",
-  "cover_url": "",
-  "description": "Radio paceña decidida a emitir musica las 24 horas del dia, con 30 años de experiencia somos tu mejor compañía, transmitimos tu sentir y te ayudamos a alegrar tu dia a dia.",
-  "links": {},
-  "logo_url": "https://ciudad91.net/logo192.png",
-  "ok": true,
-  "website": "https://ciudad91.net"
- },
  "rg-GcUE049D": {
   "checked": 1794415609,
   "color": "",
@@ -1085,23 +1044,8 @@
   "checked": 1795099815,
   "ok": false
  },
- "rg-SW-CmQnN": {
-  "checked": 1795268951,
-  "color": "",
-  "cover_url": "",
-  "description": "Conéctate a nuestra señal y escucha la voz de nuestras comunidades.",
-  "links": {
-   "facebook": "https://www.facebook.com/RadioCepra/",
-   "tiktok": "https://www.tiktok.com/@cepra_bolivia",
-   "whatsapp": "https://wa.me/59172241321",
-   "youtube": "https://www.youtube.com/@cepra6714"
-  },
-  "logo_url": "",
-  "ok": true,
-  "website": "https://ceprabolivia.org/radio"
- },
  "rg-T5ZYOo18": {
-  "checked": 1794747842,
+  "checked": 1795354957,
   "ok": false
  },
  "rg-UPDcqbfN": {
@@ -1169,6 +1113,16 @@
   "logo_url": "",
   "ok": true,
   "website": "https://radioatipiri.com"
+ },
+ "rg-YeLrKnN_": {
+  "checked": 1795354957,
+  "color": "",
+  "cover_url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/HmlSqNM8f6W1YCSA/logo-ciudad-radio-2024-xMd1jpY4A4mExjTz.png",
+  "description": "",
+  "links": {},
+  "logo_url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=180,h=180,fit=crop,f=png/HmlSqNM8f6W1YCSA/logo-ciudad-radio-2024-xMd1jpY4A4mExjTz.png",
+  "ok": true,
+  "website": "https://ciudadradiobolivia.com"
  },
  "rg-YfFcwOfd": {
   "checked": 1795185049,
@@ -1415,20 +1369,6 @@
   "logo_url": "https://xn--redchuquisaquea-crb.com/wp-content/uploads/2025/05/cropped-logo-con-transparencia-solo-1-180x180.png",
   "ok": true,
   "website": "https://xn--redchuquisaquea-crb.com"
- },
- "rg-qkVOg76J": {
-  "checked": 1795012973,
-  "color": "",
-  "cover_url": "https://radiocamargo.com.bo/archivos/2016/03/camargo-13.jpg",
-  "description": "Radio CamargoAportando a la comunicación ,cultura , costumbres , folklore y el desarrollo de CamargoGente de la RadioMunicipio de CamargoAportando a la",
-  "links": {
-   "facebook": "https://www.facebook.com/radiocamargo.cintibolivia/",
-   "twitter": "https://twitter.com/radiocamargobo",
-   "youtube": "https://www.youtube.com/user/RadioCamargo"
-  },
-  "logo_url": "",
-  "ok": true,
-  "website": "https://radiocamargo.com.bo"
  },
  "rg-rM06pIMf": {
   "checked": 1795099815,
