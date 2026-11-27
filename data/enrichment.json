@@ -691,8 +691,22 @@
   "website": "https://www.radioritmo98.com"
  },
  "rg-0bX-gJ61": {
-  "checked": 1795185049,
+  "checked": 1795794244,
   "ok": false
+ },
+ "rg-19j7szQa": {
+  "checked": 1795794244,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {
+   "facebook": "https://www.facebook.com/Radio-Integraci%C3%B3n-640-AM-524275041268579",
+   "twitter": "https://twitter.com/integracion640",
+   "youtube": "https://www.youtube.com/channel/UCTFFjnbcYyU0trRtDB7KBag"
+  },
+  "logo_url": "",
+  "ok": true,
+  "website": "https://www.radiointegracion.com"
  },
  "rg-2TggHcdB": {
   "checked": 1795708546,
@@ -899,16 +913,6 @@
   "logo_url": "https://zeno.fm/apple-touch-icon.png",
   "ok": true,
   "website": "https://zeno.fm/radio/bartolina-tv/"
- },
- "rg-LBfuSOOq": {
-  "checked": 1794576762,
-  "color": "",
-  "cover_url": "https://www.radioguadalupellallagua.com/assets/redes.png",
-  "description": "Las Mejores Radios del Momento",
-  "links": {},
-  "logo_url": "https://www.radioguadalupellallagua.com/assets/favicon.png",
-  "ok": true,
-  "website": "https://www.radioguadalupellallagua.com"
  },
  "rg-M10tiQe3": {
   "checked": 1795708546,
@@ -1193,6 +1197,16 @@
   "logo_url": "https://radiogigantecbba.com/wp-content/uploads/2022/06/cropped-logogiganteapp512-180x180.jpg",
   "ok": true,
   "website": "https://radiogigantecbba.com"
+ },
+ "rg-gNTIsMQV": {
+  "checked": 1795794244,
+  "color": "",
+  "cover_url": "https://image.jimcdn.com/app/cms/image/transf/dimension=2000x1500:format=jpg/path/sb220ff48f8d740e6/backgroundarea/ib29a3dc42009ce4a/version/1467927592/image.jpg",
+  "description": "Durante la última década, “Thriller” fue el disco más vendido de la historia. Luego del impactante fallecimiento de Michael Jackson en el año 2009, los ingresos del “Rey del Pop” ascendieron como la espuma, por lo que...",
+  "links": {},
+  "logo_url": "",
+  "ok": true,
+  "website": "https://oxigenofm.jimdofree.com"
  },
  "rg-gfWgP--x": {
   "checked": 1794415590,
