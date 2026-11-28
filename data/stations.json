@@ -22,7 +22,7 @@
   "language": "spanish",
   "codec": "MP3",
   "bitrate": 192,
-  "votes": 13408,
+  "votes": 13411,
   "rank": 1
  },
  {
@@ -45,7 +45,7 @@
   "language": "spanish",
   "codec": "MP3",
   "bitrate": 128,
-  "votes": 7483,
+  "votes": 7485,
   "rank": 2
  },
  {
@@ -68,7 +68,7 @@
   "language": "spanish",
   "codec": "MP3",
   "bitrate": 128,
-  "votes": 4971,
+  "votes": 4975,
   "rank": 3
  },
  {
@@ -117,7 +117,7 @@
   "language": "",
   "codec": "MP3",
   "bitrate": 128,
-  "votes": 2788,
+  "votes": 2790,
   "rank": 5
  },
  {
@@ -416,7 +416,7 @@
   "language": "spanish",
   "codec": "MP3",
   "bitrate": 128,
-  "votes": 538,
+  "votes": 539,
   "rank": 17
  },
  {
@@ -603,7 +603,7 @@
   "language": "español internacional",
   "codec": "MP3",
   "bitrate": 192,
-  "votes": 229,
+  "votes": 230,
   "rank": 24
  },
  {
@@ -681,7 +681,7 @@
   "language": "english,spanish",
   "codec": "MP3",
   "bitrate": 128,
-  "votes": 193,
+  "votes": 194,
   "rank": 27
  },
  {
@@ -1184,7 +1184,7 @@
   "language": "spanish",
   "codec": "MP3",
   "bitrate": 96,
-  "votes": 18,
+  "votes": 19,
   "rank": 47
  },
  {
@@ -1253,7 +1253,7 @@
   "language": "spanish",
   "codec": "MP3",
   "bitrate": 320,
-  "votes": 8,
+  "votes": 10,
   "rank": 50
  },
  {
@@ -2549,6 +2549,29 @@
   "rank": 102
  },
  {
+  "id": "rg-LBfuSOOq",
+  "name": "Radio Guadalupe FM 103.1",
+  "city": "Llallagua",
+  "department": "Potosí",
+  "genre": "Variada",
+  "frequency": "103.1 FM",
+  "stream_url": "https://live.turadiotv.com/9304/stream",
+  "secure": true,
+  "logo_url": "https://www.radioguadalupellallagua.com/assets/favicon.png",
+  "cover_url": "https://www.radioguadalupellallagua.com/assets/redes.png",
+  "color": "#2a9d8f",
+  "description": "Las Mejores Radios del Momento",
+  "is_featured": false,
+  "website": "https://www.radioguadalupellallagua.com",
+  "links": {},
+  "programs": [],
+  "language": "",
+  "codec": "",
+  "bitrate": 0,
+  "votes": 0,
+  "rank": 103
+ },
+ {
   "id": "rg-gfWgP--x",
   "name": "Radio Impacto Bolivia",
   "city": "La Paz",
@@ -2571,7 +2594,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 103
+  "rank": 104
  },
  {
   "id": "rg-19j7szQa",
@@ -2598,7 +2621,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 104
+  "rank": 105
  },
  {
   "id": "rg-zUVVsrF3",
@@ -2621,7 +2644,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 105
+  "rank": 106
  },
  {
   "id": "rg-2TggHcdB",
@@ -2644,7 +2667,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 106
+  "rank": 107
  },
  {
   "id": "rg-ENSKmxJr",
@@ -2669,7 +2692,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 107
+  "rank": 108
  },
  {
   "id": "rg-T5ZYOo18",
@@ -2692,7 +2715,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 108
+  "rank": 109
  },
  {
   "id": "rg-f-ZFTFhW",
@@ -2719,7 +2742,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 109
+  "rank": 110
  },
  {
   "id": "rg-UPDcqbfN",
@@ -2745,7 +2768,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 110
+  "rank": 111
  },
  {
   "id": "rg-UvMr63ab",
@@ -2772,7 +2795,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 111
+  "rank": 112
  },
  {
   "id": "rg-4-iYUuET",
@@ -2799,7 +2822,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 112
+  "rank": 113
  },
  {
   "id": "rg-ew7wWBdd",
@@ -2826,7 +2849,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 113
+  "rank": 114
  },
  {
   "id": "rg-UjdPar2V",
@@ -2854,7 +2877,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 114
+  "rank": 115
  },
  {
   "id": "rg-NUFBKNx0",
@@ -2880,7 +2903,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 115
+  "rank": 116
  },
  {
   "id": "rg-SCJ631ll",
@@ -2903,7 +2926,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 116
+  "rank": 117
  },
  {
   "id": "rg-0aEyUiKp",
@@ -2929,7 +2952,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 117
+  "rank": 118
  },
  {
   "id": "rg-Mjcxav5K",
@@ -2958,7 +2981,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 118
+  "rank": 119
  },
  {
   "id": "rg-M10tiQe3",
@@ -2981,7 +3004,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 119
+  "rank": 120
  },
  {
   "id": "rg-wumDfw2p",
@@ -3004,7 +3027,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 120
+  "rank": 121
  },
  {
   "id": "rg-I89GGWEX",
@@ -3027,7 +3050,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 121
+  "rank": 122
  },
  {
   "id": "rg-0bX-gJ61",
@@ -3050,7 +3073,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 122
+  "rank": 123
  },
  {
   "id": "rg-UWTtw0W5",
@@ -3077,7 +3100,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 123
+  "rank": 124
  },
  {
   "id": "rg-dDedyPE0",
@@ -3106,7 +3129,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 124
+  "rank": 125
  },
  {
   "id": "rg-buCRjEcK",
@@ -3133,7 +3156,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 125
+  "rank": 126
  },
  {
   "id": "rg-JvwmsjsC",
@@ -3156,7 +3179,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 126
+  "rank": 127
  },
  {
   "id": "rg-mNsHi7dI",
@@ -3179,7 +3202,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 127
+  "rank": 128
  },
  {
   "id": "rg-pk29fLnA",
@@ -3208,7 +3231,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 128
+  "rank": 129
  },
  {
   "id": "rg-tpsaiXUv",
@@ -3235,7 +3258,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 129
+  "rank": 130
  },
  {
   "id": "rg-NKH5TRjS",
@@ -3260,7 +3283,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 130
+  "rank": 131
  },
  {
   "id": "rg-p2OIroTw",
@@ -3283,7 +3306,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 131
+  "rank": 132
  },
  {
   "id": "rg-mTvfeeYk",
@@ -3313,6 +3336,6 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 132
+  "rank": 133
  }
 ]

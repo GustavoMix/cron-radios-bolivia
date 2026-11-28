@@ -914,6 +914,16 @@
   "ok": true,
   "website": "https://zeno.fm/radio/bartolina-tv/"
  },
+ "rg-LBfuSOOq": {
+  "checked": 1795876810,
+  "color": "",
+  "cover_url": "https://www.radioguadalupellallagua.com/assets/redes.png",
+  "description": "Las Mejores Radios del Momento",
+  "links": {},
+  "logo_url": "https://www.radioguadalupellallagua.com/assets/favicon.png",
+  "ok": true,
+  "website": "https://www.radioguadalupellallagua.com"
+ },
  "rg-M10tiQe3": {
   "checked": 1795708546,
   "ok": false
