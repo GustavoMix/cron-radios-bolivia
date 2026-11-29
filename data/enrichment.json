@@ -716,20 +716,6 @@
   "checked": 1795708546,
   "ok": false
  },
- "rg-4-iYUuET": {
-  "checked": 1794415591,
-  "color": "",
-  "cover_url": "",
-  "description": "",
-  "links": {
-   "facebook": "https://www.facebook.com/radiomundialbolivia",
-   "instagram": "https://www.instagram.com/radiomundial_bo/",
-   "whatsapp": "https://wa.me/59175440823"
-  },
-  "logo_url": "https://mundial.fm/wp-content/uploads/2026/09/cropped-site-icon-180x180.png",
-  "ok": true,
-  "website": "https://mundial.fm/"
- },
  "rg-4j0VOJK6": {
   "checked": 1795708546,
   "ok": false
@@ -832,6 +818,16 @@
   "logo_url": "",
   "ok": true,
   "website": "https://energy.boliviasitios.com"
+ },
+ "rg-FxfZVibj": {
+  "checked": 1795963228,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {},
+  "logo_url": "",
+  "ok": true,
+  "website": "https://ciudad91.net"
  },
  "rg-GcUE049D": {
   "checked": 1794415609,
@@ -1045,21 +1041,8 @@
   "ok": false
  },
  "rg-T5ZYOo18": {
-  "checked": 1795354957,
+  "checked": 1795963228,
   "ok": false
- },
- "rg-UPDcqbfN": {
-  "checked": 1794415591,
-  "color": "",
-  "cover_url": "",
-  "description": "",
-  "links": {
-   "instagram": "https://www.instagram.com/radiomonumental",
-   "youtube": "https://youtube.com/@monumentalfm"
-  },
-  "logo_url": "https://monumental.fm/wp-content/uploads/2026/06/cropped-favicon_monumental-180x180.png",
-  "ok": true,
-  "website": "https://monumental.fm/"
  },
  "rg-UWTtw0W5": {
   "checked": 1795623676,
@@ -1090,20 +1073,6 @@
   "ok": true,
   "website": "https://ondatarijaradio.com/"
  },
- "rg-UvMr63ab": {
-  "checked": 1794415610,
-  "color": "",
-  "cover_url": "",
-  "description": "",
-  "links": {
-   "facebook": "https://www.facebook.com/radiomundialbolivia",
-   "instagram": "https://www.instagram.com/radiomundial_bo/",
-   "whatsapp": "https://wa.me/59175440823"
-  },
-  "logo_url": "https://mundial.fm/wp-content/uploads/2026/09/cropped-site-icon-180x180.png",
-  "ok": true,
-  "website": "https://mundial.fm/"
- },
  "rg-Uvz0Cr_q": {
   "checked": 1795099816,
   "color": "",
@@ -1113,16 +1082,6 @@
   "logo_url": "",
   "ok": true,
   "website": "https://radioatipiri.com"
- },
- "rg-YeLrKnN_": {
-  "checked": 1795623676,
-  "color": "",
-  "cover_url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/HmlSqNM8f6W1YCSA/logo-ciudad-radio-2024-xMd1jpY4A4mExjTz.png",
-  "description": "",
-  "links": {},
-  "logo_url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=180,h=180,fit=crop,f=png/HmlSqNM8f6W1YCSA/logo-ciudad-radio-2024-xMd1jpY4A4mExjTz.png",
-  "ok": true,
-  "website": "https://ciudadradiobolivia.com"
  },
  "rg-YfFcwOfd": {
   "checked": 1795185049,
@@ -1167,6 +1126,16 @@
  "rg-e0blGU5L": {
   "checked": 1795708546,
   "ok": false
+ },
+ "rg-eLOFCHA1": {
+  "checked": 1795963228,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {},
+  "logo_url": "https://radioguadalquivir.com.bo/wp-content/uploads/2025/04/cropped-435977574_993620996096896_6940715237738206926_n-1-1-180x180.png",
+  "ok": true,
+  "website": "https://radioguadalquivir.com.bo/"
  },
  "rg-ew7wWBdd": {
   "checked": 1794415604,
@@ -1357,6 +1326,16 @@
   "logo_url": "https://xn--redchuquisaquea-crb.com/wp-content/uploads/2025/05/cropped-logo-con-transparencia-solo-1-180x180.png",
   "ok": true,
   "website": "https://xn--redchuquisaquea-crb.com"
+ },
+ "rg-qkVOg76J": {
+  "checked": 1795963228,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {},
+  "logo_url": "",
+  "ok": true,
+  "website": "https://radiocamargo.com.bo"
  },
  "rg-rM06pIMf": {
   "checked": 1795538321,
