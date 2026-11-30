@@ -22,7 +22,7 @@
   "language": "spanish",
   "codec": "MP3",
   "bitrate": 192,
-  "votes": 13416,
+  "votes": 13423,
   "rank": 1
  },
  {
@@ -45,7 +45,7 @@
   "language": "spanish",
   "codec": "MP3",
   "bitrate": 128,
-  "votes": 7491,
+  "votes": 7492,
   "rank": 2
  },
  {
@@ -68,7 +68,7 @@
   "language": "spanish",
   "codec": "MP3",
   "bitrate": 128,
-  "votes": 4977,
+  "votes": 4982,
   "rank": 3
  },
  {
@@ -91,7 +91,7 @@
   "language": "spanish",
   "codec": "AAC+",
   "bitrate": 128,
-  "votes": 4629,
+  "votes": 4630,
   "rank": 4
  },
  {
@@ -117,7 +117,7 @@
   "language": "",
   "codec": "MP3",
   "bitrate": 128,
-  "votes": 2792,
+  "votes": 2796,
   "rank": 5
  },
  {
@@ -140,7 +140,7 @@
   "language": "spanish",
   "codec": "AAC+",
   "bitrate": 36,
-  "votes": 2502,
+  "votes": 2503,
   "rank": 6
  },
  {
@@ -232,7 +232,7 @@
   "language": "spanish",
   "codec": "MP3",
   "bitrate": 96,
-  "votes": 1718,
+  "votes": 1719,
   "rank": 10
  },
  {
@@ -363,7 +363,7 @@
   "language": "",
   "codec": "AAC",
   "bitrate": 96,
-  "votes": 963,
+  "votes": 966,
   "rank": 15
  },
  {
@@ -416,7 +416,7 @@
   "language": "spanish",
   "codec": "MP3",
   "bitrate": 128,
-  "votes": 539,
+  "votes": 540,
   "rank": 17
  },
  {
@@ -441,7 +441,7 @@
   "language": "quechua,spanish",
   "codec": "AAC",
   "bitrate": 48,
-  "votes": 489,
+  "votes": 490,
   "rank": 18
  },
  {
@@ -492,7 +492,7 @@
   "language": "",
   "codec": "AAC+",
   "bitrate": 128,
-  "votes": 376,
+  "votes": 377,
   "rank": 20
  },
  {
@@ -603,7 +603,7 @@
   "language": "español internacional",
   "codec": "MP3",
   "bitrate": 192,
-  "votes": 231,
+  "votes": 232,
   "rank": 24
  },
  {
@@ -709,7 +709,7 @@
   "language": "",
   "codec": "AAC+",
   "bitrate": 128,
-  "votes": 152,
+  "votes": 153,
   "rank": 28
  },
  {
@@ -830,7 +830,7 @@
   "language": "castellano. español",
   "codec": "MP3",
   "bitrate": 128,
-  "votes": 99,
+  "votes": 100,
   "rank": 33
  },
  {
@@ -948,7 +948,7 @@
   "language": "español - latinoamerica",
   "codec": "AAC",
   "bitrate": 96,
-  "votes": 61,
+  "votes": 62,
   "rank": 38
  },
  {
@@ -1135,6 +1135,31 @@
   "rank": 45
  },
  {
+  "id": "cb1fb8a2-99eb-457a-9628-04f7cba06958",
+  "name": "Radio Fides La Paz",
+  "city": "La Paz",
+  "department": "La Paz",
+  "genre": "Música y noticias",
+  "frequency": "",
+  "stream_url": "https://usa13.fastcast4u.com/proxy/fideslapaz?mp=/1",
+  "secure": true,
+  "logo_url": "https://cdn-profiles.tunein.com/s13712/images/logog.png?t=154460",
+  "cover_url": "",
+  "color": "#3a86ff",
+  "description": "",
+  "is_featured": false,
+  "website": "https://www.radiofides.com/radio-online",
+  "links": {
+   "facebook": "https://www.facebook.com/RadioFidesBolivia/live/"
+  },
+  "programs": [],
+  "language": "spanish",
+  "codec": "MP3",
+  "bitrate": 96,
+  "votes": 20,
+  "rank": 46
+ },
+ {
   "id": "5ea203cb-9213-44e3-b918-712b7736157e",
   "name": "Stereo 97",
   "city": "La Paz (Nuestra Señora de La Paz)",
@@ -1160,31 +1185,6 @@
   "codec": "AAC+",
   "bitrate": 128,
   "votes": 20,
-  "rank": 46
- },
- {
-  "id": "cb1fb8a2-99eb-457a-9628-04f7cba06958",
-  "name": "Radio Fides La Paz",
-  "city": "La Paz",
-  "department": "La Paz",
-  "genre": "Música y noticias",
-  "frequency": "",
-  "stream_url": "https://usa13.fastcast4u.com/proxy/fideslapaz?mp=/1",
-  "secure": true,
-  "logo_url": "https://cdn-profiles.tunein.com/s13712/images/logog.png?t=154460",
-  "cover_url": "",
-  "color": "#3a86ff",
-  "description": "",
-  "is_featured": false,
-  "website": "https://www.radiofides.com/radio-online",
-  "links": {
-   "facebook": "https://www.facebook.com/RadioFidesBolivia/live/"
-  },
-  "programs": [],
-  "language": "spanish",
-  "codec": "MP3",
-  "bitrate": 96,
-  "votes": 19,
   "rank": 47
  },
  {
@@ -1207,7 +1207,7 @@
   "language": "",
   "codec": "AAC",
   "bitrate": 96,
-  "votes": 12,
+  "votes": 14,
   "rank": 48
  },
  {
@@ -1230,7 +1230,7 @@
   "language": "spanish",
   "codec": "MP3",
   "bitrate": 320,
-  "votes": 11,
+  "votes": 12,
   "rank": 49
  },
  {
@@ -1253,7 +1253,7 @@
   "language": "español - latinoamerica",
   "codec": "MP3",
   "bitrate": 128,
-  "votes": 11,
+  "votes": 12,
   "rank": 50
  },
  {
@@ -1388,6 +1388,33 @@
   "rank": 55
  },
  {
+  "id": "4e818ca1-8d00-47ae-a91f-403680272341",
+  "name": "Radio Integracion",
+  "city": "El Alto",
+  "department": "La Paz",
+  "genre": "Variada",
+  "frequency": "",
+  "stream_url": "https://stream.nepsum.com/radiointegracion.mp3",
+  "secure": true,
+  "logo_url": "https://radioslatinas.com/uploads/mini/200/radoxo-bo/radio-integracion.webp",
+  "cover_url": "",
+  "color": "#d63384",
+  "description": "",
+  "is_featured": false,
+  "website": "https://www.radiointegracion.com/",
+  "links": {
+   "facebook": "https://www.facebook.com/Radio-Integraci%C3%B3n-640-AM-524275041268579",
+   "twitter": "https://twitter.com/integracion640",
+   "youtube": "https://www.youtube.com/channel/UCTFFjnbcYyU0trRtDB7KBag"
+  },
+  "programs": [],
+  "language": "español mexico",
+  "codec": "MP3",
+  "bitrate": 128,
+  "votes": 2,
+  "rank": 56
+ },
+ {
   "id": "c7a0ea30-245c-4369-9f40-ece49d0fd245",
   "name": "Radio Mega Rurrenabaque",
   "city": "Trinidad",
@@ -1408,7 +1435,7 @@
   "codec": "MP3",
   "bitrate": 112,
   "votes": 2,
-  "rank": 56
+  "rank": 57
  },
  {
   "id": "dc47a868-4b77-4045-99b1-74d0424df7f0",
@@ -1434,7 +1461,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 2,
-  "rank": 57
+  "rank": 58
  },
  {
   "id": "3d9747b6-16a4-4f46-bf12-eaa7928a7db3",
@@ -1457,7 +1484,7 @@
   "codec": "AAC",
   "bitrate": 2304,
   "votes": 2,
-  "rank": 58
+  "rank": 59
  },
  {
   "id": "5447f604-82e3-45d5-ba15-bc81b5e3ef17",
@@ -1479,33 +1506,6 @@
   "language": "spanish",
   "codec": "AAC+",
   "bitrate": 48,
-  "votes": 1,
-  "rank": 59
- },
- {
-  "id": "4e818ca1-8d00-47ae-a91f-403680272341",
-  "name": "Radio Integracion",
-  "city": "El Alto",
-  "department": "La Paz",
-  "genre": "Variada",
-  "frequency": "",
-  "stream_url": "https://stream.nepsum.com/radiointegracion.mp3",
-  "secure": true,
-  "logo_url": "https://radioslatinas.com/uploads/mini/200/radoxo-bo/radio-integracion.webp",
-  "cover_url": "",
-  "color": "#d63384",
-  "description": "",
-  "is_featured": false,
-  "website": "https://www.radiointegracion.com/",
-  "links": {
-   "facebook": "https://www.facebook.com/Radio-Integraci%C3%B3n-640-AM-524275041268579",
-   "twitter": "https://twitter.com/integracion640",
-   "youtube": "https://www.youtube.com/channel/UCTFFjnbcYyU0trRtDB7KBag"
-  },
-  "programs": [],
-  "language": "español mexico",
-  "codec": "MP3",
-  "bitrate": 128,
   "votes": 1,
   "rank": 60
  },
@@ -2220,29 +2220,6 @@
   "rank": 89
  },
  {
-  "id": "rg-qkVOg76J",
-  "name": "Radio Camargo 100.3 FM",
-  "city": "Camargo",
-  "department": "",
-  "genre": "Variada",
-  "frequency": "100.3 FM",
-  "stream_url": "https://stm27.xcast.com.br:10490/stream",
-  "secure": true,
-  "logo_url": "",
-  "cover_url": "",
-  "color": "#d63384",
-  "description": "",
-  "is_featured": false,
-  "website": "https://radiocamargo.com.bo",
-  "links": {},
-  "programs": [],
-  "language": "",
-  "codec": "",
-  "bitrate": 0,
-  "votes": 0,
-  "rank": 90
- },
- {
   "id": "rg-5lrF1tlK",
   "name": "Radio Carigso",
   "city": "Santa Cruz de la Sierra",
@@ -2265,7 +2242,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 91
+  "rank": 90
  },
  {
   "id": "rg-91EvcAwS",
@@ -2294,7 +2271,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 92
+  "rank": 91
  },
  {
   "id": "rg-kK_RMFBs",
@@ -2317,7 +2294,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 93
+  "rank": 92
  },
  {
   "id": "rg-FxfZVibj",
@@ -2340,7 +2317,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 94
+  "rank": 93
  },
  {
   "id": "rg-ucWQXUyH",
@@ -2363,7 +2340,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 95
+  "rank": 94
  },
  {
   "id": "rg-3GSJW7Gh",
@@ -2386,7 +2363,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 96
+  "rank": 95
  },
  {
   "id": "rg-iRPMuqCi",
@@ -2415,7 +2392,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 97
+  "rank": 96
  },
  {
   "id": "rg-zABCk1nd",
@@ -2441,7 +2418,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 98
+  "rank": 97
  },
  {
   "id": "rg-GcUE049D",
@@ -2464,7 +2441,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 99
+  "rank": 98
  },
  {
   "id": "rg-GpyRxhi9",
@@ -2492,7 +2469,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 100
+  "rank": 99
  },
  {
   "id": "rg-x3ffCyI2",
@@ -2515,7 +2492,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 101
+  "rank": 100
  },
  {
   "id": "rg-rM06pIMf",
@@ -2544,7 +2521,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 102
+  "rank": 101
  },
  {
   "id": "rg-fXrYn4KQ",
@@ -2569,30 +2546,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 103
- },
- {
-  "id": "rg-eLOFCHA1",
-  "name": "Radio Guadalquivir",
-  "city": "Tarija",
-  "department": "Tarija",
-  "genre": "Variada",
-  "frequency": "",
-  "stream_url": "https://web2.centaury.cl:19995/stream",
-  "secure": true,
-  "logo_url": "https://radioguadalquivir.com.bo/wp-content/uploads/2025/04/cropped-435977574_993620996096896_6940715237738206926_n-1-1-180x180.png",
-  "cover_url": "",
-  "color": "#ef476f",
-  "description": "",
-  "is_featured": false,
-  "website": "https://radioguadalquivir.com.bo/",
-  "links": {},
-  "programs": [],
-  "language": "",
-  "codec": "",
-  "bitrate": 0,
-  "votes": 0,
-  "rank": 104
+  "rank": 102
  },
  {
   "id": "rg-LBfuSOOq",
@@ -2615,7 +2569,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 105
+  "rank": 103
  },
  {
   "id": "rg-gfWgP--x",
@@ -2640,34 +2594,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 106
- },
- {
-  "id": "rg-19j7szQa",
-  "name": "Radio Integracion AM 640",
-  "city": "El Alto",
-  "department": "La Paz",
-  "genre": "Variada",
-  "frequency": "",
-  "stream_url": "http://stream.nepsum.com:9000/radiointegracion.mp3",
-  "secure": false,
-  "logo_url": "",
-  "cover_url": "",
-  "color": "#fb5607",
-  "description": "",
-  "is_featured": false,
-  "website": "https://www.radiointegracion.com",
-  "links": {
-   "facebook": "https://www.facebook.com/Radio-Integraci%C3%B3n-640-AM-524275041268579",
-   "twitter": "https://twitter.com/integracion640",
-   "youtube": "https://www.youtube.com/channel/UCTFFjnbcYyU0trRtDB7KBag"
-  },
-  "programs": [],
-  "language": "",
-  "codec": "",
-  "bitrate": 0,
-  "votes": 0,
-  "rank": 107
+  "rank": 104
  },
  {
   "id": "rg-zUVVsrF3",
@@ -2690,7 +2617,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 108
+  "rank": 105
  },
  {
   "id": "rg-2TggHcdB",
@@ -2713,7 +2640,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 109
+  "rank": 106
  },
  {
   "id": "rg-ENSKmxJr",
@@ -2738,7 +2665,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 110
+  "rank": 107
  },
  {
   "id": "rg-T5ZYOo18",
@@ -2761,7 +2688,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 111
+  "rank": 108
  },
  {
   "id": "rg-f-ZFTFhW",
@@ -2782,6 +2709,86 @@
    "facebook": "https://www.facebook.com/radiomixshow931/",
    "instagram": "https://www.instagram.com/radiomixbolivia/",
    "twitter": "https://twitter.com/RMix931Bolivia?s=20&t=rUXQ6Q4U8kiMaD8ULhGGtA"
+  },
+  "programs": [],
+  "language": "",
+  "codec": "",
+  "bitrate": 0,
+  "votes": 0,
+  "rank": 109
+ },
+ {
+  "id": "rg-UPDcqbfN",
+  "name": "Radio Monumental FM 105.1",
+  "city": "La Paz",
+  "department": "La Paz",
+  "genre": "Variada",
+  "frequency": "105.1 FM",
+  "stream_url": "https://stm1.deportetotal.com.bo:7010/;",
+  "secure": true,
+  "logo_url": "https://monumental.fm/wp-content/uploads/2026/06/cropped-favicon_monumental-180x180.png",
+  "cover_url": "",
+  "color": "#e76f51",
+  "description": "",
+  "is_featured": false,
+  "website": "https://monumental.fm/",
+  "links": {
+   "youtube": "https://youtube.com/@monumentalfm",
+   "instagram": "https://www.instagram.com/radiomonumental"
+  },
+  "programs": [],
+  "language": "",
+  "codec": "",
+  "bitrate": 0,
+  "votes": 0,
+  "rank": 110
+ },
+ {
+  "id": "rg-UvMr63ab",
+  "name": "Radio Mundial Cochabamba 96.7 FM",
+  "city": "Cochabamba",
+  "department": "Cochabamba",
+  "genre": "Variada",
+  "frequency": "96.7 FM",
+  "stream_url": "https://stm1.deportetotal.com.bo:7008/;",
+  "secure": true,
+  "logo_url": "https://mundial.fm/wp-content/uploads/2026/09/cropped-site-icon-180x180.png",
+  "cover_url": "",
+  "color": "#06a77d",
+  "description": "",
+  "is_featured": false,
+  "website": "https://mundial.fm/",
+  "links": {
+   "facebook": "https://www.facebook.com/radiomundialbolivia",
+   "instagram": "https://www.instagram.com/radiomundial_bo/",
+   "whatsapp": "https://wa.me/59175440823"
+  },
+  "programs": [],
+  "language": "",
+  "codec": "",
+  "bitrate": 0,
+  "votes": 0,
+  "rank": 111
+ },
+ {
+  "id": "rg-4-iYUuET",
+  "name": "Radio Mundial LPZ 97.9 FM",
+  "city": "La Paz",
+  "department": "La Paz",
+  "genre": "Variada",
+  "frequency": "97.9 FM",
+  "stream_url": "https://stm1.deportetotal.com.bo:7002/;",
+  "secure": true,
+  "logo_url": "https://mundial.fm/wp-content/uploads/2026/09/cropped-site-icon-180x180.png",
+  "cover_url": "",
+  "color": "#3a86ff",
+  "description": "",
+  "is_featured": false,
+  "website": "https://mundial.fm/",
+  "links": {
+   "facebook": "https://www.facebook.com/radiomundialbolivia",
+   "instagram": "https://www.instagram.com/radiomundial_bo/",
+   "whatsapp": "https://wa.me/59175440823"
   },
   "programs": [],
   "language": "",

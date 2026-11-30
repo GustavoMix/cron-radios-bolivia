@@ -694,20 +694,6 @@
   "checked": 1795794244,
   "ok": false
  },
- "rg-19j7szQa": {
-  "checked": 1795794244,
-  "color": "",
-  "cover_url": "",
-  "description": "",
-  "links": {
-   "facebook": "https://www.facebook.com/Radio-Integraci%C3%B3n-640-AM-524275041268579",
-   "twitter": "https://twitter.com/integracion640",
-   "youtube": "https://www.youtube.com/channel/UCTFFjnbcYyU0trRtDB7KBag"
-  },
-  "logo_url": "",
-  "ok": true,
-  "website": "https://www.radiointegracion.com"
- },
  "rg-2TggHcdB": {
   "checked": 1795708546,
   "ok": false
@@ -715,6 +701,20 @@
  "rg-3GSJW7Gh": {
   "checked": 1795708546,
   "ok": false
+ },
+ "rg-4-iYUuET": {
+  "checked": 1796060318,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {
+   "facebook": "https://www.facebook.com/radiomundialbolivia",
+   "instagram": "https://www.instagram.com/radiomundial_bo/",
+   "whatsapp": "https://wa.me/59175440823"
+  },
+  "logo_url": "https://mundial.fm/wp-content/uploads/2026/09/cropped-site-icon-180x180.png",
+  "ok": true,
+  "website": "https://mundial.fm/"
  },
  "rg-4j0VOJK6": {
   "checked": 1795708546,
@@ -1044,6 +1044,19 @@
   "checked": 1795963228,
   "ok": false
  },
+ "rg-UPDcqbfN": {
+  "checked": 1796060318,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {
+   "instagram": "https://www.instagram.com/radiomonumental",
+   "youtube": "https://youtube.com/@monumentalfm"
+  },
+  "logo_url": "https://monumental.fm/wp-content/uploads/2026/06/cropped-favicon_monumental-180x180.png",
+  "ok": true,
+  "website": "https://monumental.fm/"
+ },
  "rg-UWTtw0W5": {
   "checked": 1795623676,
   "color": "",
@@ -1072,6 +1085,20 @@
   "logo_url": "",
   "ok": true,
   "website": "https://ondatarijaradio.com/"
+ },
+ "rg-UvMr63ab": {
+  "checked": 1796060318,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {
+   "facebook": "https://www.facebook.com/radiomundialbolivia",
+   "instagram": "https://www.instagram.com/radiomundial_bo/",
+   "whatsapp": "https://wa.me/59175440823"
+  },
+  "logo_url": "https://mundial.fm/wp-content/uploads/2026/09/cropped-site-icon-180x180.png",
+  "ok": true,
+  "website": "https://mundial.fm/"
  },
  "rg-Uvz0Cr_q": {
   "checked": 1795099816,
@@ -1126,16 +1153,6 @@
  "rg-e0blGU5L": {
   "checked": 1795708546,
   "ok": false
- },
- "rg-eLOFCHA1": {
-  "checked": 1795963228,
-  "color": "",
-  "cover_url": "",
-  "description": "",
-  "links": {},
-  "logo_url": "https://radioguadalquivir.com.bo/wp-content/uploads/2025/04/cropped-435977574_993620996096896_6940715237738206926_n-1-1-180x180.png",
-  "ok": true,
-  "website": "https://radioguadalquivir.com.bo/"
  },
  "rg-ew7wWBdd": {
   "checked": 1794415604,
@@ -1326,16 +1343,6 @@
   "logo_url": "https://xn--redchuquisaquea-crb.com/wp-content/uploads/2025/05/cropped-logo-con-transparencia-solo-1-180x180.png",
   "ok": true,
   "website": "https://xn--redchuquisaquea-crb.com"
- },
- "rg-qkVOg76J": {
-  "checked": 1795963228,
-  "color": "",
-  "cover_url": "",
-  "description": "",
-  "links": {},
-  "logo_url": "",
-  "ok": true,
-  "website": "https://radiocamargo.com.bo"
  },
  "rg-rM06pIMf": {
   "checked": 1795538321,
