@@ -21,7 +21,7 @@
   "ok": false
  },
  "0ade8f6a-7c48-4c82-8441-44297f396b9b": {
-  "checked": 1795708546,
+  "checked": 1796365781,
   "ok": false
  },
  "0b5f05a5-2ba4-4dd8-a605-c6fcb1851bb6": {
@@ -92,7 +92,7 @@
   "website": "https://cesarradio.realserver.es/login"
  },
  "1ce84a75-b227-4677-9756-5832b71ddd44": {
-  "checked": 1795708546,
+  "checked": 1796365781,
   "ok": false
  },
  "1e2dccde-5a8a-11e9-a622-52543be04c81": {
@@ -288,7 +288,7 @@
   "website": "https://radio.zetaxworld.xyz/"
  },
  "393427ab-ca2d-11e8-a54a-52543be04c81": {
-  "checked": 1795708546,
+  "checked": 1796365781,
   "ok": false
  },
  "397b6943-f2fb-43a5-89c5-ea58460ac9ca": {
@@ -420,7 +420,7 @@
   "website": "https://radiokollasuyo.bo/"
  },
  "5447f604-82e3-45d5-ba15-bc81b5e3ef17": {
-  "checked": 1795708546,
+  "checked": 1796365781,
   "ok": false
  },
  "5702c958-7e30-4b21-8467-2973927c4e00": {
@@ -614,7 +614,7 @@
   "ok": false
  },
  "7e3acae8-85da-4ae5-bb50-4008dc9bd8b8": {
-  "checked": 1795708546,
+  "checked": 1796365781,
   "ok": false
  },
  "7e9147d3-b3ae-49d2-8e22-402bd00e7e3f": {
@@ -622,11 +622,11 @@
   "ok": false
  },
  "8042b312-1b60-471b-bf6e-aabdbb4c2512": {
-  "checked": 1795708546,
+  "checked": 1796365781,
   "ok": false
  },
  "81d58170-2f06-47fb-be37-e6c638f09bdf": {
-  "checked": 1795708546,
+  "checked": 1796365781,
   "ok": false
  },
  "84ee924b-dde7-4842-afcf-6c4879d4af24": {
@@ -699,7 +699,7 @@
   "ok": false
  },
  "9bb0d97d-5dc8-4181-a1f0-d938f91a4e51": {
-  "checked": 1795708546,
+  "checked": 1796365781,
   "ok": false
  },
  "9d4985e1-0163-4339-9bc6-2ea2cacac5b5": {
@@ -898,7 +898,7 @@
   "ok": false
  },
  "d72a4f57-f55b-4856-bdd1-dea4836c6e1e": {
-  "checked": 1795708546,
+  "checked": 1796365781,
   "ok": false
  },
  "d89b1354-3ae1-4cfe-9a61-f5dcca80b8f6": {
@@ -917,7 +917,7 @@
   "website": "https://zeno.fm/"
  },
  "d8c798a1-0462-477c-bd3a-6012352d7185": {
-  "checked": 1795708546,
+  "checked": 1796365781,
   "ok": false
  },
  "dbf22f7d-360c-4fba-9fe7-58e395d1ec1f": {
@@ -1018,7 +1018,7 @@
   "website": "https://oxigenofm.jimdofree.com"
  },
  "e6c16e35-2ab3-4f75-a915-f3fcabaa6f68": {
-  "checked": 1795708546,
+  "checked": 1796365781,
   "ok": false
  },
  "e7aa33da-cb20-4f69-9099-f0dd3690cec4": {
@@ -1038,7 +1038,7 @@
   "ok": false
  },
  "e8e66954-c8c6-4463-9ea2-6731839ede70": {
-  "checked": 1795708546,
+  "checked": 1796365781,
   "ok": false
  },
  "eb954ea6-7c56-4890-90a9-702a962db7bf": {
@@ -1212,11 +1212,11 @@
   "website": "https://www.radiointegracion.com"
  },
  "rg-2TggHcdB": {
-  "checked": 1795708546,
+  "checked": 1796365781,
   "ok": false
  },
  "rg-3GSJW7Gh": {
-  "checked": 1795708546,
+  "checked": 1796365781,
   "ok": false
  },
  "rg-4-iYUuET": {
@@ -1234,7 +1234,7 @@
   "website": "https://mundial.fm/"
  },
  "rg-4j0VOJK6": {
-  "checked": 1795708546,
+  "checked": 1796365781,
   "ok": false
  },
  "rg-5OYFv9iK": {
@@ -1314,6 +1314,16 @@
   "ok": true,
   "website": "https://energy.boliviasitios.com"
  },
+ "rg-FxfZVibj": {
+  "checked": 1796365781,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {},
+  "logo_url": "",
+  "ok": true,
+  "website": "https://ciudad91.net"
+ },
  "rg-GcUE049D": {
   "checked": 1794415609,
   "color": "",
@@ -1335,8 +1345,16 @@
   "website": "https://www.audiokiss.com/"
  },
  "rg-I89GGWEX": {
-  "checked": 1795708546,
-  "ok": false
+  "checked": 1796365781,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {
+   "twitter": "https://x.com/RadioSplendid"
+  },
+  "logo_url": "https://radiosplendid.bo/wp-content/uploads/cropped-Favicon-Splendid-2025-180x180.png",
+  "ok": true,
+  "website": "https://radiosplendid.bo"
  },
  "rg-JDD4JiK2": {
   "checked": 1794415610,
@@ -1347,10 +1365,6 @@
   "logo_url": "",
   "ok": true,
   "website": "https://7voces.wixsite.com/radio-7-voces-plus"
- },
- "rg-JjdWc77c": {
-  "checked": 1796276867,
-  "ok": false
  },
  "rg-JvwmsjsC": {
   "checked": 1794415606,
@@ -1395,7 +1409,7 @@
   "website": "https://www.radioguadalupellallagua.com"
  },
  "rg-M10tiQe3": {
-  "checked": 1795708546,
+  "checked": 1796365781,
   "ok": false
  },
  "rg-Mjcxav5K": {
@@ -1550,16 +1564,6 @@
   "ok": true,
   "website": "https://radioatipiri.com"
  },
- "rg-YeLrKnN_": {
-  "checked": 1796171804,
-  "color": "",
-  "cover_url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/HmlSqNM8f6W1YCSA/logo-ciudad-radio-2024-xMd1jpY4A4mExjTz.png",
-  "description": "",
-  "links": {},
-  "logo_url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=180,h=180,fit=crop,f=png/HmlSqNM8f6W1YCSA/logo-ciudad-radio-2024-xMd1jpY4A4mExjTz.png",
-  "ok": true,
-  "website": "https://ciudadradiobolivia.com"
- },
  "rg-YfFcwOfd": {
   "checked": 1795185049,
   "color": "",
@@ -1601,8 +1605,18 @@
   "website": "https://rtmbolivia.org/"
  },
  "rg-e0blGU5L": {
-  "checked": 1795708546,
+  "checked": 1796365781,
   "ok": false
+ },
+ "rg-eLOFCHA1": {
+  "checked": 1796365781,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {},
+  "logo_url": "https://radioguadalquivir.com.bo/wp-content/uploads/2025/04/cropped-435977574_993620996096896_6940715237738206926_n-1-1-180x180.png",
+  "ok": true,
+  "website": "https://radioguadalquivir.com.bo/"
  },
  "rg-ew7wWBdd": {
   "checked": 1794415604,
@@ -1665,16 +1679,6 @@
   "logo_url": "https://www.radiocalienteoruro.com/assets/img/apple-touch-icon.png",
   "ok": true,
   "website": "https://www.radiocalienteoruro.com"
- },
- "rg-gpj57rZK": {
-  "checked": 1795623676,
-  "color": "",
-  "cover_url": "",
-  "description": "app indoamerica",
-  "links": {},
-  "logo_url": "https://www.indoamericalaradio.com/icon-192x192.png",
-  "ok": true,
-  "website": "https://www.indoamericalaradio.com"
  },
  "rg-hqmodV7S": {
   "checked": 1794415605,
@@ -1765,7 +1769,7 @@
   "website": "https://www.wkmradio.com/"
  },
  "rg-p2OIroTw": {
-  "checked": 1795708546,
+  "checked": 1796365781,
   "ok": false
  },
  "rg-pk29fLnA": {
@@ -1784,6 +1788,22 @@
   "ok": true,
   "website": "https://xn--redchuquisaquea-crb.com"
  },
+ "rg-rM06pIMf": {
+  "checked": 1796365781,
+  "color": "",
+  "cover_url": "",
+  "description": "Noticias de Bolivia y el mundo, análisis y transmisión en vivo de Radio Fides. Información confiable las 24 horas.",
+  "links": {
+   "facebook": "https://www.facebook.com/RadioFidesBolivia",
+   "instagram": "https://www.instagram.com/radiofidesbolivia",
+   "tiktok": "https://www.tiktok.com/@radiofidesboliviaoficial",
+   "twitter": "https://twitter.com/GrupoFides",
+   "youtube": "https://www.youtube.com/@RadioFidesdeBolivia"
+  },
+  "logo_url": "",
+  "ok": true,
+  "website": "https://radiofides.com/"
+ },
  "rg-wumDfw2p": {
   "checked": 1794576762,
   "color": "",
@@ -1795,7 +1815,7 @@
   "website": "https://www.radioshowbolivia.com"
  },
  "rg-x3ffCyI2": {
-  "checked": 1795708546,
+  "checked": 1796365781,
   "ok": false
  },
  "rg-yKNCVhBN": {
@@ -1834,7 +1854,7 @@
   "website": "https://aplp.org.bo/"
  },
  "rg-zUVVsrF3": {
-  "checked": 1795708546,
+  "checked": 1796365781,
   "ok": false
  }
 }
