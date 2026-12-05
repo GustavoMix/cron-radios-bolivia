@@ -1194,22 +1194,8 @@
   "website": "https://www.radioritmo98.com"
  },
  "rg-0bX-gJ61": {
-  "checked": 1795794244,
+  "checked": 1796482198,
   "ok": false
- },
- "rg-19j7szQa": {
-  "checked": 1796171804,
-  "color": "",
-  "cover_url": "",
-  "description": "",
-  "links": {
-   "facebook": "https://www.facebook.com/Radio-Integraci%C3%B3n-640-AM-524275041268579",
-   "twitter": "https://twitter.com/integracion640",
-   "youtube": "https://www.youtube.com/channel/UCTFFjnbcYyU0trRtDB7KBag"
-  },
-  "logo_url": "",
-  "ok": true,
-  "website": "https://www.radiointegracion.com"
  },
  "rg-2TggHcdB": {
   "checked": 1796365781,
@@ -1365,6 +1351,10 @@
   "logo_url": "",
   "ok": true,
   "website": "https://7voces.wixsite.com/radio-7-voces-plus"
+ },
+ "rg-JjdWc77c": {
+  "checked": 1796482198,
+  "ok": false
  },
  "rg-JvwmsjsC": {
   "checked": 1794415606,
@@ -1608,16 +1598,6 @@
   "checked": 1796365781,
   "ok": false
  },
- "rg-eLOFCHA1": {
-  "checked": 1796365781,
-  "color": "",
-  "cover_url": "",
-  "description": "",
-  "links": {},
-  "logo_url": "https://radioguadalquivir.com.bo/wp-content/uploads/2025/04/cropped-435977574_993620996096896_6940715237738206926_n-1-1-180x180.png",
-  "ok": true,
-  "website": "https://radioguadalquivir.com.bo/"
- },
  "rg-ew7wWBdd": {
   "checked": 1794415604,
   "color": "",
@@ -1669,16 +1649,6 @@
   "logo_url": "https://impactobolivia.com/wp-content/uploads/2023/05/impacto.png",
   "ok": true,
   "website": "https://impactobolivia.com"
- },
- "rg-glXH1Kya": {
-  "checked": 1794415600,
-  "color": "",
-  "cover_url": "",
-  "description": "Radio Caliente Oruro, Transmision en vivo desde Oruro, Bolivia. Para todo el mundo.",
-  "links": {},
-  "logo_url": "https://www.radiocalienteoruro.com/assets/img/apple-touch-icon.png",
-  "ok": true,
-  "website": "https://www.radiocalienteoruro.com"
  },
  "rg-hqmodV7S": {
   "checked": 1794415605,
