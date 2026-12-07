@@ -1250,18 +1250,6 @@
   "ok": true,
   "website": "https://radiocarigso.com"
  },
- "rg-8doiMc0X": {
-  "checked": 1794415588,
-  "color": "",
-  "cover_url": "https://radiodj1071.com/wp-content/uploads/2026/10/admin-ajax-3-1024x640.jpg",
-  "description": "Radio y TV online en vivo en Bolivia Punto TV. Disfruta música, información, entretenimiento y programación desde cualquier lugar.24/7",
-  "links": {
-   "whatsapp": "https://wa.me/"
-  },
-  "logo_url": "https://radiodj1071.com/wp-content/uploads/2026/10/cropped-logo-1-180x180.png",
-  "ok": true,
-  "website": "https://radiodj1071.com"
- },
  "rg-91EvcAwS": {
   "checked": 1794415607,
   "color": "#1556d8",
@@ -1299,16 +1287,6 @@
   "logo_url": "",
   "ok": true,
   "website": "https://energy.boliviasitios.com"
- },
- "rg-FxfZVibj": {
-  "checked": 1796365781,
-  "color": "",
-  "cover_url": "",
-  "description": "",
-  "links": {},
-  "logo_url": "",
-  "ok": true,
-  "website": "https://ciudad91.net"
  },
  "rg-GcUE049D": {
   "checked": 1794415609,
@@ -1553,6 +1531,16 @@
   "logo_url": "",
   "ok": true,
   "website": "https://radioatipiri.com"
+ },
+ "rg-YeLrKnN_": {
+  "checked": 1796665473,
+  "color": "",
+  "cover_url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/HmlSqNM8f6W1YCSA/logo-ciudad-radio-2024-xMd1jpY4A4mExjTz.png",
+  "description": "",
+  "links": {},
+  "logo_url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=180,h=180,fit=crop,f=png/HmlSqNM8f6W1YCSA/logo-ciudad-radio-2024-xMd1jpY4A4mExjTz.png",
+  "ok": true,
+  "website": "https://ciudadradiobolivia.com"
  },
  "rg-YfFcwOfd": {
   "checked": 1795185049,
