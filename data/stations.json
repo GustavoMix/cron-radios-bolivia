@@ -22,7 +22,7 @@
   "language": "spanish",
   "codec": "MP3",
   "bitrate": 192,
-  "votes": 13474,
+  "votes": 13478,
   "rank": 1
  },
  {
@@ -45,7 +45,7 @@
   "language": "spanish",
   "codec": "MP3",
   "bitrate": 128,
-  "votes": 7509,
+  "votes": 7511,
   "rank": 2
  },
  {
@@ -68,7 +68,7 @@
   "language": "spanish",
   "codec": "MP3",
   "bitrate": 128,
-  "votes": 5023,
+  "votes": 5025,
   "rank": 3
  },
  {
@@ -91,7 +91,7 @@
   "language": "spanish",
   "codec": "AAC+",
   "bitrate": 128,
-  "votes": 4640,
+  "votes": 4641,
   "rank": 4
  },
  {
@@ -140,7 +140,7 @@
   "language": "spanish",
   "codec": "AAC+",
   "bitrate": 36,
-  "votes": 2519,
+  "votes": 2521,
   "rank": 6
  },
  {
@@ -186,7 +186,7 @@
   "language": "spanish",
   "codec": "MP3",
   "bitrate": 128,
-  "votes": 1754,
+  "votes": 1756,
   "rank": 8
  },
  {
@@ -209,7 +209,7 @@
   "language": "",
   "codec": "AAC+",
   "bitrate": 64,
-  "votes": 1752,
+  "votes": 1753,
   "rank": 9
  },
  {
@@ -281,7 +281,7 @@
   "language": "",
   "codec": "AAC+",
   "bitrate": 64,
-  "votes": 1246,
+  "votes": 1247,
   "rank": 12
  },
  {
@@ -337,7 +337,7 @@
   "language": "aymara,spanish",
   "codec": "MP3",
   "bitrate": 128,
-  "votes": 1023,
+  "votes": 1024,
   "rank": 14
  },
  {
@@ -363,7 +363,7 @@
   "language": "",
   "codec": "AAC",
   "bitrate": 96,
-  "votes": 979,
+  "votes": 981,
   "rank": 15
  },
  {
@@ -416,7 +416,7 @@
   "language": "spanish",
   "codec": "MP3",
   "bitrate": 128,
-  "votes": 555,
+  "votes": 557,
   "rank": 17
  },
  {
@@ -603,7 +603,7 @@
   "language": "español internacional",
   "codec": "MP3",
   "bitrate": 192,
-  "votes": 235,
+  "votes": 236,
   "rank": 24
  },
  {
@@ -709,7 +709,7 @@
   "language": "",
   "codec": "AAC+",
   "bitrate": 128,
-  "votes": 156,
+  "votes": 158,
   "rank": 28
  },
  {
@@ -902,7 +902,7 @@
   "language": "",
   "codec": "AAC",
   "bitrate": 64,
-  "votes": 70,
+  "votes": 71,
   "rank": 36
  },
  {
@@ -948,7 +948,7 @@
   "language": "español - latinoamerica",
   "codec": "AAC",
   "bitrate": 128,
-  "votes": 63,
+  "votes": 64,
   "rank": 38
  },
  {
@@ -1072,7 +1072,7 @@
   "language": "spanish",
   "codec": "MP3",
   "bitrate": 96,
-  "votes": 30,
+  "votes": 31,
   "rank": 43
  },
  {
@@ -1129,7 +1129,7 @@
   "language": "spanish",
   "codec": "MP3",
   "bitrate": 128,
-  "votes": 21,
+  "votes": 22,
   "rank": 45
  },
  {
@@ -1161,6 +1161,29 @@
   "rank": 46
  },
  {
+  "id": "20c84d77-3097-4443-bad8-d81145d89068",
+  "name": "Atlántida FM 903",
+  "city": "Cochabamba",
+  "department": "Cochabamba",
+  "genre": "2000 la otra música",
+  "frequency": "",
+  "stream_url": "https://radio.atlantidafm903.com:8020/atlantida_radio.mp3",
+  "secure": true,
+  "logo_url": "https://atlantidafm903.com/logo-atlantida.png",
+  "cover_url": "",
+  "color": "#8338ec",
+  "description": "Atlántida Radio - La Otra Música. Desde Cochabamba, Bolivia.",
+  "is_featured": false,
+  "website": "https://atlantidafm903.com/",
+  "links": {},
+  "programs": [],
+  "language": "spanish",
+  "codec": "MP3",
+  "bitrate": 320,
+  "votes": 17,
+  "rank": 47
+ },
+ {
   "id": "2140295f-aa03-482f-8804-3148c890f746",
   "name": "Radio Sol Poder de Dios",
   "city": "La Paz",
@@ -1181,29 +1204,6 @@
   "codec": "AAC",
   "bitrate": 96,
   "votes": 17,
-  "rank": 47
- },
- {
-  "id": "20c84d77-3097-4443-bad8-d81145d89068",
-  "name": "Atlántida FM 903",
-  "city": "Cochabamba",
-  "department": "Cochabamba",
-  "genre": "2000 la otra música",
-  "frequency": "",
-  "stream_url": "https://radio.atlantidafm903.com:8020/atlantida_radio.mp3",
-  "secure": true,
-  "logo_url": "https://atlantidafm903.com/logo-atlantida.png",
-  "cover_url": "",
-  "color": "#8338ec",
-  "description": "Atlántida Radio - La Otra Música. Desde Cochabamba, Bolivia.",
-  "is_featured": false,
-  "website": "https://atlantidafm903.com/",
-  "links": {},
-  "programs": [],
-  "language": "spanish",
-  "codec": "MP3",
-  "bitrate": 320,
-  "votes": 16,
   "rank": 48
  },
  {
@@ -1252,7 +1252,7 @@
   "language": "español - latinoamerica,spanish",
   "codec": "MP3",
   "bitrate": 128,
-  "votes": 12,
+  "votes": 13,
   "rank": 50
  },
  {
@@ -1285,31 +1285,6 @@
   "rank": 51
  },
  {
-  "id": "de3c5d03-22fc-4e81-81ea-97b422791bee",
-  "name": "Animax Radio",
-  "city": "Potosí",
-  "department": "Potosí",
-  "genre": "Dance",
-  "frequency": "",
-  "stream_url": "https://sc.host-live.com:8150/stream",
-  "secure": true,
-  "logo_url": "https://www.animaxradio.com/favicon-32x32.png",
-  "cover_url": "",
-  "color": "#da532c",
-  "description": "Animax Radio online - Argentina",
-  "is_featured": false,
-  "website": "https://www.animaxradio.com/",
-  "links": {
-   "facebook": "https://www.facebook.com/animaxradio"
-  },
-  "programs": [],
-  "language": "spanish",
-  "codec": "AAC",
-  "bitrate": 128,
-  "votes": 6,
-  "rank": 52
- },
- {
   "id": "8b413e6a-64b9-46df-9361-49d32188d27b",
   "name": "Radio Pueblo 1280 AM",
   "city": "El Alto",
@@ -1333,6 +1308,31 @@
   "programs": [],
   "language": "español mexico",
   "codec": "MP3",
+  "bitrate": 128,
+  "votes": 7,
+  "rank": 52
+ },
+ {
+  "id": "de3c5d03-22fc-4e81-81ea-97b422791bee",
+  "name": "Animax Radio",
+  "city": "Potosí",
+  "department": "Potosí",
+  "genre": "Dance",
+  "frequency": "",
+  "stream_url": "https://sc.host-live.com:8150/stream",
+  "secure": true,
+  "logo_url": "https://www.animaxradio.com/favicon-32x32.png",
+  "cover_url": "",
+  "color": "#da532c",
+  "description": "Animax Radio online - Argentina",
+  "is_featured": false,
+  "website": "https://www.animaxradio.com/",
+  "links": {
+   "facebook": "https://www.facebook.com/animaxradio"
+  },
+  "programs": [],
+  "language": "spanish",
+  "codec": "AAC",
   "bitrate": 128,
   "votes": 6,
   "rank": 53
@@ -1387,29 +1387,6 @@
   "rank": 55
  },
  {
-  "id": "dc20a729-0237-41ce-888f-3472a0038b4e",
-  "name": "Radio Caliente",
-  "city": "Oruro",
-  "department": "Oruro",
-  "genre": "Bo",
-  "frequency": "97.3 FM",
-  "stream_url": "https://srvstream.elitteradio.com/caliente",
-  "secure": true,
-  "logo_url": "https://ui-avatars.com/api/?name=Radio+Caliente&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-  "cover_url": "",
-  "color": "#fb5607",
-  "description": "",
-  "is_featured": false,
-  "website": "https://srvstream.elitteradio.com/",
-  "links": {},
-  "programs": [],
-  "language": "spanish",
-  "codec": "AAC+",
-  "bitrate": 96,
-  "votes": 2,
-  "rank": 56
- },
- {
   "id": "a7616ac6-e2a6-40b2-bea0-461ee72fb369",
   "name": "Radio Erbol",
   "city": "La Paz",
@@ -1429,6 +1406,29 @@
   "language": "spanish",
   "codec": "MP3",
   "bitrate": 128,
+  "votes": 3,
+  "rank": 56
+ },
+ {
+  "id": "dc20a729-0237-41ce-888f-3472a0038b4e",
+  "name": "Radio Caliente",
+  "city": "Oruro",
+  "department": "Oruro",
+  "genre": "Bo",
+  "frequency": "97.3 FM",
+  "stream_url": "https://srvstream.elitteradio.com/caliente",
+  "secure": true,
+  "logo_url": "https://ui-avatars.com/api/?name=Radio+Caliente&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "cover_url": "",
+  "color": "#fb5607",
+  "description": "",
+  "is_featured": false,
+  "website": "https://srvstream.elitteradio.com/",
+  "links": {},
+  "programs": [],
+  "language": "spanish",
+  "codec": "AAC+",
+  "bitrate": 96,
   "votes": 2,
   "rank": 57
  },
@@ -3595,6 +3595,33 @@
   "rank": 148
  },
  {
+  "id": "rg-19j7szQa",
+  "name": "Radio Integracion AM 640",
+  "city": "El Alto",
+  "department": "La Paz",
+  "genre": "Variada",
+  "frequency": "",
+  "stream_url": "http://stream.nepsum.com:9000/radiointegracion.mp3",
+  "secure": false,
+  "logo_url": "",
+  "cover_url": "",
+  "color": "#fb5607",
+  "description": "",
+  "is_featured": false,
+  "website": "https://www.radiointegracion.com",
+  "links": {
+   "facebook": "https://www.facebook.com/Radio-Integraci%C3%B3n-640-AM-524275041268579",
+   "twitter": "https://twitter.com/integracion640",
+   "youtube": "https://www.youtube.com/channel/UCTFFjnbcYyU0trRtDB7KBag"
+  },
+  "programs": [],
+  "language": "",
+  "codec": "",
+  "bitrate": 0,
+  "votes": 0,
+  "rank": 149
+ },
+ {
   "id": "rg-zUVVsrF3",
   "name": "Radio Interactiva Bolivia FM",
   "city": "La Paz",
@@ -3615,7 +3642,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 149
+  "rank": 150
  },
  {
   "id": "rg-2TggHcdB",
@@ -3638,7 +3665,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 150
+  "rank": 151
  },
  {
   "id": "7e9147d3-b3ae-49d2-8e22-402bd00e7e3f",
@@ -3661,7 +3688,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 151
+  "rank": 152
  },
  {
   "id": "2f47acac-8a7c-49a6-8c3a-14f16bbfe951",
@@ -3684,7 +3711,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 152
+  "rank": 153
  },
  {
   "id": "220f2a3b-8bbf-4939-b9eb-9104258c4ad5",
@@ -3707,7 +3734,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 153
+  "rank": 154
  },
  {
   "id": "e18c60e4-da3c-4f87-8c5f-f20961ee4112",
@@ -3730,7 +3757,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 154
+  "rank": 155
  },
  {
   "id": "400b12e4-ff2a-441b-aa6f-961f3adda5c7",
@@ -3753,7 +3780,7 @@
   "codec": "MP3",
   "bitrate": 192,
   "votes": 0,
-  "rank": 155
+  "rank": 156
  },
  {
   "id": "rg-T5ZYOo18",
@@ -3776,7 +3803,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 156
+  "rank": 157
  },
  {
   "id": "rg-f-ZFTFhW",
@@ -3803,7 +3830,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 157
+  "rank": 158
  },
  {
   "id": "rg-UPDcqbfN",
@@ -3829,7 +3856,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 158
+  "rank": 159
  },
  {
   "id": "cf886773-a75f-4df4-9265-94bb23dff7ca",
@@ -3852,7 +3879,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 159
+  "rank": 160
  },
  {
   "id": "rg-UvMr63ab",
@@ -3879,7 +3906,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 160
+  "rank": 161
  },
  {
   "id": "rg-4-iYUuET",
@@ -3906,7 +3933,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 161
+  "rank": 162
  },
  {
   "id": "rg-ew7wWBdd",
@@ -3933,7 +3960,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 162
+  "rank": 163
  },
  {
   "id": "rg-UjdPar2V",
@@ -3961,7 +3988,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 163
+  "rank": 164
  },
  {
   "id": "rg-NUFBKNx0",
@@ -3987,7 +4014,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 164
+  "rank": 165
  },
  {
   "id": "rg-SCJ631ll",
@@ -4010,7 +4037,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 165
+  "rank": 166
  },
  {
   "id": "rg-0aEyUiKp",
@@ -4036,7 +4063,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 166
+  "rank": 167
  },
  {
   "id": "3ddb2073-6273-41d8-850d-8ca01e81b6aa",
@@ -4059,7 +4086,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 167
+  "rank": 168
  },
  {
   "id": "rg-Mjcxav5K",
@@ -4088,7 +4115,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 168
+  "rank": 169
  },
  {
   "id": "61fa6198-eed5-4f87-aef7-e324759ddc8f",
@@ -4111,7 +4138,7 @@
   "codec": "AAC",
   "bitrate": 20,
   "votes": 0,
-  "rank": 169
+  "rank": 170
  },
  {
   "id": "rg-M10tiQe3",
@@ -4134,7 +4161,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 170
+  "rank": 171
  },
  {
   "id": "rg-wumDfw2p",
@@ -4157,7 +4184,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 171
+  "rank": 172
  },
  {
   "id": "rg-I89GGWEX",
@@ -4182,7 +4209,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 172
+  "rank": 173
  },
  {
   "id": "rg-0bX-gJ61",
@@ -4205,7 +4232,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 173
+  "rank": 174
  },
  {
   "id": "a9221acb-3926-4ce3-948e-7ab71029754f",
@@ -4228,7 +4255,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 174
+  "rank": 175
  },
  {
   "id": "7e108fa3-14e4-4eb8-be5c-9c78329112b2",
@@ -4251,7 +4278,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 175
+  "rank": 176
  },
  {
   "id": "rg-UWTtw0W5",
@@ -4278,7 +4305,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 176
+  "rank": 177
  },
  {
   "id": "rg-dDedyPE0",
@@ -4307,7 +4334,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 177
+  "rank": 178
  },
  {
   "id": "rg-buCRjEcK",
@@ -4334,7 +4361,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 178
+  "rank": 179
  },
  {
   "id": "def2c8cd-e422-4934-9653-343ec96700a3",
@@ -4357,7 +4384,32 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 179
+  "rank": 180
+ },
+ {
+  "id": "rg-gKOm0BRp",
+  "name": "Radio Turbo Mix FM 91.5",
+  "city": "Montero",
+  "department": "Santa Cruz",
+  "genre": "Variada",
+  "frequency": "91.5 FM",
+  "stream_url": "https://one.cloudstreaming.eu/proxy/turbomix/stream",
+  "secure": true,
+  "logo_url": "https://radioturbomixmontero.com/templates/untitled/images/designer/7a6bf695dd31e6da761c9ead91705a7e_ICONODEAPP512.png",
+  "cover_url": "",
+  "color": "#7b2cbf",
+  "description": "La super Sabrosona de \"Montero\"",
+  "is_featured": false,
+  "website": "https://radioturbomixmontero.com",
+  "links": {
+   "facebook": "https://www.facebook.com/javierespinozaguzman?ref=bookmarks"
+  },
+  "programs": [],
+  "language": "",
+  "codec": "",
+  "bitrate": 0,
+  "votes": 0,
+  "rank": 181
  },
  {
   "id": "117b4e15-e476-4258-849a-b32a936b1540",
@@ -4380,7 +4432,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 180
+  "rank": 182
  },
  {
   "id": "rg-JvwmsjsC",
@@ -4403,7 +4455,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 181
+  "rank": 183
  },
  {
   "id": "28cabf8f-52f3-48e5-bb3a-d417945c9f58",
@@ -4426,7 +4478,7 @@
   "codec": "MP3",
   "bitrate": 64,
   "votes": 0,
-  "rank": 182
+  "rank": 184
  },
  {
   "id": "ef05cfed-235b-464c-969e-feb6ebc63729",
@@ -4449,7 +4501,7 @@
   "codec": "AAC",
   "bitrate": 128,
   "votes": 0,
-  "rank": 183
+  "rank": 185
  },
  {
   "id": "ec26df8a-42ab-497f-bea7-0461fd657adc",
@@ -4472,7 +4524,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 184
+  "rank": 186
  },
  {
   "id": "e1fa50c7-f2d9-4cd9-b197-647a7358d018",
@@ -4495,7 +4547,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 185
+  "rank": 187
  },
  {
   "id": "c8b5a4ba-0fa1-4b58-845f-f7038dfae82a",
@@ -4518,7 +4570,7 @@
   "codec": "AAC+",
   "bitrate": 64,
   "votes": 0,
-  "rank": 186
+  "rank": 188
  },
  {
   "id": "rg-mNsHi7dI",
@@ -4541,7 +4593,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 187
+  "rank": 189
  },
  {
   "id": "rg-pk29fLnA",
@@ -4570,7 +4622,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 188
+  "rank": 190
  },
  {
   "id": "9e9123f6-156b-45b8-a601-c230f38a1412",
@@ -4593,7 +4645,7 @@
   "codec": "AAC",
   "bitrate": 56,
   "votes": 0,
-  "rank": 189
+  "rank": 191
  },
  {
   "id": "e88bd957-8f3e-4082-8c67-a1b29348442e",
@@ -4616,7 +4668,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 190
+  "rank": 192
  },
  {
   "id": "1f893e5c-692b-4bb4-8134-f872cdee676f",
@@ -4639,7 +4691,7 @@
   "codec": "AAC+",
   "bitrate": 192,
   "votes": 0,
-  "rank": 191
+  "rank": 193
  },
  {
   "id": "rg-NKH5TRjS",
@@ -4664,7 +4716,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 192
+  "rank": 194
  },
  {
   "id": "rg-p2OIroTw",
@@ -4687,7 +4739,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 193
+  "rank": 195
  },
  {
   "id": "4cca9544-5925-41e2-b4cd-235dac57abd2",
@@ -4710,7 +4762,7 @@
   "codec": "MP3",
   "bitrate": 80,
   "votes": 0,
-  "rank": 194
+  "rank": 196
  },
  {
   "id": "rg-mTvfeeYk",
@@ -4740,7 +4792,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 195
+  "rank": 197
  },
  {
   "id": "9f1ae022-59e1-4dcc-a5d4-af9bae2750a6",
@@ -4767,6 +4819,6 @@
   "codec": "AAC",
   "bitrate": 128,
   "votes": 0,
-  "rank": 196
+  "rank": 198
  }
 ]

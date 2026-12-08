@@ -1197,6 +1197,20 @@
   "checked": 1796482198,
   "ok": false
  },
+ "rg-19j7szQa": {
+  "checked": 1796750471,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {
+   "facebook": "https://www.facebook.com/Radio-Integraci%C3%B3n-640-AM-524275041268579",
+   "twitter": "https://twitter.com/integracion640",
+   "youtube": "https://www.youtube.com/channel/UCTFFjnbcYyU0trRtDB7KBag"
+  },
+  "logo_url": "",
+  "ok": true,
+  "website": "https://www.radiointegracion.com"
+ },
  "rg-2TggHcdB": {
   "checked": 1796365781,
   "ok": false
@@ -1625,6 +1639,18 @@
   "logo_url": "https://radiogigantecbba.com/wp-content/uploads/2022/06/cropped-logogiganteapp512-180x180.jpg",
   "ok": true,
   "website": "https://radiogigantecbba.com"
+ },
+ "rg-gKOm0BRp": {
+  "checked": 1796750471,
+  "color": "",
+  "cover_url": "",
+  "description": "La super Sabrosona de \"Montero\"",
+  "links": {
+   "facebook": "https://www.facebook.com/javierespinozaguzman?ref=bookmarks"
+  },
+  "logo_url": "https://radioturbomixmontero.com/templates/untitled/images/designer/7a6bf695dd31e6da761c9ead91705a7e_ICONODEAPP512.png",
+  "ok": true,
+  "website": "https://radioturbomixmontero.com"
  },
  "rg-gfWgP--x": {
   "checked": 1794415590,
