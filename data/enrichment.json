@@ -1184,6 +1184,19 @@
   "ok": true,
   "website": "https://zeno.fm/radio/radio-supermixj/"
  },
+ "rg-09abGSAq": {
+  "checked": 1797193908,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {
+   "facebook": "https://www.facebook.com/STUDIO94FMBOLIVIA/",
+   "whatsapp": "https://wa.me/59162755900"
+  },
+  "logo_url": "https://www.studio94.com.bo/wp-content/uploads/2024/07/cropped-LOGO-SOLO-ROJO-1-2-180x180.png",
+  "ok": true,
+  "website": "https://www.studio94.com.bo/"
+ },
  "rg-0D9tQQZC": {
   "checked": 1797028491,
   "color": "",
@@ -1206,6 +1219,20 @@
   "logo_url": "",
   "ok": true,
   "website": "https://www.radioritmo98.com"
+ },
+ "rg-19j7szQa": {
+  "checked": 1797193908,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {
+   "facebook": "https://www.facebook.com/Radio-Integraci%C3%B3n-640-AM-524275041268579",
+   "twitter": "https://twitter.com/integracion640",
+   "youtube": "https://www.youtube.com/channel/UCTFFjnbcYyU0trRtDB7KBag"
+  },
+  "logo_url": "",
+  "ok": true,
+  "website": "https://www.radiointegracion.com"
  },
  "rg-2TggHcdB": {
   "checked": 1797028491,
@@ -1283,6 +1310,22 @@
   "ok": true,
   "website": "https://radiocatolicacarisma.com/"
  },
+ "rg-C4Euo8Vv": {
+  "checked": 1797193908,
+  "color": "",
+  "cover_url": "https://radiodeseo.com/wp-content/uploads/2019/11/MINIATURA-2.png",
+  "description": "🎙Yola Mamani",
+  "links": {
+   "facebook": "https://www.facebook.com/radiodeseo103.3/",
+   "instagram": "https://www.instagram.com/Yolanditamamanimamani/",
+   "twitter": "https://twitter.com/radiodeseofm",
+   "whatsapp": "https://wa.me/59173076155",
+   "youtube": "https://www.youtube.com/channel/UCoaQQVX0Mfz7p_azgPqf9fQ?reload=9"
+  },
+  "logo_url": "https://radiodeseo.com/wp-content/uploads/2018/06/cropped-r-deseo-180x180.png",
+  "ok": true,
+  "website": "https://radiodeseo.com/"
+ },
  "rg-FkDKi4mM": {
   "checked": 1797028490,
   "color": "",
@@ -1304,6 +1347,16 @@
   "logo_url": "",
   "ok": true,
   "website": "https://energy.boliviasitios.com"
+ },
+ "rg-FxfZVibj": {
+  "checked": 1797193908,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {},
+  "logo_url": "",
+  "ok": true,
+  "website": "https://ciudad91.net"
  },
  "rg-GcUE049D": {
   "checked": 1797028491,
@@ -1346,6 +1399,10 @@
   "logo_url": "",
   "ok": true,
   "website": "https://7voces.wixsite.com/radio-7-voces-plus"
+ },
+ "rg-JjdWc77c": {
+  "checked": 1797193908,
+  "ok": false
  },
  "rg-JvwmsjsC": {
   "checked": 1797028490,
@@ -1490,10 +1547,6 @@
   "ok": true,
   "website": "https://ceprabolivia.org/radio"
  },
- "rg-T5ZYOo18": {
-  "checked": 1796568479,
-  "ok": false
- },
  "rg-UPDcqbfN": {
   "checked": 1796060318,
   "color": "",
@@ -1544,16 +1597,6 @@
   "logo_url": "",
   "ok": true,
   "website": "https://radioatipiri.com"
- },
- "rg-YeLrKnN_": {
-  "checked": 1797109885,
-  "color": "",
-  "cover_url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/HmlSqNM8f6W1YCSA/logo-ciudad-radio-2024-xMd1jpY4A4mExjTz.png",
-  "description": "",
-  "links": {},
-  "logo_url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=180,h=180,fit=crop,f=png/HmlSqNM8f6W1YCSA/logo-ciudad-radio-2024-xMd1jpY4A4mExjTz.png",
-  "ok": true,
-  "website": "https://ciudadradiobolivia.com"
  },
  "rg-YfFcwOfd": {
   "checked": 1795185049,
@@ -1803,7 +1846,7 @@
   "website": "https://radiofides.com/"
  },
  "rg-wumDfw2p": {
-  "checked": 1794576762,
+  "checked": 1797193908,
   "color": "",
   "cover_url": "",
   "description": "Radio Show: radio en vivo, programas, eventos y promociones.",
