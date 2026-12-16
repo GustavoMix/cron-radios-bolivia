@@ -367,20 +367,6 @@
   "ok": true,
   "website": "https://emiteradio.com/login/index.php"
  },
- "4e818ca1-8d00-47ae-a91f-403680272341": {
-  "checked": 1794927765,
-  "color": "",
-  "cover_url": "",
-  "description": "",
-  "links": {
-   "facebook": "https://www.facebook.com/Radio-Integraci%C3%B3n-640-AM-524275041268579",
-   "twitter": "https://twitter.com/integracion640",
-   "youtube": "https://www.youtube.com/channel/UCTFFjnbcYyU0trRtDB7KBag"
-  },
-  "logo_url": "https://radioslatinas.com/uploads/mini/200/radoxo-bo/radio-integracion.webp",
-  "ok": true,
-  "website": "https://www.radiointegracion.com/"
- },
  "50c86b5d-d447-436b-ab91-adbf2228bb1c": {
   "checked": 1797028486,
   "color": "",
@@ -1220,20 +1206,6 @@
   "ok": true,
   "website": "https://www.radioritmo98.com"
  },
- "rg-19j7szQa": {
-  "checked": 1797193908,
-  "color": "",
-  "cover_url": "",
-  "description": "",
-  "links": {
-   "facebook": "https://www.facebook.com/Radio-Integraci%C3%B3n-640-AM-524275041268579",
-   "twitter": "https://twitter.com/integracion640",
-   "youtube": "https://www.youtube.com/channel/UCTFFjnbcYyU0trRtDB7KBag"
-  },
-  "logo_url": "",
-  "ok": true,
-  "website": "https://www.radiointegracion.com"
- },
  "rg-2TggHcdB": {
   "checked": 1797028491,
   "ok": false
@@ -1687,16 +1659,6 @@
   "logo_url": "https://www.radiocalienteoruro.com/assets/img/apple-touch-icon.png",
   "ok": true,
   "website": "https://www.radiocalienteoruro.com"
- },
- "rg-gpj57rZK": {
-  "checked": 1797028488,
-  "color": "",
-  "cover_url": "",
-  "description": "app indoamerica",
-  "links": {},
-  "logo_url": "https://www.indoamericalaradio.com/icon-192x192.png",
-  "ok": true,
-  "website": "https://www.indoamericalaradio.com"
  },
  "rg-hqmodV7S": {
   "checked": 1797028488,
