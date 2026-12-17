@@ -19,7 +19,7 @@
   "language": "spanish",
   "codec": "MP3",
   "bitrate": 192,
-  "votes": 13521,
+  "votes": 13522,
   "rank": 1
  },
  {
@@ -42,7 +42,7 @@
   "language": "spanish",
   "codec": "MP3",
   "bitrate": 128,
-  "votes": 7531,
+  "votes": 7532,
   "rank": 2
  },
  {
@@ -65,7 +65,7 @@
   "language": "spanish",
   "codec": "MP3",
   "bitrate": 128,
-  "votes": 5075,
+  "votes": 5077,
   "rank": 3
  },
  {
@@ -114,7 +114,7 @@
   "language": "",
   "codec": "MP3",
   "bitrate": 128,
-  "votes": 2833,
+  "votes": 2834,
   "rank": 5
  },
  {
@@ -351,7 +351,7 @@
   "language": "",
   "codec": "AAC",
   "bitrate": 96,
-  "votes": 990,
+  "votes": 992,
   "rank": 15
  },
  {
@@ -404,7 +404,7 @@
   "language": "spanish",
   "codec": "MP3",
   "bitrate": 128,
-  "votes": 583,
+  "votes": 585,
   "rank": 17
  },
  {
@@ -452,7 +452,7 @@
   "language": "spanish",
   "codec": "MP3",
   "bitrate": 128,
-  "votes": 478,
+  "votes": 480,
   "rank": 19
  },
  {
@@ -699,7 +699,7 @@
   "language": "",
   "codec": "AAC+",
   "bitrate": 128,
-  "votes": 169,
+  "votes": 170,
   "rank": 28
  },
  {
@@ -892,7 +892,7 @@
   "language": "",
   "codec": "AAC",
   "bitrate": 64,
-  "votes": 72,
+  "votes": 73,
   "rank": 36
  },
  {
@@ -1086,7 +1086,7 @@
   "language": "español - latinoamerica,spanish",
   "codec": "MP3",
   "bitrate": 128,
-  "votes": 26,
+  "votes": 28,
   "rank": 44
  },
  {
@@ -1147,6 +1147,29 @@
   "rank": 46
  },
  {
+  "id": "20c84d77-3097-4443-bad8-d81145d89068",
+  "name": "Atlántida FM 903",
+  "city": "Cochabamba",
+  "department": "Cochabamba",
+  "genre": "2000 la otra música",
+  "frequency": "",
+  "stream_url": "https://radio.atlantidafm903.com:8020/atlantida_radio.mp3",
+  "secure": true,
+  "logo_url": "https://atlantidafm903.com/logo-atlantida.png",
+  "cover_url": "",
+  "color": "#8338ec",
+  "description": "Atlántida Radio - La Otra Música. Desde Cochabamba, Bolivia.",
+  "is_featured": false,
+  "website": "https://atlantidafm903.com/",
+  "links": {},
+  "programs": [],
+  "language": "spanish",
+  "codec": "MP3",
+  "bitrate": 320,
+  "votes": 22,
+  "rank": 47
+ },
+ {
   "id": "5ea203cb-9213-44e3-b918-712b7736157e",
   "name": "Stereo 97",
   "city": "La Paz",
@@ -1172,29 +1195,6 @@
   "codec": "AAC+",
   "bitrate": 128,
   "votes": 22,
-  "rank": 47
- },
- {
-  "id": "20c84d77-3097-4443-bad8-d81145d89068",
-  "name": "Atlántida FM 903",
-  "city": "Cochabamba",
-  "department": "Cochabamba",
-  "genre": "2000 la otra música",
-  "frequency": "",
-  "stream_url": "https://radio.atlantidafm903.com:8020/atlantida_radio.mp3",
-  "secure": true,
-  "logo_url": "https://atlantidafm903.com/logo-atlantida.png",
-  "cover_url": "",
-  "color": "#8338ec",
-  "description": "Atlántida Radio - La Otra Música. Desde Cochabamba, Bolivia.",
-  "is_featured": false,
-  "website": "https://atlantidafm903.com/",
-  "links": {},
-  "programs": [],
-  "language": "spanish",
-  "codec": "MP3",
-  "bitrate": 320,
-  "votes": 21,
   "rank": 48
  },
  {
@@ -1292,7 +1292,7 @@
   "language": "spanish",
   "codec": "MP3",
   "bitrate": 128,
-  "votes": 10,
+  "votes": 11,
   "rank": 52
  },
  {
@@ -1360,8 +1360,8 @@
   "website": "https://elpueblobolivia.blogspot.com/",
   "links": {
    "facebook": "https://www.facebook.com/templatesyard/",
-   "twitter": "https://twitter.com/LiveBlogger1",
    "instagram": "https://www.instagram.com/livebloggerofficial/",
+   "twitter": "https://twitter.com/LiveBlogger1",
    "youtube": "https://youtu.be/vt97YP72YlU"
   },
   "programs": [],
@@ -1490,6 +1490,29 @@
   "rank": 60
  },
  {
+  "id": "7e108fa3-14e4-4eb8-be5c-9c78329112b2",
+  "name": "Radio Television Bolivia",
+  "city": "",
+  "department": "",
+  "genre": "Bo",
+  "frequency": "",
+  "stream_url": "https://stream-280.surfernetwork.com/2m26ee71x68uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIybTI2ZWU3MXg2OHV2IiwiaG9zdCI6InN0cmVhbS0yODAuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImN4VVlSQ3FUVEIyT0QtcUE2aHdURWciLCJpYXQiOjE3OTczNTgzNjksImV4cCI6MTc5NzM1ODQyOX0.7tktxwUPAQ-cbdozTNY1ays4lUNTu_1fRdgq_Lwzy8I",
+  "secure": true,
+  "logo_url": "https://ui-avatars.com/api/?name=Radio+Television+Bolivia&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "cover_url": "",
+  "color": "#e76f51",
+  "description": "",
+  "is_featured": false,
+  "website": "",
+  "links": {},
+  "programs": [],
+  "language": "spanish",
+  "codec": "MP3",
+  "bitrate": 128,
+  "votes": 3,
+  "rank": 61
+ },
+ {
   "id": "f1333715-398c-4f6a-b4af-b318af52fd48",
   "name": "Bolivia Rock",
   "city": "",
@@ -1510,7 +1533,7 @@
   "codec": "AAC",
   "bitrate": 128,
   "votes": 2,
-  "rank": 61
+  "rank": 62
  },
  {
   "id": "9e87e1b4-a9a9-4967-b90c-6f151cb34ccb",
@@ -1537,7 +1560,7 @@
   "codec": "MP3",
   "bitrate": 96,
   "votes": 2,
-  "rank": 62
+  "rank": 63
  },
  {
   "id": "f19ed716-60a1-45c0-ab79-c3b13181fd1d",
@@ -1560,7 +1583,7 @@
   "codec": "AAC+",
   "bitrate": 104,
   "votes": 2,
-  "rank": 63
+  "rank": 64
  },
  {
   "id": "b1ac8464-f63b-41c8-be00-db7ecf37b189",
@@ -1583,7 +1606,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 2,
-  "rank": 64
+  "rank": 65
  },
  {
   "id": "ef19b711-37b6-4dbb-9820-cb8c3f7a5bc3",
@@ -1610,7 +1633,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 2,
-  "rank": 65
+  "rank": 66
  },
  {
   "id": "67dd0518-e0ed-45af-8fb9-34ff0a1688c4",
@@ -1637,7 +1660,7 @@
   "codec": "AAC",
   "bitrate": 48,
   "votes": 2,
-  "rank": 66
+  "rank": 67
  },
  {
   "id": "9aa46b0c-00cd-407d-b48e-ac592b6a7397",
@@ -1660,7 +1683,7 @@
   "codec": "AAC+",
   "bitrate": 96,
   "votes": 2,
-  "rank": 67
+  "rank": 68
  },
  {
   "id": "3b0f4a70-c789-4c64-aaa9-66bf7c688afb",
@@ -1683,7 +1706,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 2,
-  "rank": 68
+  "rank": 69
  },
  {
   "id": "c28ab73c-0075-49a0-b11d-8861c1637cf1",
@@ -1706,7 +1729,30 @@
   "codec": "AAC",
   "bitrate": 128,
   "votes": 2,
-  "rank": 69
+  "rank": 70
+ },
+ {
+  "id": "721576eb-37e2-4bcb-8901-39b72de1ab3e",
+  "name": "Radio Instrumental U",
+  "city": "La Paz",
+  "department": "La Paz",
+  "genre": "Bo",
+  "frequency": "",
+  "stream_url": "https://emiteradio.com/proxy/instrumental?mp=%2Fstream",
+  "secure": true,
+  "logo_url": "https://ui-avatars.com/api/?name=Radio+Instrumental+U&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "cover_url": "",
+  "color": "#2a9d8f",
+  "description": "",
+  "is_featured": false,
+  "website": "https://emiteradio.com/login/index.php",
+  "links": {},
+  "programs": [],
+  "language": "spanish",
+  "codec": "MP3",
+  "bitrate": 128,
+  "votes": 2,
+  "rank": 71
  },
  {
   "id": "397b6943-f2fb-43a5-89c5-ea58460ac9ca",
@@ -1729,7 +1775,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 2,
-  "rank": 70
+  "rank": 72
  },
  {
   "id": "c7a0ea30-245c-4369-9f40-ece49d0fd245",
@@ -1752,7 +1798,7 @@
   "codec": "MP3",
   "bitrate": 112,
   "votes": 2,
-  "rank": 71
+  "rank": 73
  },
  {
   "id": "cf886773-a75f-4df4-9265-94bb23dff7ca",
@@ -1775,7 +1821,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 2,
-  "rank": 72
+  "rank": 74
  },
  {
   "id": "db442657-a03a-4120-9dc0-627f97d68faf",
@@ -1798,30 +1844,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 2,
-  "rank": 73
- },
- {
-  "id": "7e108fa3-14e4-4eb8-be5c-9c78329112b2",
-  "name": "Radio Television Bolivia",
-  "city": "",
-  "department": "",
-  "genre": "Bo",
-  "frequency": "",
-  "stream_url": "https://stream-280.surfernetwork.com/2m26ee71x68uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIybTI2ZWU3MXg2OHV2IiwiaG9zdCI6InN0cmVhbS0yODAuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImN4VVlSQ3FUVEIyT0QtcUE2aHdURWciLCJpYXQiOjE3OTczNTgzNjksImV4cCI6MTc5NzM1ODQyOX0.7tktxwUPAQ-cbdozTNY1ays4lUNTu_1fRdgq_Lwzy8I",
-  "secure": true,
-  "logo_url": "https://ui-avatars.com/api/?name=Radio+Television+Bolivia&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-  "cover_url": "",
-  "color": "#e76f51",
-  "description": "",
-  "is_featured": false,
-  "website": "",
-  "links": {},
-  "programs": [],
-  "language": "spanish",
-  "codec": "MP3",
-  "bitrate": 128,
-  "votes": 2,
-  "rank": 74
+  "rank": 75
  },
  {
   "id": "3d9747b6-16a4-4f46-bf12-eaa7928a7db3",
@@ -1844,7 +1867,7 @@
   "codec": "AAC",
   "bitrate": 2283,
   "votes": 2,
-  "rank": 75
+  "rank": 76
  },
  {
   "id": "e3c6e013-0019-40cd-aade-c6dbefef8575",
@@ -1867,7 +1890,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 1,
-  "rank": 76
+  "rank": 77
  },
  {
   "id": "998b830a-6203-415f-98d5-f70610d2a1d3",
@@ -1890,7 +1913,7 @@
   "codec": "AAC",
   "bitrate": 128,
   "votes": 1,
-  "rank": 77
+  "rank": 78
  },
  {
   "id": "959a63c3-57e3-40f3-95db-1ecf2956a07c",
@@ -1913,7 +1936,7 @@
   "codec": "MP3",
   "bitrate": 160,
   "votes": 1,
-  "rank": 78
+  "rank": 79
  },
  {
   "id": "0b5f05a5-2ba4-4dd8-a605-c6fcb1851bb6",
@@ -1936,7 +1959,7 @@
   "codec": "MP3",
   "bitrate": 80,
   "votes": 1,
-  "rank": 79
+  "rank": 80
  },
  {
   "id": "7cde0a5e-c94b-4280-b8df-96261e720b1f",
@@ -1959,7 +1982,7 @@
   "codec": "AAC",
   "bitrate": 48,
   "votes": 1,
-  "rank": 80
+  "rank": 81
  },
  {
   "id": "20946309-05cd-4710-bba9-57b0987617b6",
@@ -1982,7 +2005,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 1,
-  "rank": 81
+  "rank": 82
  },
  {
   "id": "23e60d4a-8a80-4513-b4dc-8531ec2e8a00",
@@ -2005,7 +2028,7 @@
   "codec": "AAC",
   "bitrate": 96,
   "votes": 1,
-  "rank": 82
+  "rank": 83
  },
  {
   "id": "a9f830b8-06bc-4d6a-b255-44878f8ba874",
@@ -2028,7 +2051,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 1,
-  "rank": 83
+  "rank": 84
  },
  {
   "id": "c5703c6b-2d90-4f22-af1a-d33d3cac8d97",
@@ -2051,7 +2074,7 @@
   "codec": "MP3",
   "bitrate": 112,
   "votes": 1,
-  "rank": 84
+  "rank": 85
  },
  {
   "id": "b70ed91a-a0c3-40b9-abe1-d5a5c856bc5f",
@@ -2074,7 +2097,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 1,
-  "rank": 85
+  "rank": 86
  },
  {
   "id": "4647f586-14d1-45ce-9c0e-16e009b10b14",
@@ -2097,7 +2120,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 1,
-  "rank": 86
+  "rank": 87
  },
  {
   "id": "d89b1354-3ae1-4cfe-9a61-f5dcca80b8f6",
@@ -2125,7 +2148,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 1,
-  "rank": 87
+  "rank": 88
  },
  {
   "id": "6dca19af-4c1c-4de9-b907-dbe47b74cc92",
@@ -2148,7 +2171,7 @@
   "codec": "AAC+",
   "bitrate": 128,
   "votes": 1,
-  "rank": 88
+  "rank": 89
  },
  {
   "id": "0bf04a6e-74d9-494f-895b-17c1a8b883b4",
@@ -2171,7 +2194,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 1,
-  "rank": 89
+  "rank": 90
  },
  {
   "id": "31267d19-361a-4636-9474-3d39096eeba8",
@@ -2194,7 +2217,7 @@
   "codec": "AAC+",
   "bitrate": 128,
   "votes": 1,
-  "rank": 90
+  "rank": 91
  },
  {
   "id": "5447f604-82e3-45d5-ba15-bc81b5e3ef17",
@@ -2217,7 +2240,7 @@
   "codec": "AAC+",
   "bitrate": 48,
   "votes": 1,
-  "rank": 91
+  "rank": 92
  },
  {
   "id": "03905bc4-5963-437f-ac2e-f9bd3e12e978",
@@ -2240,7 +2263,7 @@
   "codec": "AAC+",
   "bitrate": 96,
   "votes": 1,
-  "rank": 92
+  "rank": 93
  },
  {
   "id": "f48d5e9e-ffc5-47cd-9517-72bc5a06da0e",
@@ -2261,29 +2284,6 @@
   "programs": [],
   "language": "spanish",
   "codec": "AAC",
-  "bitrate": 128,
-  "votes": 1,
-  "rank": 93
- },
- {
-  "id": "721576eb-37e2-4bcb-8901-39b72de1ab3e",
-  "name": "Radio Instrumental U",
-  "city": "La Paz",
-  "department": "La Paz",
-  "genre": "Bo",
-  "frequency": "",
-  "stream_url": "https://emiteradio.com/proxy/instrumental?mp=%2Fstream",
-  "secure": true,
-  "logo_url": "https://ui-avatars.com/api/?name=Radio+Instrumental+U&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-  "cover_url": "",
-  "color": "#2a9d8f",
-  "description": "",
-  "is_featured": false,
-  "website": "https://emiteradio.com/login/index.php",
-  "links": {},
-  "programs": [],
-  "language": "spanish",
-  "codec": "MP3",
   "bitrate": 128,
   "votes": 1,
   "rank": 94
@@ -3630,10 +3630,10 @@
   "is_featured": false,
   "website": "https://ceprabolivia.org/radio",
   "links": {
-   "whatsapp": "https://wa.me/59172241321",
    "facebook": "https://www.facebook.com/RadioCepra/",
-   "youtube": "https://www.youtube.com/@cepra6714",
-   "tiktok": "https://www.tiktok.com/@cepra_bolivia"
+   "tiktok": "https://www.tiktok.com/@cepra_bolivia",
+   "whatsapp": "https://wa.me/59172241321",
+   "youtube": "https://www.youtube.com/@cepra6714"
   },
   "programs": [],
   "language": "",
@@ -3852,9 +3852,9 @@
   "website": "https://radiofides.com/",
   "links": {
    "facebook": "https://www.facebook.com/RadioFidesBolivia",
-   "twitter": "https://twitter.com/GrupoFides",
    "instagram": "https://www.instagram.com/radiofidesbolivia",
    "tiktok": "https://www.tiktok.com/@radiofidesboliviaoficial",
+   "twitter": "https://twitter.com/GrupoFides",
    "youtube": "https://www.youtube.com/@RadioFidesdeBolivia"
   },
   "programs": [],
@@ -3914,29 +3914,6 @@
   "rank": 162
  },
  {
-  "id": "rg-LBfuSOOq",
-  "name": "Radio Guadalupe FM 103.1",
-  "city": "Llallagua",
-  "department": "Potosí",
-  "genre": "Variada",
-  "frequency": "103.1 FM",
-  "stream_url": "https://live.turadiotv.com/9304/stream",
-  "secure": true,
-  "logo_url": "https://www.radioguadalupellallagua.com/assets/favicon.png",
-  "cover_url": "https://www.radioguadalupellallagua.com/assets/redes.png",
-  "color": "#2a9d8f",
-  "description": "Las Mejores Radios del Momento",
-  "is_featured": false,
-  "website": "https://www.radioguadalupellallagua.com",
-  "links": {},
-  "programs": [],
-  "language": "",
-  "codec": "",
-  "bitrate": 0,
-  "votes": 0,
-  "rank": 163
- },
- {
   "id": "rg-gfWgP--x",
   "name": "Radio Impacto Bolivia",
   "city": "La Paz",
@@ -3953,6 +3930,33 @@
   "website": "https://impactobolivia.com",
   "links": {
    "facebook": "https://www.facebook.com/RadioImpactoBolivia"
+  },
+  "programs": [],
+  "language": "",
+  "codec": "",
+  "bitrate": 0,
+  "votes": 0,
+  "rank": 163
+ },
+ {
+  "id": "rg-19j7szQa",
+  "name": "Radio Integracion AM 640",
+  "city": "El Alto",
+  "department": "La Paz",
+  "genre": "Variada",
+  "frequency": "",
+  "stream_url": "http://stream.nepsum.com:9000/radiointegracion.mp3",
+  "secure": false,
+  "logo_url": "",
+  "cover_url": "",
+  "color": "#fb5607",
+  "description": "",
+  "is_featured": false,
+  "website": "https://www.radiointegracion.com",
+  "links": {
+   "facebook": "https://www.facebook.com/Radio-Integraci%C3%B3n-640-AM-524275041268579",
+   "twitter": "https://twitter.com/integracion640",
+   "youtube": "https://www.youtube.com/channel/UCTFFjnbcYyU0trRtDB7KBag"
   },
   "programs": [],
   "language": "",
@@ -4127,28 +4131,25 @@
   "rank": 171
  },
  {
-  "id": "rg-UPDcqbfN",
+  "id": "63b68c60-2967-4f27-a34e-bd8116866b68",
   "name": "Radio Monumental FM 105.1",
   "city": "La Paz",
   "department": "La Paz",
-  "genre": "Variada",
+  "genre": "Deportes",
   "frequency": "105.1 FM",
-  "stream_url": "https://stm1.deportetotal.com.bo:7010/;",
+  "stream_url": "https://stm1.deportetotal.com.bo:7010/stream",
   "secure": true,
-  "logo_url": "https://monumental.fm/wp-content/uploads/2026/06/cropped-favicon_monumental-180x180.png",
+  "logo_url": "https://monumental.fm/wp-content/uploads/2026/06/logo_monumental.png",
   "cover_url": "",
-  "color": "#e76f51",
+  "color": "#f4a300",
   "description": "",
   "is_featured": false,
   "website": "https://monumental.fm/",
-  "links": {
-   "instagram": "https://www.instagram.com/radiomonumental",
-   "youtube": "https://youtube.com/@monumentalfm"
-  },
+  "links": {},
   "programs": [],
-  "language": "",
-  "codec": "",
-  "bitrate": 0,
+  "language": "español - latinoamerica",
+  "codec": "AAC+",
+  "bitrate": 32,
   "votes": 0,
   "rank": 172
  },
@@ -4804,29 +4805,6 @@
   "rank": 198
  },
  {
-  "id": "rg-p2OIroTw",
-  "name": "Vox Radio ElSajama.com",
-  "city": "Oruro",
-  "department": "Oruro",
-  "genre": "Variada",
-  "frequency": "",
-  "stream_url": "https://emiteradio.com/proxy/voxradio/stream",
-  "secure": true,
-  "logo_url": "",
-  "cover_url": "",
-  "color": "#e63946",
-  "description": "",
-  "is_featured": false,
-  "website": "http://voxradio.elsajama.com",
-  "links": {},
-  "programs": [],
-  "language": "",
-  "codec": "",
-  "bitrate": 0,
-  "votes": 0,
-  "rank": 199
- },
- {
   "id": "4cca9544-5925-41e2-b4cd-235dac57abd2",
   "name": "VoxRadio ElSajama.com",
   "city": "",
@@ -4847,7 +4825,7 @@
   "codec": "MP3",
   "bitrate": 80,
   "votes": 0,
-  "rank": 200
+  "rank": 199
  },
  {
   "id": "rg-mTvfeeYk",
@@ -4877,6 +4855,6 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 201
+  "rank": 200
  }
 ]
