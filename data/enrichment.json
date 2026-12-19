@@ -21,8 +21,14 @@
   "ok": false
  },
  "0ade8f6a-7c48-4c82-8441-44297f396b9b": {
-  "checked": 1797028481,
-  "ok": false
+  "checked": 1797678618,
+  "color": "",
+  "cover_url": "",
+  "description": "Explore 278 radio stations and channels across 76 music genres, with historical profiles and links to sources.",
+  "links": {},
+  "logo_url": "https://uyuni.org/favicon.png",
+  "ok": true,
+  "website": "https://uyuni.org/"
  },
  "0b5f05a5-2ba4-4dd8-a605-c6fcb1851bb6": {
   "checked": 1796276866,
@@ -92,11 +98,11 @@
   "website": "https://cesarradio.realserver.es/login"
  },
  "1ce84a75-b227-4677-9756-5832b71ddd44": {
-  "checked": 1797028481,
+  "checked": 1797678618,
   "ok": false
  },
  "1e2dccde-5a8a-11e9-a622-52543be04c81": {
-  "checked": 1797028481,
+  "checked": 1797678618,
   "ok": false
  },
  "1f893e5c-692b-4bb4-8134-f872cdee676f": {
@@ -273,7 +279,7 @@
   "website": "https://radio.zetaxworld.xyz/"
  },
  "393427ab-ca2d-11e8-a54a-52543be04c81": {
-  "checked": 1797028481,
+  "checked": 1797678618,
   "ok": false
  },
  "3b0f4a70-c789-4c64-aaa9-66bf7c688afb": {
@@ -387,7 +393,7 @@
   "website": "https://radiokollasuyo.bo/"
  },
  "5447f604-82e3-45d5-ba15-bc81b5e3ef17": {
-  "checked": 1797028486,
+  "checked": 1797678618,
   "ok": false
  },
  "5702c958-7e30-4b21-8467-2973927c4e00": {
@@ -517,6 +523,16 @@
   "ok": true,
   "website": "https://eslatinoradio.com/"
  },
+ "698ec31f-ad8f-459c-b467-ed9827e14f12": {
+  "checked": 1797678618,
+  "color": "",
+  "cover_url": "https://www.mixiafm.com/_cdn/static/d665a6cb-b254-4ebf-b062-a2da940cf23a.png",
+  "description": "Escucha radio online gratis en Bolivia, en vivo y sin registro: los éxitos que más suenan en Bolivia, noticias, deporte y programas a tu hora. MIXIA FM, hecha con IA.",
+  "links": {},
+  "logo_url": "https://www.mixiafm.com/_api/app/icon?size=512",
+  "ok": true,
+  "website": "https://www.mixiafm.com/radio/bolivia"
+ },
  "69ac1b0a-4ff2-4866-8ede-a1259a2ef80e": {
   "checked": 1797028486,
   "color": "",
@@ -599,7 +615,7 @@
   "ok": false
  },
  "7e3acae8-85da-4ae5-bb50-4008dc9bd8b8": {
-  "checked": 1797028484,
+  "checked": 1797678618,
   "ok": false
  },
  "7e9147d3-b3ae-49d2-8e22-402bd00e7e3f": {
@@ -607,11 +623,11 @@
   "ok": false
  },
  "8042b312-1b60-471b-bf6e-aabdbb4c2512": {
-  "checked": 1797028481,
+  "checked": 1797678618,
   "ok": false
  },
  "81d58170-2f06-47fb-be37-e6c638f09bdf": {
-  "checked": 1797028481,
+  "checked": 1797678618,
   "ok": false
  },
  "84ee924b-dde7-4842-afcf-6c4879d4af24": {
@@ -684,7 +700,7 @@
   "ok": false
  },
  "9bb0d97d-5dc8-4181-a1f0-d938f91a4e51": {
-  "checked": 1797028481,
+  "checked": 1797678618,
   "ok": false
  },
  "9d4985e1-0163-4339-9bc6-2ea2cacac5b5": {
@@ -896,7 +912,7 @@
   "ok": false
  },
  "d72a4f57-f55b-4856-bdd1-dea4836c6e1e": {
-  "checked": 1797028484,
+  "checked": 1797678618,
   "ok": false
  },
  "d89b1354-3ae1-4cfe-9a61-f5dcca80b8f6": {
@@ -915,7 +931,7 @@
   "website": "https://zeno.fm/"
  },
  "d8c798a1-0462-477c-bd3a-6012352d7185": {
-  "checked": 1797028483,
+  "checked": 1797678618,
   "ok": false
  },
  "db442657-a03a-4120-9dc0-627f97d68faf": {
@@ -1016,7 +1032,7 @@
   "ok": false
  },
  "e6c16e35-2ab3-4f75-a915-f3fcabaa6f68": {
-  "checked": 1797028484,
+  "checked": 1797678618,
   "ok": false
  },
  "e7aa33da-cb20-4f69-9099-f0dd3690cec4": {
@@ -1036,7 +1052,7 @@
   "ok": false
  },
  "e8e66954-c8c6-4463-9ea2-6731839ede70": {
-  "checked": 1797028484,
+  "checked": 1797678618,
   "ok": false
  },
  "eb954ea6-7c56-4890-90a9-702a962db7bf": {
@@ -1217,11 +1233,11 @@
   "website": "https://www.radiointegracion.com"
  },
  "rg-2TggHcdB": {
-  "checked": 1797028491,
+  "checked": 1797678618,
   "ok": false
  },
  "rg-3GSJW7Gh": {
-  "checked": 1797028491,
+  "checked": 1797678619,
   "ok": false
  },
  "rg-4-iYUuET": {
@@ -1249,7 +1265,7 @@
   "website": "https://dianadfm.com"
  },
  "rg-5OYFv9iK": {
-  "checked": 1797028491,
+  "checked": 1797678618,
   "ok": false
  },
  "rg-5lrF1tlK": {
@@ -1409,7 +1425,7 @@
   "website": "https://zeno.fm/radio/bartolina-tv/"
  },
  "rg-M10tiQe3": {
-  "checked": 1797028487,
+  "checked": 1797678619,
   "ok": false
  },
  "rg-Mjcxav5K": {
@@ -1598,7 +1614,7 @@
   "website": "https://rtmbolivia.org/"
  },
  "rg-e0blGU5L": {
-  "checked": 1797028489,
+  "checked": 1797678619,
   "ok": false
  },
  "rg-ew7wWBdd": {
@@ -1758,6 +1774,10 @@
   "ok": true,
   "website": "https://www.wkmradio.com/"
  },
+ "rg-p2OIroTw": {
+  "checked": 1797678619,
+  "ok": false
+ },
  "rg-pk29fLnA": {
   "checked": 1797109885,
   "color": "",
@@ -1801,7 +1821,7 @@
   "website": "https://www.radioshowbolivia.com"
  },
  "rg-x3ffCyI2": {
-  "checked": 1797028491,
+  "checked": 1797678619,
   "ok": false
  },
  "rg-yKNCVhBN": {
@@ -1815,7 +1835,7 @@
   "website": "https://zeno.fm/radio/radio-america-99-7/"
  },
  "rg-zABCk1nd": {
-  "checked": 1795012973,
+  "checked": 1797678618,
   "color": "",
   "cover_url": "",
   "description": "",
@@ -1840,7 +1860,7 @@
   "website": "https://aplp.org.bo/"
  },
  "rg-zUVVsrF3": {
-  "checked": 1797028491,
+  "checked": 1797678618,
   "ok": false
  }
 }
