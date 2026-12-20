@@ -19,7 +19,7 @@
   "language": "spanish",
   "codec": "MP3",
   "bitrate": 192,
-  "votes": 13530,
+  "votes": 13535,
   "rank": 1
  },
  {
@@ -42,7 +42,7 @@
   "language": "spanish",
   "codec": "MP3",
   "bitrate": 128,
-  "votes": 7537,
+  "votes": 7540,
   "rank": 2
  },
  {
@@ -65,7 +65,7 @@
   "language": "spanish",
   "codec": "MP3",
   "bitrate": 128,
-  "votes": 5084,
+  "votes": 5087,
   "rank": 3
  },
  {
@@ -88,7 +88,7 @@
   "language": "spanish",
   "codec": "AAC+",
   "bitrate": 128,
-  "votes": 4650,
+  "votes": 4651,
   "rank": 4
  },
  {
@@ -114,7 +114,7 @@
   "language": "",
   "codec": "MP3",
   "bitrate": 128,
-  "votes": 2840,
+  "votes": 2843,
   "rank": 5
  },
  {
@@ -137,7 +137,7 @@
   "language": "spanish",
   "codec": "AAC+",
   "bitrate": 36,
-  "votes": 2543,
+  "votes": 2544,
   "rank": 6
  },
  {
@@ -160,7 +160,7 @@
   "language": "spanish",
   "codec": "MP3",
   "bitrate": 96,
-  "votes": 1958,
+  "votes": 1959,
   "rank": 7
  },
  {
@@ -183,7 +183,7 @@
   "language": "",
   "codec": "AAC+",
   "bitrate": 64,
-  "votes": 1770,
+  "votes": 1772,
   "rank": 8
  },
  {
@@ -275,7 +275,7 @@
   "language": "",
   "codec": "AAC+",
   "bitrate": 64,
-  "votes": 1251,
+  "votes": 1252,
   "rank": 12
  },
  {
@@ -298,7 +298,7 @@
   "language": "spanish",
   "codec": "MP3",
   "bitrate": 128,
-  "votes": 1073,
+  "votes": 1074,
   "rank": 13
  },
  {
@@ -325,7 +325,7 @@
   "language": "aymara,spanish",
   "codec": "MP3",
   "bitrate": 128,
-  "votes": 1034,
+  "votes": 1035,
   "rank": 14
  },
  {
@@ -351,7 +351,7 @@
   "language": "",
   "codec": "AAC",
   "bitrate": 96,
-  "votes": 993,
+  "votes": 994,
   "rank": 15
  },
  {
@@ -374,7 +374,7 @@
   "language": "quechua,spanish",
   "codec": "AAC",
   "bitrate": 64,
-  "votes": 794,
+  "votes": 795,
   "rank": 16
  },
  {
@@ -480,7 +480,7 @@
   "language": "",
   "codec": "AAC+",
   "bitrate": 128,
-  "votes": 403,
+  "votes": 404,
   "rank": 20
  },
  {
@@ -636,11 +636,11 @@
   "is_featured": false,
   "website": "https://eslatinoradio.com/",
   "links": {
-   "facebook": "https://www.facebook.com/eslatinoradio",
-   "instagram": "https://www.instagram.com/eslatinoradio/",
-   "tiktok": "https://www.tiktok.com/@eslatinoradio",
+   "youtube": "https://www.youtube.com/@esLatinoRadio",
    "twitter": "https://x.com/esLatinoRadio",
-   "youtube": "https://www.youtube.com/@esLatinoRadio"
+   "tiktok": "https://www.tiktok.com/@eslatinoradio",
+   "instagram": "https://www.instagram.com/eslatinoradio/",
+   "facebook": "https://www.facebook.com/eslatinoradio"
   },
   "programs": [],
   "language": "spanish",
@@ -699,7 +699,7 @@
   "language": "",
   "codec": "AAC+",
   "bitrate": 128,
-  "votes": 171,
+  "votes": 172,
   "rank": 28
  },
  {
@@ -1037,7 +1037,7 @@
   "language": "spanish",
   "codec": "MP3",
   "bitrate": 96,
-  "votes": 44,
+  "votes": 45,
   "rank": 42
  },
  {
@@ -1490,6 +1490,33 @@
   "rank": 60
  },
  {
+  "id": "ef19b711-37b6-4dbb-9820-cb8c3f7a5bc3",
+  "name": "Radio El Deber",
+  "city": "Santa Cruz de la Sierra",
+  "department": "Santa Cruz",
+  "genre": "Bo",
+  "frequency": "103.3 FM",
+  "stream_url": "https://cast5.asurahosting.com/proxy/eldeberm/stream",
+  "secure": true,
+  "logo_url": "https://ui-avatars.com/api/?name=Radio+El+Deber&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "cover_url": "https://pxcdn.eldeber.com.bo/eldeber/092025/1758229699421.jpg",
+  "color": "#8338ec",
+  "description": "Explorá la actualidad de Bolivia en EL DEBER. Noticias de última hora, análisis y reportajes sobre política, economía, deportes y cultura. Mantente informado de las últimas novedades en Santa Cruz, Cochabamba y todo el...",
+  "is_featured": false,
+  "website": "https://eldeber.com.bo",
+  "links": {
+   "facebook": "https://www.facebook.com/GrupoELDEBER",
+   "instagram": "https://www.instagram.com/eldeber.com.bo",
+   "twitter": "https://x.com/@grupoeldeber"
+  },
+  "programs": [],
+  "language": "spanish",
+  "codec": "MP3",
+  "bitrate": 128,
+  "votes": 3,
+  "rank": 61
+ },
+ {
   "id": "7e108fa3-14e4-4eb8-be5c-9c78329112b2",
   "name": "Radio Television Bolivia",
   "city": "",
@@ -1510,7 +1537,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 3,
-  "rank": 61
+  "rank": 62
  },
  {
   "id": "f1333715-398c-4f6a-b4af-b318af52fd48",
@@ -1533,7 +1560,7 @@
   "codec": "AAC",
   "bitrate": 128,
   "votes": 2,
-  "rank": 62
+  "rank": 63
  },
  {
   "id": "9e87e1b4-a9a9-4967-b90c-6f151cb34ccb",
@@ -1560,7 +1587,7 @@
   "codec": "MP3",
   "bitrate": 96,
   "votes": 2,
-  "rank": 63
+  "rank": 64
  },
  {
   "id": "f19ed716-60a1-45c0-ab79-c3b13181fd1d",
@@ -1583,7 +1610,7 @@
   "codec": "AAC+",
   "bitrate": 104,
   "votes": 2,
-  "rank": 64
+  "rank": 65
  },
  {
   "id": "b1ac8464-f63b-41c8-be00-db7ecf37b189",
@@ -1601,33 +1628,6 @@
   "is_featured": false,
   "website": "",
   "links": {},
-  "programs": [],
-  "language": "spanish",
-  "codec": "MP3",
-  "bitrate": 128,
-  "votes": 2,
-  "rank": 65
- },
- {
-  "id": "ef19b711-37b6-4dbb-9820-cb8c3f7a5bc3",
-  "name": "Radio El Deber",
-  "city": "Santa Cruz de la Sierra",
-  "department": "Santa Cruz",
-  "genre": "Bo",
-  "frequency": "103.3 FM",
-  "stream_url": "https://cast5.asurahosting.com/proxy/eldeberm/stream",
-  "secure": true,
-  "logo_url": "https://ui-avatars.com/api/?name=Radio+El+Deber&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-  "cover_url": "https://pxcdn.eldeber.com.bo/eldeber/092025/1758229699421.jpg",
-  "color": "#8338ec",
-  "description": "Explorá la actualidad de Bolivia en EL DEBER. Noticias de última hora, análisis y reportajes sobre política, economía, deportes y cultura. Mantente informado de las últimas novedades en Santa Cruz, Cochabamba y todo el...",
-  "is_featured": false,
-  "website": "https://eldeber.com.bo",
-  "links": {
-   "facebook": "https://www.facebook.com/GrupoELDEBER",
-   "instagram": "https://www.instagram.com/eldeber.com.bo",
-   "twitter": "https://x.com/@grupoeldeber"
-  },
   "programs": [],
   "language": "spanish",
   "codec": "MP3",
@@ -1727,7 +1727,7 @@
   "programs": [],
   "language": "spanish",
   "codec": "AAC",
-  "bitrate": 128,
+  "bitrate": 96,
   "votes": 2,
   "rank": 70
  },
@@ -1755,6 +1755,31 @@
   "rank": 71
  },
  {
+  "id": "57991834-7198-4212-af40-ad83e7daa87b",
+  "name": "Radio Letanias 102.3 Fm \"La Mas Popular\" HD",
+  "city": "Viacha",
+  "department": "La Paz",
+  "genre": "Bo",
+  "frequency": "102.3 FM",
+  "stream_url": "https://stream.zeno.fm/xvheemangzzuv",
+  "secure": true,
+  "logo_url": "https://ui-avatars.com/api/?name=Radio+Letanias+102.3+Fm+%22La+Mas+Popular%22&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "cover_url": "",
+  "color": "#e63946",
+  "description": "",
+  "is_featured": false,
+  "website": "https://prodhcam.wixsite.com/radioletanias",
+  "links": {
+   "facebook": "https://es-la.facebook.com/RadioLetaniasViacha/"
+  },
+  "programs": [],
+  "language": "spanish",
+  "codec": "MP3",
+  "bitrate": 128,
+  "votes": 2,
+  "rank": 72
+ },
+ {
   "id": "c7a0ea30-245c-4369-9f40-ece49d0fd245",
   "name": "Radio Mega Rurrenabaque",
   "city": "Trinidad",
@@ -1775,7 +1800,7 @@
   "codec": "MP3",
   "bitrate": 112,
   "votes": 2,
-  "rank": 72
+  "rank": 73
  },
  {
   "id": "cf886773-a75f-4df4-9265-94bb23dff7ca",
@@ -1798,7 +1823,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 2,
-  "rank": 73
+  "rank": 74
  },
  {
   "id": "db442657-a03a-4120-9dc0-627f97d68faf",
@@ -1821,7 +1846,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 2,
-  "rank": 74
+  "rank": 75
  },
  {
   "id": "3d9747b6-16a4-4f46-bf12-eaa7928a7db3",
@@ -1842,9 +1867,9 @@
   "programs": [],
   "language": "",
   "codec": "AAC",
-  "bitrate": 2276,
+  "bitrate": 2351,
   "votes": 2,
-  "rank": 75
+  "rank": 76
  },
  {
   "id": "e3c6e013-0019-40cd-aade-c6dbefef8575",
@@ -1867,7 +1892,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 1,
-  "rank": 76
+  "rank": 77
  },
  {
   "id": "998b830a-6203-415f-98d5-f70610d2a1d3",
@@ -1890,7 +1915,7 @@
   "codec": "AAC",
   "bitrate": 128,
   "votes": 1,
-  "rank": 77
+  "rank": 78
  },
  {
   "id": "959a63c3-57e3-40f3-95db-1ecf2956a07c",
@@ -1913,7 +1938,7 @@
   "codec": "MP3",
   "bitrate": 160,
   "votes": 1,
-  "rank": 78
+  "rank": 79
  },
  {
   "id": "0b5f05a5-2ba4-4dd8-a605-c6fcb1851bb6",
@@ -1936,7 +1961,7 @@
   "codec": "MP3",
   "bitrate": 80,
   "votes": 1,
-  "rank": 79
+  "rank": 80
  },
  {
   "id": "7cde0a5e-c94b-4280-b8df-96261e720b1f",
@@ -1957,9 +1982,9 @@
   "programs": [],
   "language": "spanish",
   "codec": "AAC",
-  "bitrate": 48,
+  "bitrate": 128,
   "votes": 1,
-  "rank": 80
+  "rank": 81
  },
  {
   "id": "20946309-05cd-4710-bba9-57b0987617b6",
@@ -1982,7 +2007,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 1,
-  "rank": 81
+  "rank": 82
  },
  {
   "id": "23e60d4a-8a80-4513-b4dc-8531ec2e8a00",
@@ -2005,7 +2030,7 @@
   "codec": "AAC",
   "bitrate": 96,
   "votes": 1,
-  "rank": 82
+  "rank": 83
  },
  {
   "id": "a9f830b8-06bc-4d6a-b255-44878f8ba874",
@@ -2028,7 +2053,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 1,
-  "rank": 83
+  "rank": 84
  },
  {
   "id": "c5703c6b-2d90-4f22-af1a-d33d3cac8d97",
@@ -2051,7 +2076,7 @@
   "codec": "MP3",
   "bitrate": 112,
   "votes": 1,
-  "rank": 84
+  "rank": 85
  },
  {
   "id": "b70ed91a-a0c3-40b9-abe1-d5a5c856bc5f",
@@ -2074,7 +2099,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 1,
-  "rank": 85
+  "rank": 86
  },
  {
   "id": "4647f586-14d1-45ce-9c0e-16e009b10b14",
@@ -2097,7 +2122,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 1,
-  "rank": 86
+  "rank": 87
  },
  {
   "id": "d89b1354-3ae1-4cfe-9a61-f5dcca80b8f6",
@@ -2125,7 +2150,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 1,
-  "rank": 87
+  "rank": 88
  },
  {
   "id": "6dca19af-4c1c-4de9-b907-dbe47b74cc92",
@@ -2148,7 +2173,7 @@
   "codec": "AAC+",
   "bitrate": 128,
   "votes": 1,
-  "rank": 88
+  "rank": 89
  },
  {
   "id": "ae312ed0-f145-4d3a-9d07-d666cc3a48ef",
@@ -2171,7 +2196,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 1,
-  "rank": 89
+  "rank": 90
  },
  {
   "id": "0bf04a6e-74d9-494f-895b-17c1a8b883b4",
@@ -2194,7 +2219,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 1,
-  "rank": 90
+  "rank": 91
  },
  {
   "id": "31267d19-361a-4636-9474-3d39096eeba8",
@@ -2217,7 +2242,7 @@
   "codec": "AAC+",
   "bitrate": 128,
   "votes": 1,
-  "rank": 91
+  "rank": 92
  },
  {
   "id": "5447f604-82e3-45d5-ba15-bc81b5e3ef17",
@@ -2240,7 +2265,7 @@
   "codec": "AAC+",
   "bitrate": 48,
   "votes": 1,
-  "rank": 92
+  "rank": 93
  },
  {
   "id": "03905bc4-5963-437f-ac2e-f9bd3e12e978",
@@ -2263,7 +2288,7 @@
   "codec": "AAC+",
   "bitrate": 96,
   "votes": 1,
-  "rank": 93
+  "rank": 94
  },
  {
   "id": "f48d5e9e-ffc5-47cd-9517-72bc5a06da0e",
@@ -2286,7 +2311,7 @@
   "codec": "AAC",
   "bitrate": 128,
   "votes": 1,
-  "rank": 94
+  "rank": 95
  },
  {
   "id": "675d64d1-d7cc-4b2e-a265-70fa8b4b96c7",
@@ -2309,7 +2334,7 @@
   "codec": "AAC",
   "bitrate": 128,
   "votes": 1,
-  "rank": 95
+  "rank": 96
  },
  {
   "id": "d59a6534-38a6-4626-ac01-e952b6f398ac",
@@ -2332,7 +2357,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 1,
-  "rank": 96
+  "rank": 97
  },
  {
   "id": "5817a688-d5a7-465a-8890-24f3caf45b3d",
@@ -2355,7 +2380,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 1,
-  "rank": 97
+  "rank": 98
  },
  {
   "id": "7e9147d3-b3ae-49d2-8e22-402bd00e7e3f",
@@ -2373,31 +2398,6 @@
   "is_featured": false,
   "website": "",
   "links": {},
-  "programs": [],
-  "language": "spanish",
-  "codec": "MP3",
-  "bitrate": 128,
-  "votes": 1,
-  "rank": 98
- },
- {
-  "id": "57991834-7198-4212-af40-ad83e7daa87b",
-  "name": "Radio Letanias 102.3 Fm \"La Mas Popular\" HD",
-  "city": "Viacha",
-  "department": "La Paz",
-  "genre": "Bo",
-  "frequency": "102.3 FM",
-  "stream_url": "https://stream.zeno.fm/xvheemangzzuv",
-  "secure": true,
-  "logo_url": "https://ui-avatars.com/api/?name=Radio+Letanias+102.3+Fm+%22La+Mas+Popular%22&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-  "cover_url": "",
-  "color": "#e63946",
-  "description": "",
-  "is_featured": false,
-  "website": "https://prodhcam.wixsite.com/radioletanias",
-  "links": {
-   "facebook": "https://es-la.facebook.com/RadioLetaniasViacha/"
-  },
   "programs": [],
   "language": "spanish",
   "codec": "MP3",
@@ -2634,8 +2634,8 @@
   "links": {},
   "programs": [],
   "language": "spanish",
-  "codec": "MP3",
-  "bitrate": 320,
+  "codec": "AAC",
+  "bitrate": 64,
   "votes": 0,
   "rank": 109
  },
@@ -2648,15 +2648,13 @@
   "frequency": "",
   "stream_url": "https://emiteradio.com/proxy/prensalp?mp=/stream",
   "secure": true,
-  "logo_url": "https://aplp.org.bo/wp-content/uploads/2022/12/cropped-ico-180x180.jpg",
+  "logo_url": "",
   "cover_url": "",
   "color": "#2a9d8f",
   "description": "",
   "is_featured": false,
   "website": "https://aplp.org.bo/",
-  "links": {
-   "facebook": "https://www.facebook.com/asociaciondeperiodistas.aplp"
-  },
+  "links": {},
   "programs": [],
   "language": "",
   "codec": "",
@@ -2997,29 +2995,6 @@
   "rank": 124
  },
  {
-  "id": "rg-gpj57rZK",
-  "name": "Indoamérica La Radio 103.9 FM",
-  "city": "Potosi",
-  "department": "Potosí",
-  "genre": "Variada",
-  "frequency": "103.9 FM",
-  "stream_url": "https://live.turadiotv.com/8160/stream",
-  "secure": true,
-  "logo_url": "https://www.indoamericalaradio.com/icon-192x192.png",
-  "cover_url": "",
-  "color": "#f4a300",
-  "description": "app indoamerica",
-  "is_featured": false,
-  "website": "https://www.indoamericalaradio.com",
-  "links": {},
-  "programs": [],
-  "language": "",
-  "codec": "",
-  "bitrate": 0,
-  "votes": 0,
-  "rank": 125
- },
- {
   "id": "rg-hqmodV7S",
   "name": "La Cruz Tarija FM 92.8",
   "city": "Tarija",
@@ -3043,7 +3018,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 126
+  "rank": 125
  },
  {
   "id": "rg-JxpbtXC8",
@@ -3068,7 +3043,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 127
+  "rank": 126
  },
  {
   "id": "497da112-b10b-45a6-b9a1-bcc10fb31fa9",
@@ -3091,7 +3066,7 @@
   "codec": "AAC+",
   "bitrate": 112,
   "votes": 0,
-  "rank": 128
+  "rank": 127
  },
  {
   "id": "698ec31f-ad8f-459c-b467-ed9827e14f12",
@@ -3114,7 +3089,7 @@
   "codec": "MP3",
   "bitrate": 0,
   "votes": 0,
-  "rank": 129
+  "rank": 128
  },
  {
   "id": "4b6831d7-c28a-4210-94b3-f2197ca71044",
@@ -3137,7 +3112,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 130
+  "rank": 129
  },
  {
   "id": "rg-e0blGU5L",
@@ -3160,7 +3135,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 131
+  "rank": 130
  },
  {
   "id": "e0187c39-e032-4c05-9bcc-bda525dc7100",
@@ -3183,7 +3158,7 @@
   "codec": "MP3",
   "bitrate": 192,
   "votes": 0,
-  "rank": 132
+  "rank": 131
  },
  {
   "id": "rg-JDD4JiK2",
@@ -3206,7 +3181,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 133
+  "rank": 132
  },
  {
   "id": "rg-QGmFWyrj",
@@ -3234,7 +3209,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 134
+  "rank": 133
  },
  {
   "id": "b9257541-f542-40b2-9067-64c9979b09e9",
@@ -3257,7 +3232,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 135
+  "rank": 134
  },
  {
   "id": "b82efaec-e099-4823-adb8-23fd5eeee229",
@@ -3277,10 +3252,10 @@
   "links": {},
   "programs": [],
   "language": "spanish",
-  "codec": "AAC",
-  "bitrate": 96,
+  "codec": "MP3",
+  "bitrate": 128,
   "votes": 0,
-  "rank": 136
+  "rank": 135
  },
  {
   "id": "rg-yKNCVhBN",
@@ -3303,7 +3278,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 137
+  "rank": 136
  },
  {
   "id": "863c09a6-cef8-42cc-a1a1-6e580b6446aa",
@@ -3326,7 +3301,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 138
+  "rank": 137
  },
  {
   "id": "a5a07511-7310-435a-ac31-182c6dc6db77",
@@ -3349,7 +3324,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 139
+  "rank": 138
  },
  {
   "id": "2549fa31-ee00-4082-9e34-65ccaf4db92d",
@@ -3372,7 +3347,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 140
+  "rank": 139
  },
  {
   "id": "rg-YfFcwOfd",
@@ -3395,7 +3370,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 141
+  "rank": 140
  },
  {
   "id": "rg-Uvz0Cr_q",
@@ -3418,7 +3393,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 142
+  "rank": 141
  },
  {
   "id": "rg-KDOGKaWO",
@@ -3441,7 +3416,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 143
+  "rank": 142
  },
  {
   "id": "eb954ea6-7c56-4890-90a9-702a962db7bf",
@@ -3464,7 +3439,7 @@
   "codec": "MP3",
   "bitrate": 160,
   "votes": 0,
-  "rank": 144
+  "rank": 143
  },
  {
   "id": "rg-JjdWc77c",
@@ -3487,7 +3462,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 145
+  "rank": 144
  },
  {
   "id": "98fe94d1-c5d4-49e1-b83e-63c7d22ec60b",
@@ -3510,7 +3485,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 146
+  "rank": 145
  },
  {
   "id": "rg-k1gTOIPC",
@@ -3521,21 +3496,19 @@
   "frequency": "",
   "stream_url": "https://emiteradio.com/proxy/cabina365?mp=/stream",
   "secure": true,
-  "logo_url": "https://cabina365.com/wp-content/uploads/2026/09/cropped-Logo-Cabina-Redondeado-180x180.png",
+  "logo_url": "",
   "cover_url": "",
   "color": "#118ab2",
   "description": "",
   "is_featured": false,
-  "website": "https://cabina365.com/",
-  "links": {
-   "facebook": "https://www.facebook.com/cabina365"
-  },
+  "website": "https://www.cabina365.com",
+  "links": {},
   "programs": [],
   "language": "",
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 147
+  "rank": 146
  },
  {
   "id": "rg-5lrF1tlK",
@@ -3560,7 +3533,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 148
+  "rank": 147
  },
  {
   "id": "rg-91EvcAwS",
@@ -3589,7 +3562,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 149
+  "rank": 148
  },
  {
   "id": "rg-kK_RMFBs",
@@ -3612,7 +3585,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 150
+  "rank": 149
  },
  {
   "id": "rg-SW-CmQnN",
@@ -3640,7 +3613,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 151
+  "rank": 150
  },
  {
   "id": "rg-3GSJW7Gh",
@@ -3663,7 +3636,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 152
+  "rank": 151
  },
  {
   "id": "rg-iRPMuqCi",
@@ -3686,7 +3659,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 153
+  "rank": 152
  },
  {
   "id": "bbd5e5ab-8f41-41ac-8750-e9fa30dbaf6d",
@@ -3709,7 +3682,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 154
+  "rank": 153
  },
  {
   "id": "rg-zABCk1nd",
@@ -3735,7 +3708,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 155
+  "rank": 154
  },
  {
   "id": "rg-C4Euo8Vv",
@@ -3764,7 +3737,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 156
+  "rank": 155
  },
  {
   "id": "rg-GcUE049D",
@@ -3787,7 +3760,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 157
+  "rank": 156
  },
  {
   "id": "584e060e-cb60-4961-9176-dbf342893a60",
@@ -3810,7 +3783,7 @@
   "codec": "MP3",
   "bitrate": 96,
   "votes": 0,
-  "rank": 158
+  "rank": 157
  },
  {
   "id": "rg-x3ffCyI2",
@@ -3833,7 +3806,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 159
+  "rank": 158
  },
  {
   "id": "rg-rM06pIMf",
@@ -3862,7 +3835,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 160
+  "rank": 159
  },
  {
   "id": "rg-fXrYn4KQ",
@@ -3888,7 +3861,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 161
+  "rank": 160
  },
  {
   "id": "78d8ee76-f939-4673-82d9-90ed64a73ce7",
@@ -3910,6 +3883,29 @@
   "language": "spanish",
   "codec": "MP3",
   "bitrate": 128,
+  "votes": 0,
+  "rank": 161
+ },
+ {
+  "id": "rg-eLOFCHA1",
+  "name": "Radio Guadalquivir",
+  "city": "Tarija",
+  "department": "Tarija",
+  "genre": "Variada",
+  "frequency": "",
+  "stream_url": "https://web2.centaury.cl:19995/stream",
+  "secure": true,
+  "logo_url": "https://radioguadalquivir.com.bo/wp-content/uploads/2025/04/cropped-435977574_993620996096896_6940715237738206926_n-1-1-180x180.png",
+  "cover_url": "",
+  "color": "#ef476f",
+  "description": "",
+  "is_featured": false,
+  "website": "https://radioguadalquivir.com.bo/",
+  "links": {},
+  "programs": [],
+  "language": "",
+  "codec": "",
+  "bitrate": 0,
   "votes": 0,
   "rank": 162
  },
@@ -4633,35 +4629,6 @@
   "rank": 191
  },
  {
-  "id": "rg-pk29fLnA",
-  "name": "Red Chuquisaqueña 105.7 FM",
-  "city": "Sucre",
-  "department": "Chuquisaca",
-  "genre": "Variada",
-  "frequency": "105.7 FM",
-  "stream_url": "https://vivo.xn--redchuquisaquea-crb.com/listen/redchuqui/radio.mp3",
-  "secure": true,
-  "logo_url": "https://xn--redchuquisaquea-crb.com/wp-content/uploads/2025/05/cropped-logo-con-transparencia-solo-1-180x180.png",
-  "cover_url": "https://xn--redchuquisaquea-crb.com/wp-content/uploads/2026/10/PORTADA-YT-1024x576.jpg",
-  "color": "#e63946",
-  "description": "",
-  "is_featured": false,
-  "website": "https://xn--redchuquisaquea-crb.com",
-  "links": {
-   "facebook": "https://facebook.com/redchuqui",
-   "instagram": "https://instagram.com/redchuqui",
-   "tiktok": "https://www.tiktok.com/@redchuqui",
-   "twitter": "https://twitter.com/redchuqui",
-   "youtube": "https://youtube.com/@redchuqui?sub_confirmation=1"
-  },
-  "programs": [],
-  "language": "",
-  "codec": "",
-  "bitrate": 0,
-  "votes": 0,
-  "rank": 192
- },
- {
   "id": "9e9123f6-156b-45b8-a601-c230f38a1412",
   "name": "Retro 90 Music",
   "city": "",
@@ -4682,7 +4649,7 @@
   "codec": "AAC",
   "bitrate": 56,
   "votes": 0,
-  "rank": 193
+  "rank": 192
  },
  {
   "id": "e88bd957-8f3e-4082-8c67-a1b29348442e",
@@ -4705,7 +4672,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 194
+  "rank": 193
  },
  {
   "id": "rg-09abGSAq",
@@ -4731,7 +4698,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 195
+  "rank": 194
  },
  {
   "id": "rg-NKH5TRjS",
@@ -4756,7 +4723,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 196
+  "rank": 195
  },
  {
   "id": "rg-p2OIroTw",
@@ -4779,7 +4746,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 197
+  "rank": 196
  },
  {
   "id": "4cca9544-5925-41e2-b4cd-235dac57abd2",
@@ -4802,7 +4769,7 @@
   "codec": "MP3",
   "bitrate": 80,
   "votes": 0,
-  "rank": 198
+  "rank": 197
  },
  {
   "id": "rg-mTvfeeYk",
@@ -4832,6 +4799,6 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 199
+  "rank": 198
  }
 ]

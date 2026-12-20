@@ -508,7 +508,7 @@
   "website": "https://www.estelarfm.com/"
  },
  "68e78c21-ad96-4fe2-a425-a81ddd551b3e": {
-  "checked": 1795099815,
+  "checked": 1797765515,
   "color": "",
   "cover_url": "",
   "description": "esLatino Radio la estación que Vive En Ti, 24/7 de los éxitos del Mundo Latino.",
@@ -822,7 +822,7 @@
   "ok": false
  },
  "c7a0ea30-245c-4369-9f40-ece49d0fd245": {
-  "checked": 1795099815,
+  "checked": 1797765515,
   "color": "",
   "cover_url": "",
   "description": "",
@@ -858,7 +858,7 @@
   "website": "https://radiosangabriel.org.bo/?id=am"
  },
  "cb1fb8a2-99eb-457a-9628-04f7cba06958": {
-  "checked": 1797109885,
+  "checked": 1797765515,
   "ok": false
  },
  "cbbc409c-bff4-4f59-a07a-5b690cb8ebc8": {
@@ -1554,7 +1554,7 @@
   "website": "https://mundial.fm/"
  },
  "rg-Uvz0Cr_q": {
-  "checked": 1795099816,
+  "checked": 1797765515,
   "color": "",
   "cover_url": "",
   "description": "",
@@ -1616,6 +1616,16 @@
  "rg-e0blGU5L": {
   "checked": 1797678619,
   "ok": false
+ },
+ "rg-eLOFCHA1": {
+  "checked": 1797765515,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {},
+  "logo_url": "https://radioguadalquivir.com.bo/wp-content/uploads/2025/04/cropped-435977574_993620996096896_6940715237738206926_n-1-1-180x180.png",
+  "ok": true,
+  "website": "https://radioguadalquivir.com.bo/"
  },
  "rg-ew7wWBdd": {
   "checked": 1797028488,
@@ -1682,16 +1692,6 @@
   "ok": true,
   "website": "https://impactobolivia.com"
  },
- "rg-gpj57rZK": {
-  "checked": 1797438348,
-  "color": "",
-  "cover_url": "",
-  "description": "app indoamerica",
-  "links": {},
-  "logo_url": "https://www.indoamericalaradio.com/icon-192x192.png",
-  "ok": true,
-  "website": "https://www.indoamericalaradio.com"
- },
  "rg-hqmodV7S": {
   "checked": 1797028488,
   "color": "",
@@ -1716,16 +1716,8 @@
   "website": "https://www.contemporaneadigital.com"
  },
  "rg-k1gTOIPC": {
-  "checked": 1795099815,
-  "color": "",
-  "cover_url": "",
-  "description": "",
-  "links": {
-   "facebook": "https://www.facebook.com/cabina365"
-  },
-  "logo_url": "https://cabina365.com/wp-content/uploads/2026/09/cropped-Logo-Cabina-Redondeado-180x180.png",
-  "ok": true,
-  "website": "https://cabina365.com/"
+  "checked": 1797765515,
+  "ok": false
  },
  "rg-kK_RMFBs": {
   "checked": 1797028490,
@@ -1738,7 +1730,7 @@
   "website": "https://grupocentro.com.bo"
  },
  "rg-lJTZeyiD": {
-  "checked": 1795099815,
+  "checked": 1797765515,
   "color": "",
   "cover_url": "https://codigowm.com/wp-content/uploads/2025/08/slide1-1068x601-1.png",
   "description": "Explora la mejor selección de Radio en linea y disfruta de tus programas favoritos en cualquier momento.",
@@ -1777,22 +1769,6 @@
  "rg-p2OIroTw": {
   "checked": 1797678619,
   "ok": false
- },
- "rg-pk29fLnA": {
-  "checked": 1797109885,
-  "color": "",
-  "cover_url": "https://xn--redchuquisaquea-crb.com/wp-content/uploads/2026/10/PORTADA-YT-1024x576.jpg",
-  "description": "",
-  "links": {
-   "facebook": "https://facebook.com/redchuqui",
-   "instagram": "https://instagram.com/redchuqui",
-   "tiktok": "https://www.tiktok.com/@redchuqui",
-   "twitter": "https://twitter.com/redchuqui",
-   "youtube": "https://youtube.com/@redchuqui?sub_confirmation=1"
-  },
-  "logo_url": "https://xn--redchuquisaquea-crb.com/wp-content/uploads/2025/05/cropped-logo-con-transparencia-solo-1-180x180.png",
-  "ok": true,
-  "website": "https://xn--redchuquisaquea-crb.com"
  },
  "rg-rM06pIMf": {
   "checked": 1797438348,
@@ -1848,16 +1824,8 @@
   "website": "https://deltaboliviainstitucion.org"
  },
  "rg-zBGCTZb6": {
-  "checked": 1795099815,
-  "color": "",
-  "cover_url": "",
-  "description": "",
-  "links": {
-   "facebook": "https://www.facebook.com/asociaciondeperiodistas.aplp"
-  },
-  "logo_url": "https://aplp.org.bo/wp-content/uploads/2022/12/cropped-ico-180x180.jpg",
-  "ok": true,
-  "website": "https://aplp.org.bo/"
+  "checked": 1797765515,
+  "ok": false
  },
  "rg-zUVVsrF3": {
   "checked": 1797678618,
