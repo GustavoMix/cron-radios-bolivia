@@ -248,16 +248,6 @@
   "checked": 1797594167,
   "ok": false
  },
- "351d3f42-337c-4f00-a088-7a49d939ef1b": {
-  "checked": 1797028481,
-  "color": "",
-  "cover_url": "",
-  "description": "",
-  "links": {},
-  "logo_url": "",
-  "ok": true,
-  "website": "https://fmlapaz.bo/"
- },
  "357a4484-2848-4d71-8588-1391928c92c4": {
   "checked": 1797028483,
   "color": "",
@@ -280,10 +270,6 @@
  },
  "393427ab-ca2d-11e8-a54a-52543be04c81": {
   "checked": 1797678618,
-  "ok": false
- },
- "3b0f4a70-c789-4c64-aaa9-66bf7c688afb": {
-  "checked": 1797594167,
   "ok": false
  },
  "3cfb8d49-ac94-490c-9075-84d8965b0272": {
@@ -309,6 +295,10 @@
   "logo_url": "",
   "ok": true,
   "website": "https://grupocentro.com.bo/"
+ },
+ "3ddb2073-6273-41d8-850d-8ca01e81b6aa": {
+  "checked": 1797944731,
+  "ok": false
  },
  "3e784b7f-9d21-4ef6-a076-2bec7874c164": {
   "checked": 1797028485,
@@ -395,6 +385,20 @@
  "5447f604-82e3-45d5-ba15-bc81b5e3ef17": {
   "checked": 1797678618,
   "ok": false
+ },
+ "55752904-d5b9-4bc6-9cb5-3c26d8e40a54": {
+  "checked": 1797944731,
+  "color": "",
+  "cover_url": "",
+  "description": "Radio Clássica FM 106.9 - Donde viven los famosos. Transmisión en vivo desde Santa Cruz de la Sierra, Bolivia. Los mejores éxitos del rock y pop de los 70, 80 y 90.",
+  "links": {
+   "facebook": "https://www.facebook.com/Classica106.9",
+   "instagram": "https://www.instagram.com/classica106.9",
+   "twitter": "https://twitter.com/RadioClassicaFM"
+  },
+  "logo_url": "https://www.classicafm.com/assets/images/favicon.png",
+  "ok": true,
+  "website": "https://www.classicafm.com/"
  },
  "5702c958-7e30-4b21-8467-2973927c4e00": {
   "checked": 1797028482,
@@ -817,6 +821,22 @@
   "checked": 1797594167,
   "ok": false
  },
+ "c55c2fba-1807-48ad-84e9-911eb5721979": {
+  "checked": 1797944731,
+  "color": "",
+  "cover_url": "https://fmlapaz.bo/wp-content/uploads/2026/04/LOGO-LA-PAZ-MEDIA-redondo-RRSS.png",
+  "description": "REDES SOCIALES Warning: Undefined variable $count in /home/fmlapazc/fmlapaz.bo/wp-content/plugins/penci-framework/inc/social-counter/social-counter.php on line 407 Warning: Undefined variable $count in...",
+  "links": {
+   "facebook": "https://www.facebook.com/lapazmedia967",
+   "instagram": "https://instagram.com/lapazmedia967",
+   "tiktok": "https://www.tiktok.com/@lapazmedia967",
+   "twitter": "https://twitter.com/lapazmedia967",
+   "youtube": "https://www.youtube.com/@lapazmedia967"
+  },
+  "logo_url": "https://fmlapaz.bo/wp-content/uploads/2017/11/cropped-LOGO-LPM-512x512-1-180x180.png",
+  "ok": true,
+  "website": "https://fmlapaz.bo/en-vivo/"
+ },
  "c5703c6b-2d90-4f22-af1a-d33d3cac8d97": {
   "checked": 1797594167,
   "ok": false
@@ -934,16 +954,6 @@
   "checked": 1797678618,
   "ok": false
  },
- "db442657-a03a-4120-9dc0-627f97d68faf": {
-  "checked": 1797028486,
-  "color": "",
-  "cover_url": "https://image.jimcdn.com/app/cms/image/transf/dimension=2000x1500:format=jpg/path/sb220ff48f8d740e6/backgroundarea/ib29a3dc42009ce4a/version/1467927592/image.jpg",
-  "description": "Durante la última década, “Thriller” fue el disco más vendido de la historia. Luego del impactante fallecimiento de Michael Jackson en el año 2009, los ingresos del “Rey del Pop” ascendieron como la espuma, por lo que...",
-  "links": {},
-  "logo_url": "https://ui-avatars.com/api/?name=Radio+Oxigeno&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-  "ok": true,
-  "website": "https://oxigenofm.jimdofree.com"
- },
  "dbf22f7d-360c-4fba-9fe7-58e395d1ec1f": {
   "checked": 1796276866,
   "color": "",
@@ -1031,6 +1041,16 @@
   "checked": 1797594167,
   "ok": false
  },
+ "e5e6d25d-a622-480e-9bf1-68b280607782": {
+  "checked": 1797944731,
+  "color": "",
+  "cover_url": "https://image.jimcdn.com/app/cms/image/transf/dimension=2000x1500:format=jpg/path/sb220ff48f8d740e6/backgroundarea/ib29a3dc42009ce4a/version/1467927592/image.jpg",
+  "description": "Durante la última década, “Thriller” fue el disco más vendido de la historia. Luego del impactante fallecimiento de Michael Jackson en el año 2009, los ingresos del “Rey del Pop” ascendieron como la espuma, por lo que...",
+  "links": {},
+  "logo_url": "https://ui-avatars.com/api/?name=Oxigeno%2FRadio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "ok": true,
+  "website": "https://oxigenofm.jimdofree.com"
+ },
  "e6c16e35-2ab3-4f75-a915-f3fcabaa6f68": {
   "checked": 1797678618,
   "ok": false
@@ -1099,10 +1119,6 @@
   "ok": true,
   "website": "https://eresradio.bo/"
  },
- "f1333715-398c-4f6a-b4af-b318af52fd48": {
-  "checked": 1797594167,
-  "ok": false
- },
  "f19ed716-60a1-45c0-ab79-c3b13181fd1d": {
   "checked": 1796276865,
   "color": "",
@@ -1146,20 +1162,6 @@
   "ok": true,
   "website": "https://zeno.fm/radio/24dejulio/"
  },
- "fb939ceb-5117-4af5-b6c5-ebc188bd809e": {
-  "checked": 1797028482,
-  "color": "",
-  "cover_url": "",
-  "description": "Radio Clássica FM 106.9 - Donde viven los famosos. Transmisión en vivo desde Santa Cruz de la Sierra, Bolivia. Los mejores éxitos del rock y pop de los 70, 80 y 90.",
-  "links": {
-   "facebook": "https://www.facebook.com/Classica106.9",
-   "instagram": "https://www.instagram.com/classica106.9",
-   "twitter": "https://twitter.com/RadioClassicaFM"
-  },
-  "logo_url": "https://www.classicafm.com/assets/images/favicon.png",
-  "ok": true,
-  "website": "https://www.classicafm.com/"
- },
  "fbf15cba-dfde-4bce-bc70-8f556154924e": {
   "checked": 1797028483,
   "color": "",
@@ -1181,6 +1183,10 @@
   "logo_url": "https://zeno.fm/apple-touch-icon.png",
   "ok": true,
   "website": "https://zeno.fm/radio/radio-supermixj/"
+ },
+ "ffece55e-4507-4ce8-9cc3-cc5482570ed4": {
+  "checked": 1797944731,
+  "ok": false
  },
  "rg-09abGSAq": {
   "checked": 1797193908,
@@ -1217,6 +1223,20 @@
   "logo_url": "",
   "ok": true,
   "website": "https://www.radioritmo98.com"
+ },
+ "rg-19j7szQa": {
+  "checked": 1797944731,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {
+   "facebook": "https://www.facebook.com/Radio-Integraci%C3%B3n-640-AM-524275041268579",
+   "twitter": "https://twitter.com/integracion640",
+   "youtube": "https://www.youtube.com/channel/UCTFFjnbcYyU0trRtDB7KBag"
+  },
+  "logo_url": "",
+  "ok": true,
+  "website": "https://www.radiointegracion.com"
  },
  "rg-2TggHcdB": {
   "checked": 1797678618,
@@ -1410,6 +1430,16 @@
   "ok": true,
   "website": "https://zeno.fm/radio/bartolina-tv/"
  },
+ "rg-LBfuSOOq": {
+  "checked": 1797944731,
+  "color": "",
+  "cover_url": "https://www.radioguadalupellallagua.com/assets/redes.png",
+  "description": "Las Mejores Radios del Momento",
+  "links": {},
+  "logo_url": "https://www.radioguadalupellallagua.com/assets/favicon.png",
+  "ok": true,
+  "website": "https://www.radioguadalupellallagua.com"
+ },
  "rg-M10tiQe3": {
   "checked": 1797678619,
   "ok": false
@@ -1495,21 +1525,6 @@
   "logo_url": "",
   "ok": true,
   "website": "https://www.radioplaybolivia.com/"
- },
- "rg-SW-CmQnN": {
-  "checked": 1797438348,
-  "color": "",
-  "cover_url": "",
-  "description": "Conéctate a nuestra señal y escucha la voz de nuestras comunidades.",
-  "links": {
-   "facebook": "https://www.facebook.com/RadioCepra/",
-   "tiktok": "https://www.tiktok.com/@cepra_bolivia",
-   "whatsapp": "https://wa.me/59172241321",
-   "youtube": "https://www.youtube.com/@cepra6714"
-  },
-  "logo_url": "",
-  "ok": true,
-  "website": "https://ceprabolivia.org/radio"
  },
  "rg-UWTtw0W5": {
   "checked": 1797438348,
