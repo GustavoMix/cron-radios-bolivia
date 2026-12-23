@@ -1430,16 +1430,6 @@
   "ok": true,
   "website": "https://zeno.fm/radio/bartolina-tv/"
  },
- "rg-LBfuSOOq": {
-  "checked": 1797944731,
-  "color": "",
-  "cover_url": "https://www.radioguadalupellallagua.com/assets/redes.png",
-  "description": "Las Mejores Radios del Momento",
-  "links": {},
-  "logo_url": "https://www.radioguadalupellallagua.com/assets/favicon.png",
-  "ok": true,
-  "website": "https://www.radioguadalupellallagua.com"
- },
  "rg-M10tiQe3": {
   "checked": 1797678619,
   "ok": false
@@ -1525,6 +1515,21 @@
   "logo_url": "",
   "ok": true,
   "website": "https://www.radioplaybolivia.com/"
+ },
+ "rg-SW-CmQnN": {
+  "checked": 1798030142,
+  "color": "",
+  "cover_url": "",
+  "description": "Conéctate a nuestra señal y escucha la voz de nuestras comunidades.",
+  "links": {
+   "facebook": "https://www.facebook.com/RadioCepra/",
+   "tiktok": "https://www.tiktok.com/@cepra_bolivia",
+   "whatsapp": "https://wa.me/59172241321",
+   "youtube": "https://www.youtube.com/@cepra6714"
+  },
+  "logo_url": "",
+  "ok": true,
+  "website": "https://ceprabolivia.org/radio"
  },
  "rg-UWTtw0W5": {
   "checked": 1797438348,
@@ -1794,6 +1799,19 @@
   "logo_url": "https://zeno.fm/apple-touch-icon.png",
   "ok": true,
   "website": "https://zeno.fm/radio/radio-america-99-7/"
+ },
+ "rg-zABCk1nd": {
+  "checked": 1798030142,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {
+   "facebook": "https://www.facebook.com/centrodepreparaciondeltabolivia",
+   "youtube": "https://www.youtube.com/channel/UC6YXA70lZD7AsMC1NkGsSsg"
+  },
+  "logo_url": "https://deltaboliviainstitucion.org/wp-content/uploads/2024/06/cropped-LOGO-DELTA-BOLVIA-180x180.jpg",
+  "ok": true,
+  "website": "https://deltaboliviainstitucion.org"
  },
  "rg-zBGCTZb6": {
   "checked": 1797765515,
