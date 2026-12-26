@@ -60,19 +60,6 @@
   "ok": true,
   "website": "https://www.dosisdiariabolivia.com/"
  },
- "0fe4e8a7-d335-4a67-a305-b6e3a2f6bd6c": {
-  "checked": 1797109885,
-  "color": "",
-  "cover_url": "https://www.radiofronterayacuiba.com/imagenes/radiofronterayacuiba.jpg",
-  "description": "Escucha Radio Frontera FM 100.3 en vivo desde Yacuiba. La voz fraterna del sudeste boliviano transmitiendo para el mundo.",
-  "links": {
-   "facebook": "https://www.facebook.com/radiofronterayacuiba",
-   "whatsapp": "https://wa.me/59161988640"
-  },
-  "logo_url": "https://radiofronterayacuiba.com/imagenes/favicon.png",
-  "ok": true,
-  "website": "https://radiofronterayacuiba.com/"
- },
  "117b4e15-e476-4258-849a-b32a936b1540": {
   "checked": 1798202730,
   "ok": false
@@ -98,12 +85,21 @@
   "website": "https://cesarradio.realserver.es/login"
  },
  "1ce84a75-b227-4677-9756-5832b71ddd44": {
-  "checked": 1797678618,
+  "checked": 1798286526,
   "ok": false
  },
  "1e2dccde-5a8a-11e9-a622-52543be04c81": {
-  "checked": 1797678618,
-  "ok": false
+  "checked": 1798286526,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {
+   "facebook": "https://www.facebook.com/radiomaria.org.bo?ref=hl",
+   "instagram": "https://www.instagram.com/radiomariabolivia/"
+  },
+  "logo_url": "https://ui-avatars.com/api/?name=Radio+Maria&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "ok": true,
+  "website": "https://www.radiomaria.org.bo/"
  },
  "1f893e5c-692b-4bb4-8134-f872cdee676f": {
   "checked": 1796276866,
@@ -128,19 +124,6 @@
   "logo_url": "https://atlantidafm903.com/logo-atlantida.png",
   "ok": true,
   "website": "https://atlantidafm903.com/"
- },
- "20fe6d28-2664-432f-9aef-9de6c4bbe5a1": {
-  "checked": 1797028481,
-  "color": "",
-  "cover_url": "",
-  "description": "Escucha Radio Chacaltaya 93.7 , Radio Chacaltaya 93.7 - Escucha radio Chacaltaya 93.7 Música Tropical con Altura Radio Lo mejor de la música en Bolivia, Noticias de Bolivia y el mundo, entretenimiento, farándula...",
-  "links": {
-   "facebook": "https://www.facebook.com/chacaltaya93.7",
-   "youtube": "https://www.youtube.com/channel/UCJxeZCGw_-8nyhajI68EEkQ"
-  },
-  "logo_url": "https://graph.facebook.com/chacaltaya93.7/picture?width=200&height=200",
-  "ok": true,
-  "website": "https://radiochacaltayafm.com.bo/"
  },
  "2140295f-aa03-482f-8804-3148c890f746": {
   "checked": 1797028485,
@@ -269,7 +252,7 @@
   "website": "https://radio.zetaxworld.xyz/"
  },
  "393427ab-ca2d-11e8-a54a-52543be04c81": {
-  "checked": 1797678618,
+  "checked": 1798286526,
   "ok": false
  },
  "3cfb8d49-ac94-490c-9075-84d8965b0272": {
@@ -628,7 +611,7 @@
   "ok": false
  },
  "7e3acae8-85da-4ae5-bb50-4008dc9bd8b8": {
-  "checked": 1797678618,
+  "checked": 1798286526,
   "ok": false
  },
  "7e9147d3-b3ae-49d2-8e22-402bd00e7e3f": {
@@ -636,11 +619,11 @@
   "ok": false
  },
  "8042b312-1b60-471b-bf6e-aabdbb4c2512": {
-  "checked": 1797678618,
+  "checked": 1798286526,
   "ok": false
  },
  "81d58170-2f06-47fb-be37-e6c638f09bdf": {
-  "checked": 1797678618,
+  "checked": 1798286526,
   "ok": false
  },
  "84ee924b-dde7-4842-afcf-6c4879d4af24": {
@@ -710,10 +693,6 @@
  },
  "9aa46b0c-00cd-407d-b48e-ac592b6a7397": {
   "checked": 1798202730,
-  "ok": false
- },
- "9bb0d97d-5dc8-4181-a1f0-d938f91a4e51": {
-  "checked": 1797678618,
   "ok": false
  },
  "9d4985e1-0163-4339-9bc6-2ea2cacac5b5": {
@@ -802,6 +781,10 @@
  },
  "b1ac8464-f63b-41c8-be00-db7ecf37b189": {
   "checked": 1798202730,
+  "ok": false
+ },
+ "b21ce31c-372a-4e91-a0e8-d181bcd6649b": {
+  "checked": 1798286526,
   "ok": false
  },
  "b70ed91a-a0c3-40b9-abe1-d5a5c856bc5f": {
@@ -941,7 +924,7 @@
   "ok": false
  },
  "d72a4f57-f55b-4856-bdd1-dea4836c6e1e": {
-  "checked": 1797678618,
+  "checked": 1798286526,
   "ok": false
  },
  "d89b1354-3ae1-4cfe-9a61-f5dcca80b8f6": {
@@ -960,7 +943,7 @@
   "website": "https://zeno.fm/"
  },
  "d8c798a1-0462-477c-bd3a-6012352d7185": {
-  "checked": 1797678618,
+  "checked": 1798286526,
   "ok": false
  },
  "dbf22f7d-360c-4fba-9fe7-58e395d1ec1f": {
@@ -1061,27 +1044,15 @@
   "website": "https://oxigenofm.jimdofree.com"
  },
  "e6c16e35-2ab3-4f75-a915-f3fcabaa6f68": {
-  "checked": 1797678618,
+  "checked": 1798286526,
   "ok": false
- },
- "e7aa33da-cb20-4f69-9099-f0dd3690cec4": {
-  "checked": 1797028483,
-  "color": "#483275",
-  "cover_url": "",
-  "description": "Inicio provisional de Radio Constelación.",
-  "links": {
-   "facebook": "https://www.facebook.com/p/Constelaci%C3%B3n-La-Revista-100042806842114/"
-  },
-  "logo_url": "https://www.radioconstelacionbolivia.com/pwa/icons/apple-touch-icon.png",
-  "ok": true,
-  "website": "https://www.radioconstelacionbolivia.com/"
  },
  "e88bd957-8f3e-4082-8c67-a1b29348442e": {
   "checked": 1798202730,
   "ok": false
  },
  "e8e66954-c8c6-4463-9ea2-6731839ede70": {
-  "checked": 1797678618,
+  "checked": 1798286526,
   "ok": false
  },
  "eb954ea6-7c56-4890-90a9-702a962db7bf": {
@@ -1233,26 +1204,12 @@
   "ok": true,
   "website": "https://www.radioritmo98.com"
  },
- "rg-19j7szQa": {
-  "checked": 1797944731,
-  "color": "",
-  "cover_url": "",
-  "description": "",
-  "links": {
-   "facebook": "https://www.facebook.com/Radio-Integraci%C3%B3n-640-AM-524275041268579",
-   "twitter": "https://twitter.com/integracion640",
-   "youtube": "https://www.youtube.com/channel/UCTFFjnbcYyU0trRtDB7KBag"
-  },
-  "logo_url": "",
-  "ok": true,
-  "website": "https://www.radiointegracion.com"
- },
  "rg-2TggHcdB": {
-  "checked": 1797678618,
+  "checked": 1798286526,
   "ok": false
  },
  "rg-3GSJW7Gh": {
-  "checked": 1797678619,
+  "checked": 1798286526,
   "ok": false
  },
  "rg-4-iYUuET": {
@@ -1280,7 +1237,7 @@
   "website": "https://dianadfm.com"
  },
  "rg-5OYFv9iK": {
-  "checked": 1797678618,
+  "checked": 1798286526,
   "ok": false
  },
  "rg-5lrF1tlK": {
@@ -1450,7 +1407,7 @@
   "website": "https://www.radioguadalupellallagua.com"
  },
  "rg-M10tiQe3": {
-  "checked": 1797678619,
+  "checked": 1798286526,
   "ok": false
  },
  "rg-Mjcxav5K": {
@@ -1647,18 +1604,8 @@
   "website": "https://rtmbolivia.org/"
  },
  "rg-e0blGU5L": {
-  "checked": 1797678619,
+  "checked": 1798286526,
   "ok": false
- },
- "rg-eLOFCHA1": {
-  "checked": 1798202730,
-  "color": "",
-  "cover_url": "",
-  "description": "",
-  "links": {},
-  "logo_url": "https://radioguadalquivir.com.bo/wp-content/uploads/2025/04/cropped-435977574_993620996096896_6940715237738206926_n-1-1-180x180.png",
-  "ok": true,
-  "website": "https://radioguadalquivir.com.bo/"
  },
  "rg-ew7wWBdd": {
   "checked": 1797028488,
@@ -1800,7 +1747,7 @@
   "website": "https://www.wkmradio.com/"
  },
  "rg-p2OIroTw": {
-  "checked": 1797678619,
+  "checked": 1798286526,
   "ok": false
  },
  "rg-rM06pIMf": {
@@ -1828,10 +1775,6 @@
   "logo_url": "https://www.radioshowbolivia.com/assets/logo.png",
   "ok": true,
   "website": "https://www.radioshowbolivia.com"
- },
- "rg-x3ffCyI2": {
-  "checked": 1797678619,
-  "ok": false
  },
  "rg-yKNCVhBN": {
   "checked": 1797028489,
@@ -1861,7 +1804,7 @@
   "ok": false
  },
  "rg-zUVVsrF3": {
-  "checked": 1797678618,
+  "checked": 1798286526,
   "ok": false
  }
 }
