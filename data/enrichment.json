@@ -870,7 +870,7 @@
   "website": "https://radiosangabriel.org.bo/?id=am"
  },
  "cb1fb8a2-99eb-457a-9628-04f7cba06958": {
-  "checked": 1797765515,
+  "checked": 1798373777,
   "ok": false
  },
  "cbbc409c-bff4-4f59-a07a-5b690cb8ebc8": {
@@ -1203,6 +1203,20 @@
   "logo_url": "",
   "ok": true,
   "website": "https://www.radioritmo98.com"
+ },
+ "rg-19j7szQa": {
+  "checked": 1798373777,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {
+   "facebook": "https://www.facebook.com/Radio-Integraci%C3%B3n-640-AM-524275041268579",
+   "twitter": "https://twitter.com/integracion640",
+   "youtube": "https://www.youtube.com/channel/UCTFFjnbcYyU0trRtDB7KBag"
+  },
+  "logo_url": "",
+  "ok": true,
+  "website": "https://www.radiointegracion.com"
  },
  "rg-2TggHcdB": {
   "checked": 1798286526,
@@ -1696,8 +1710,16 @@
   "website": "https://www.contemporaneadigital.com"
  },
  "rg-k1gTOIPC": {
-  "checked": 1797765515,
-  "ok": false
+  "checked": 1798373777,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {
+   "facebook": "https://www.facebook.com/cabina365"
+  },
+  "logo_url": "https://cabina365.com/wp-content/uploads/2026/09/cropped-Logo-Cabina-Redondeado-180x180.png",
+  "ok": true,
+  "website": "https://cabina365.com/"
  },
  "rg-kK_RMFBs": {
   "checked": 1797028490,
@@ -1800,7 +1822,7 @@
   "website": "https://deltaboliviainstitucion.org"
  },
  "rg-zBGCTZb6": {
-  "checked": 1797765515,
+  "checked": 1798373777,
   "ok": false
  },
  "rg-zUVVsrF3": {
