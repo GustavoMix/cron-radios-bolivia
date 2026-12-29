@@ -280,7 +280,7 @@
   "website": "https://grupocentro.com.bo/"
  },
  "3ddb2073-6273-41d8-850d-8ca01e81b6aa": {
-  "checked": 1797944731,
+  "checked": 1798553257,
   "ok": false
  },
  "3e784b7f-9d21-4ef6-a076-2bec7874c164": {
@@ -1177,7 +1177,7 @@
   "website": "https://zeno.fm/radio/radio-supermixj/"
  },
  "ffece55e-4507-4ce8-9cc3-cc5482570ed4": {
-  "checked": 1797944731,
+  "checked": 1798553257,
   "ok": false
  },
  "rg-09abGSAq": {
@@ -1202,19 +1202,6 @@
   "logo_url": "",
   "ok": true,
   "website": "https://radiodimensionfm1031.blogspot.com"
- },
- "rg-0aEyUiKp": {
-  "checked": 1797028488,
-  "color": "#08298a",
-  "cover_url": "",
-  "description": "",
-  "links": {
-   "tiktok": "https://www.tiktok.com/es/",
-   "whatsapp": "https://api.whatsapp.com/send?phone=59177140642&text=Hola, Quisiera saber sobre espacio radial y publicidad"
-  },
-  "logo_url": "",
-  "ok": true,
-  "website": "https://www.radioritmo98.com"
  },
  "rg-19j7szQa": {
   "checked": 1798373777,
@@ -1769,22 +1756,6 @@
  "rg-p2OIroTw": {
   "checked": 1798286526,
   "ok": false
- },
- "rg-rM06pIMf": {
-  "checked": 1798202730,
-  "color": "",
-  "cover_url": "",
-  "description": "Noticias de Bolivia y el mundo, análisis y transmisión en vivo de Radio Fides. Información confiable las 24 horas.",
-  "links": {
-   "facebook": "https://www.facebook.com/RadioFidesBolivia",
-   "instagram": "https://www.instagram.com/radiofidesbolivia",
-   "tiktok": "https://www.tiktok.com/@radiofidesboliviaoficial",
-   "twitter": "https://twitter.com/GrupoFides",
-   "youtube": "https://www.youtube.com/@RadioFidesdeBolivia"
-  },
-  "logo_url": "",
-  "ok": true,
-  "website": "https://radiofides.com/"
  },
  "rg-wumDfw2p": {
   "checked": 1797193908,
