@@ -19,7 +19,7 @@
   "language": "spanish",
   "codec": "MP3",
   "bitrate": 128,
-  "votes": 27,
+  "votes": 31,
   "rank": 1
  },
  {
@@ -42,31 +42,8 @@
   "language": "spanish",
   "codec": "MP3",
   "bitrate": 192,
-  "votes": 19,
+  "votes": 21,
   "rank": 2
- },
- {
-  "id": "6d65c14d-65a8-4084-a7d4-ed92dbb4b2bc",
-  "name": "Radio Ciudad",
-  "city": "La Paz",
-  "department": "La Paz",
-  "genre": "Latino",
-  "frequency": "91.3 FM",
-  "stream_url": "http://streamingenbolivia.com/8002/stream",
-  "secure": false,
-  "logo_url": "",
-  "cover_url": "",
-  "color": "#3a86ff",
-  "description": "",
-  "is_featured": false,
-  "website": "https://ciudad91.net/",
-  "links": {},
-  "programs": [],
-  "language": "spanish",
-  "codec": "AAC+",
-  "bitrate": 36,
-  "votes": 14,
-  "rank": 3
  },
  {
   "id": "f4fe76fa-2470-4fe6-a116-385623b576a3",
@@ -91,8 +68,54 @@
   "language": "español - latinoamerica,spanish",
   "codec": "MP3",
   "bitrate": 128,
+  "votes": 15,
+  "rank": 3
+ },
+ {
+  "id": "6d65c14d-65a8-4084-a7d4-ed92dbb4b2bc",
+  "name": "Radio Ciudad",
+  "city": "La Paz",
+  "department": "La Paz",
+  "genre": "Latino",
+  "frequency": "91.3 FM",
+  "stream_url": "http://streamingenbolivia.com/8002/stream",
+  "secure": false,
+  "logo_url": "",
+  "cover_url": "",
+  "color": "#3a86ff",
+  "description": "",
+  "is_featured": false,
+  "website": "https://ciudad91.net/",
+  "links": {},
+  "programs": [],
+  "language": "spanish",
+  "codec": "AAC+",
+  "bitrate": 36,
   "votes": 14,
   "rank": 4
+ },
+ {
+  "id": "8042b312-1b60-471b-bf6e-aabdbb4c2512",
+  "name": "Radio Cumbia 90s",
+  "city": "La Paz",
+  "department": "La Paz",
+  "genre": "1990s",
+  "frequency": "",
+  "stream_url": "https://emiteradio.com/proxy/cumbia90s?mp=/stream",
+  "secure": true,
+  "logo_url": "",
+  "cover_url": "",
+  "color": "#ef476f",
+  "description": "",
+  "is_featured": false,
+  "website": "https://cumbia90.emisora.info/",
+  "links": {},
+  "programs": [],
+  "language": "spanish",
+  "codec": "MP3",
+  "bitrate": 128,
+  "votes": 11,
+  "rank": 5
  },
  {
   "id": "20c84d77-3097-4443-bad8-d81145d89068",
@@ -115,7 +138,7 @@
   "codec": "MP3",
   "bitrate": 320,
   "votes": 10,
-  "rank": 5
+  "rank": 6
  },
  {
   "id": "5702c958-7e30-4b21-8467-2973927c4e00",
@@ -144,8 +167,31 @@
   "language": "spanish",
   "codec": "MP3",
   "bitrate": 128,
+  "votes": 9,
+  "rank": 7
+ },
+ {
+  "id": "1ce84a75-b227-4677-9756-5832b71ddd44",
+  "name": "Red Uyuni: Radio Recuerdos",
+  "city": "Potosí",
+  "department": "Potosí",
+  "genre": "Latina",
+  "frequency": "",
+  "stream_url": "https://emiteradio.com/proxy/uyuni2?mp=/stream",
+  "secure": true,
+  "logo_url": "",
+  "cover_url": "",
+  "color": "#7b2cbf",
+  "description": "",
+  "is_featured": false,
+  "website": "https://radiorecuerdo.uyuni.org/",
+  "links": {},
+  "programs": [],
+  "language": "spanish",
+  "codec": "MP3",
+  "bitrate": 128,
   "votes": 8,
-  "rank": 6
+  "rank": 8
  },
  {
   "id": "2567fbb2-5ae5-469b-95cb-dcabb90f2fef",
@@ -173,30 +219,7 @@
   "codec": "AAC+",
   "bitrate": 128,
   "votes": 8,
-  "rank": 7
- },
- {
-  "id": "8042b312-1b60-471b-bf6e-aabdbb4c2512",
-  "name": "Radio Cumbia 90s",
-  "city": "La Paz",
-  "department": "La Paz",
-  "genre": "1990s",
-  "frequency": "",
-  "stream_url": "https://emiteradio.com/proxy/cumbia90s?mp=/stream",
-  "secure": true,
-  "logo_url": "",
-  "cover_url": "",
-  "color": "#ef476f",
-  "description": "",
-  "is_featured": false,
-  "website": "https://cumbia90.emisora.info/",
-  "links": {},
-  "programs": [],
-  "language": "spanish",
-  "codec": "MP3",
-  "bitrate": 128,
-  "votes": 7,
-  "rank": 8
+  "rank": 9
  },
  {
   "id": "1e2dccde-5a8a-11e9-a622-52543be04c81",
@@ -221,8 +244,31 @@
   "language": "",
   "codec": "AAC+",
   "bitrate": 64,
+  "votes": 7,
+  "rank": 10
+ },
+ {
+  "id": "961e4d72-0601-11e8-ae97-52543be04c81",
+  "name": "Clásica 100.3 Cochabamba",
+  "city": "Cochabamba",
+  "department": "Cochabamba",
+  "genre": "Cochabamba",
+  "frequency": "100.3 FM",
+  "stream_url": "http://radios.istbolivia.com:9976/;",
+  "secure": false,
+  "logo_url": "",
+  "cover_url": "",
+  "color": "#fb5607",
+  "description": "",
+  "is_featured": false,
+  "website": "https://www.radioclasica100.com/",
+  "links": {},
+  "programs": [],
+  "language": "spanish",
+  "codec": "AAC+",
+  "bitrate": 128,
   "votes": 6,
-  "rank": 9
+  "rank": 11
  },
  {
   "id": "cb1fb8a2-99eb-457a-9628-04f7cba06958",
@@ -244,8 +290,77 @@
   "language": "spanish",
   "codec": "MP3",
   "bitrate": 96,
+  "votes": 6,
+  "rank": 12
+ },
+ {
+  "id": "393427ab-ca2d-11e8-a54a-52543be04c81",
+  "name": "Radio Fides Cbba",
+  "city": "Cochabamba",
+  "department": "Cochabamba",
+  "genre": "Fides",
+  "frequency": "",
+  "stream_url": "http://149.56.175.167:5654/;",
+  "secure": false,
+  "logo_url": "",
+  "cover_url": "",
+  "color": "#06a77d",
+  "description": "",
+  "is_featured": false,
+  "website": "http://online.radiofides.com/cochabamba.html",
+  "links": {},
+  "programs": [],
+  "language": "spanish",
+  "codec": "MP3",
+  "bitrate": 96,
+  "votes": 5,
+  "rank": 13
+ },
+ {
+  "id": "cd524c3b-20b8-47c7-b786-3493b96cdf4c",
+  "name": "Radio Qhana FM98.5",
+  "city": "La Paz",
+  "department": "La Paz",
+  "genre": "Variada",
+  "frequency": "98.5 FM",
+  "stream_url": "https://cast6.asurahosting.com/proxy/radiost4/stream",
+  "secure": true,
+  "logo_url": "https://qhana.com.bo/wp-content/uploads/2024/03/logo_nav.png",
+  "cover_url": "",
+  "color": "#8338ec",
+  "description": "Radio Qhana 98.5 FM, emisora especializada en ofrecer a los oyentes información, cultura, educación y entretenimiento de manera competitiva en el medio radial",
+  "is_featured": false,
+  "website": "https://qhana.com.bo/",
+  "links": {},
+  "programs": [],
+  "language": "spanish",
+  "codec": "MP3",
+  "bitrate": 128,
+  "votes": 5,
+  "rank": 14
+ },
+ {
+  "id": "0ade8f6a-7c48-4c82-8441-44297f396b9b",
+  "name": "Radio Folklorica Uyuni",
+  "city": "Potosí",
+  "department": "Potosí",
+  "genre": "Folklore",
+  "frequency": "",
+  "stream_url": "https://emiteradio.com/proxy/uyuni?mp=/stream",
+  "secure": true,
+  "logo_url": "https://uyuni.org/favicon.png",
+  "cover_url": "",
+  "color": "#d63384",
+  "description": "Explore 278 radio stations and channels across 76 music genres, with historical profiles and links to sources.",
+  "is_featured": false,
+  "website": "https://uyuni.org/",
+  "links": {},
+  "programs": [],
+  "language": "castilian,spanish",
+  "codec": "MP3",
+  "bitrate": 128,
   "votes": 4,
-  "rank": 10
+  "rank": 15
  },
  {
   "id": "8b413e6a-64b9-46df-9361-49d32188d27b",
@@ -273,76 +388,76 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 4,
-  "rank": 11
+  "rank": 16
  },
  {
-  "id": "1ce84a75-b227-4677-9756-5832b71ddd44",
-  "name": "Red Uyuni: Radio Recuerdos",
-  "city": "Potosí",
-  "department": "Potosí",
-  "genre": "Latina",
-  "frequency": "",
-  "stream_url": "https://emiteradio.com/proxy/uyuni2?mp=/stream",
-  "secure": true,
-  "logo_url": "",
-  "cover_url": "",
-  "color": "#7b2cbf",
-  "description": "",
-  "is_featured": false,
-  "website": "https://radiorecuerdo.uyuni.org/",
-  "links": {},
-  "programs": [],
-  "language": "spanish",
-  "codec": "MP3",
-  "bitrate": 128,
-  "votes": 4,
-  "rank": 12
- },
- {
-  "id": "393427ab-ca2d-11e8-a54a-52543be04c81",
-  "name": "Radio Fides Cbba",
-  "city": "Cochabamba",
-  "department": "Cochabamba",
-  "genre": "Fides",
-  "frequency": "",
-  "stream_url": "http://149.56.175.167:5654/;",
-  "secure": false,
-  "logo_url": "",
-  "cover_url": "",
-  "color": "#06a77d",
-  "description": "",
-  "is_featured": false,
-  "website": "http://online.radiofides.com/cochabamba.html",
-  "links": {},
-  "programs": [],
-  "language": "spanish",
-  "codec": "MP3",
-  "bitrate": 96,
-  "votes": 3,
-  "rank": 13
- },
- {
-  "id": "cd524c3b-20b8-47c7-b786-3493b96cdf4c",
-  "name": "Radio Qhana FM98.5",
+  "id": "8c8087b7-8df8-4930-b115-aac2ba6b3bab",
+  "name": "Radio Disney - La Paz FM 102.7",
   "city": "La Paz",
   "department": "La Paz",
   "genre": "Variada",
-  "frequency": "98.5 FM",
-  "stream_url": "https://cast6.asurahosting.com/proxy/radiost4/stream",
+  "frequency": "102.7 FM",
+  "stream_url": "https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_BOL_SCAAC.aac?dist=web-radiodisney",
   "secure": true,
-  "logo_url": "https://qhana.com.bo/wp-content/uploads/2024/03/logo_nav.png",
+  "logo_url": "https://ar.radiodisney.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2FLogoPlayer.94eccc39.jpg&w=320&q=75",
+  "cover_url": "https://bo.radiodisney.com/img/placeholders/lat/featuredImage.png",
+  "color": "#118ab2",
+  "description": "Bienvenidos a Radio Disney Latinoamérica! Aquí encontrarás todo lo que quieres saber sobre tu radio favorita: noticias, podcasts y ¡mucho más!",
+  "is_featured": false,
+  "website": "https://bo.radiodisney.com/",
+  "links": {},
+  "programs": [],
+  "language": "",
+  "codec": "AAC+",
+  "bitrate": 64,
+  "votes": 3,
+  "rank": 17
+ },
+ {
+  "id": "a7616ac6-e2a6-40b2-bea0-461ee72fb369",
+  "name": "Radio Erbol",
+  "city": "La Paz",
+  "department": "La Paz",
+  "genre": "Variada",
+  "frequency": "",
+  "stream_url": "https://radio.erbol.com.bo/",
+  "secure": true,
+  "logo_url": "https://ui-avatars.com/api/?name=Radio+Erbol&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
   "cover_url": "",
   "color": "#8338ec",
-  "description": "Radio Qhana 98.5 FM, emisora especializada en ofrecer a los oyentes información, cultura, educación y entretenimiento de manera competitiva en el medio radial",
+  "description": "",
   "is_featured": false,
-  "website": "https://qhana.com.bo/",
+  "website": "https://radio.erbol.com.bo/",
   "links": {},
   "programs": [],
   "language": "spanish",
   "codec": "MP3",
   "bitrate": 128,
   "votes": 3,
-  "rank": 14
+  "rank": 18
+ },
+ {
+  "id": "7e3acae8-85da-4ae5-bb50-4008dc9bd8b8",
+  "name": "Radio Fides Tarija",
+  "city": "Tarija",
+  "department": "Tarija",
+  "genre": "Spanish oldies",
+  "frequency": "89.1 FM",
+  "stream_url": "https://usa14.fastcast4u.com/proxy/fidestarija?mp=/1",
+  "secure": true,
+  "logo_url": "",
+  "cover_url": "",
+  "color": "#ef476f",
+  "description": "",
+  "is_featured": false,
+  "website": "https://online.radiofides.com/tarija.html",
+  "links": {},
+  "programs": [],
+  "language": "espaňol",
+  "codec": "MP3",
+  "bitrate": 96,
+  "votes": 3,
+  "rank": 19
  },
  {
   "id": "5ea203cb-9213-44e3-b918-712b7736157e",
@@ -370,30 +485,167 @@
   "codec": "AAC+",
   "bitrate": 128,
   "votes": 3,
-  "rank": 15
+  "rank": 20
  },
  {
-  "id": "961e4d72-0601-11e8-ae97-52543be04c81",
-  "name": "Clásica 100.3 Cochabamba",
-  "city": "Cochabamba",
-  "department": "Cochabamba",
-  "genre": "Cochabamba",
-  "frequency": "100.3 FM",
-  "stream_url": "http://radios.istbolivia.com:9976/;",
-  "secure": false,
-  "logo_url": "",
+  "id": "9f1ae022-59e1-4dcc-a5d4-af9bae2750a6",
+  "name": "www.LaPaz.Fm",
+  "city": "",
+  "department": "",
+  "genre": "Variada",
+  "frequency": "",
+  "stream_url": "https://stream.consultoradas.com/8354/stream",
+  "secure": true,
+  "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fconsultoradas.com&size=128",
   "cover_url": "",
-  "color": "#fb5607",
-  "description": "",
+  "color": "#0b8a1e",
+  "description": "ConsultoRadas: hosting web, dominios, radio y video streaming, desarrollo de aplicaciones, diseño web y marketing digital en Bolivia.",
   "is_featured": false,
-  "website": "https://www.radioclasica100.com/",
-  "links": {},
+  "website": "https://consultoradas.com/",
+  "links": {
+   "facebook": "https://www.facebook.com/consultoradas/",
+   "whatsapp": "https://wa.me/59175852653?text=Hola%2C%20quiero%20cotizar%3A%20App%20iOS",
+   "youtube": "https://www.youtube.com/channel/UCEjySEu1evzhJlZVTp2gYxA"
+  },
   "programs": [],
   "language": "spanish",
+  "codec": "AAC",
+  "bitrate": 128,
+  "votes": 3,
+  "rank": 21
+ },
+ {
+  "id": "55752904-d5b9-4bc6-9cb5-3c26d8e40a54",
+  "name": "Classica FM",
+  "city": "Santa Cruz",
+  "department": "Santa Cruz",
+  "genre": "Variada",
+  "frequency": "106.9 FM",
+  "stream_url": "http://classicafm.scbbs.net:8000/;?type=http&nocache=839969",
+  "secure": false,
+  "logo_url": "https://www.classicafm.com/assets/images/favicon.png",
+  "cover_url": "",
+  "color": "#3a86ff",
+  "description": "Radio Clássica FM 106.9 - Donde viven los famosos. Transmisión en vivo desde Santa Cruz de la Sierra, Bolivia. Los mejores éxitos del rock y pop de los 70, 80 y 90.",
+  "is_featured": false,
+  "website": "https://www.classicafm.com/",
+  "links": {
+   "facebook": "https://www.facebook.com/Classica106.9",
+   "instagram": "https://www.instagram.com/classica106.9",
+   "twitter": "https://twitter.com/RadioClassicaFM"
+  },
+  "programs": [],
+  "language": "español internacional",
   "codec": "AAC+",
+  "bitrate": 96,
+  "votes": 2,
+  "rank": 22
+ },
+ {
+  "id": "743d7547-be32-479c-ad11-508f9c19d3a6",
+  "name": "Cristo Viene La Red",
+  "city": "Cochabamba",
+  "department": "Cochabamba",
+  "genre": "Bible",
+  "frequency": "90.7 FM",
+  "stream_url": "https://stream20.usastreams.com:7000/stream",
+  "secure": true,
+  "logo_url": "https://static.mytuner.mobi/media/tvos_radios/kjxabnz92vvu.png",
+  "cover_url": "",
+  "color": "#0066cc",
+  "description": "Escucha Cristo Viene La Red, tu radio cristiana en vivo. Sintoniza la mejor radio en vivo con prédicas y música online, o en 90.7 FM y 100.6 FM en Bolivia.",
+  "is_featured": false,
+  "website": "https://www.radios-bolivia.com/cristo-viene-la-red",
+  "links": {
+   "facebook": "https://www.facebook.com/ricardoclaurep",
+   "instagram": "https://www.instagram.com/ricardoclaurep",
+   "twitter": "https://twitter.com/ricardoclaurecv"
+  },
+  "programs": [],
+  "language": "spanish",
+  "codec": "MP3",
   "bitrate": 128,
   "votes": 2,
-  "rank": 16
+  "rank": 23
+ },
+ {
+  "id": "69ac1b0a-4ff2-4866-8ede-a1259a2ef80e",
+  "name": "Emet 441",
+  "city": "",
+  "department": "",
+  "genre": "Variada",
+  "frequency": "",
+  "stream_url": "https://radio.atlantidafm903.com:8010/emet441_radio.mp3",
+  "secure": true,
+  "logo_url": "https://emet441.com/logo-emet441.png",
+  "cover_url": "",
+  "color": "#118ab2",
+  "description": "",
+  "is_featured": false,
+  "website": "https://emet441.com/",
+  "links": {},
+  "programs": [],
+  "language": "",
+  "codec": "MP3",
+  "bitrate": 192,
+  "votes": 2,
+  "rank": 24
+ },
+ {
+  "id": "c55c2fba-1807-48ad-84e9-911eb5721979",
+  "name": "FM La Paz",
+  "city": "La Paz",
+  "department": "La Paz",
+  "genre": "Clásicos",
+  "frequency": "96.7 FM",
+  "stream_url": "https://spanel.gcomstreaming.com:7008/stream",
+  "secure": true,
+  "logo_url": "https://fmlapaz.bo/wp-content/uploads/2017/11/cropped-LOGO-LPM-512x512-1-180x180.png",
+  "cover_url": "https://fmlapaz.bo/wp-content/uploads/2026/04/LOGO-LA-PAZ-MEDIA-redondo-RRSS.png",
+  "color": "#e76f51",
+  "description": "REDES SOCIALES Warning: Undefined variable $count in /home/fmlapazc/fmlapaz.bo/wp-content/plugins/penci-framework/inc/social-counter/social-counter.php on line 407 Warning: Undefined variable $count in...",
+  "is_featured": false,
+  "website": "https://fmlapaz.bo/en-vivo/",
+  "links": {
+   "facebook": "https://www.facebook.com/lapazmedia967",
+   "instagram": "https://instagram.com/lapazmedia967",
+   "tiktok": "https://www.tiktok.com/@lapazmedia967",
+   "twitter": "https://twitter.com/lapazmedia967",
+   "youtube": "https://www.youtube.com/@lapazmedia967"
+  },
+  "programs": [],
+  "language": "",
+  "codec": "MP3",
+  "bitrate": 128,
+  "votes": 2,
+  "rank": 25
+ },
+ {
+  "id": "3cfb8d49-ac94-490c-9075-84d8965b0272",
+  "name": "Maritima fm",
+  "city": "Santa Cruz de la Sierra",
+  "department": "Santa Cruz",
+  "genre": "Local news",
+  "frequency": "100.9 FM",
+  "stream_url": "https://spanel.gcomstreaming.com/8004/stream",
+  "secure": true,
+  "logo_url": "https://maritimafm.com/wp-content/uploads/2024/08/cropped-icono-maritima-180x180.png",
+  "cover_url": "https://maritimafm.com/wp-content/uploads/2024/08/Hero-Maritima-mujer.webp",
+  "color": "#e63946",
+  "description": "Radio Marítima te ofrece una programación con amplia cobertura de noticias locales y nacionales, con segmentos de economía, deportes y más",
+  "is_featured": false,
+  "website": "https://maritimafm.com/",
+  "links": {
+   "facebook": "https://www.facebook.com/profile.php?id=100063892362286",
+   "instagram": "https://www.instagram.com/maritimaradio/",
+   "youtube": "https://www.youtube.com/@MARITIMADigital"
+  },
+  "programs": [],
+  "language": "spanish",
+  "codec": "MP3",
+  "bitrate": 24,
+  "votes": 2,
+  "rank": 26
  },
  {
   "id": "6fce0a09-e859-40d1-9cf0-7db0046dc708",
@@ -421,7 +673,7 @@
   "codec": "AAC+",
   "bitrate": 128,
   "votes": 2,
-  "rank": 17
+  "rank": 27
  },
  {
   "id": "298a715b-a1e0-443b-bbf2-10ea2c3cdf85",
@@ -448,7 +700,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 2,
-  "rank": 18
+  "rank": 28
  },
  {
   "id": "dc20a729-0237-41ce-888f-3472a0038b4e",
@@ -471,30 +723,7 @@
   "codec": "AAC+",
   "bitrate": 96,
   "votes": 2,
-  "rank": 19
- },
- {
-  "id": "8c8087b7-8df8-4930-b115-aac2ba6b3bab",
-  "name": "Radio Disney - La Paz FM 102.7",
-  "city": "La Paz",
-  "department": "La Paz",
-  "genre": "Variada",
-  "frequency": "102.7 FM",
-  "stream_url": "https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_BOL_SCAAC.aac?dist=web-radiodisney",
-  "secure": true,
-  "logo_url": "https://ar.radiodisney.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2FLogoPlayer.94eccc39.jpg&w=320&q=75",
-  "cover_url": "https://bo.radiodisney.com/img/placeholders/lat/featuredImage.png",
-  "color": "#118ab2",
-  "description": "Bienvenidos a Radio Disney Latinoamérica! Aquí encontrarás todo lo que quieres saber sobre tu radio favorita: noticias, podcasts y ¡mucho más!",
-  "is_featured": false,
-  "website": "https://bo.radiodisney.com/",
-  "links": {},
-  "programs": [],
-  "language": "",
-  "codec": "AAC+",
-  "bitrate": 64,
-  "votes": 2,
-  "rank": 20
+  "rank": 29
  },
  {
   "id": "b21ce31c-372a-4e91-a0e8-d181bcd6649b",
@@ -517,7 +746,30 @@
   "codec": "MP3",
   "bitrate": 96,
   "votes": 2,
-  "rank": 21
+  "rank": 30
+ },
+ {
+  "id": "3ddb2073-6273-41d8-850d-8ca01e81b6aa",
+  "name": "Radio Rock",
+  "city": "",
+  "department": "",
+  "genre": "Variada",
+  "frequency": "",
+  "stream_url": "https://stream.zeno.fm/tavpaaphq18uv",
+  "secure": true,
+  "logo_url": "https://ui-avatars.com/api/?name=Radio+Rock&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "cover_url": "",
+  "color": "#f4a300",
+  "description": "",
+  "is_featured": false,
+  "website": "",
+  "links": {},
+  "programs": [],
+  "language": "spanish",
+  "codec": "MP3",
+  "bitrate": 128,
+  "votes": 2,
+  "rank": 31
  },
  {
   "id": "008e6423-629e-401a-a0a5-3561b539c101",
@@ -547,34 +799,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 2,
-  "rank": 22
- },
- {
-  "id": "55752904-d5b9-4bc6-9cb5-3c26d8e40a54",
-  "name": "Classica FM",
-  "city": "Santa Cruz",
-  "department": "Santa Cruz",
-  "genre": "Variada",
-  "frequency": "106.9 FM",
-  "stream_url": "http://classicafm.scbbs.net:8000/;?type=http&nocache=839969",
-  "secure": false,
-  "logo_url": "https://www.classicafm.com/assets/images/favicon.png",
-  "cover_url": "",
-  "color": "#3a86ff",
-  "description": "Radio Clássica FM 106.9 - Donde viven los famosos. Transmisión en vivo desde Santa Cruz de la Sierra, Bolivia. Los mejores éxitos del rock y pop de los 70, 80 y 90.",
-  "is_featured": false,
-  "website": "https://www.classicafm.com/",
-  "links": {
-   "facebook": "https://www.facebook.com/Classica106.9",
-   "instagram": "https://www.instagram.com/classica106.9",
-   "twitter": "https://twitter.com/RadioClassicaFM"
-  },
-  "programs": [],
-  "language": "español internacional",
-  "codec": "AAC+",
-  "bitrate": 96,
-  "votes": 1,
-  "rank": 23
+  "rank": 32
  },
  {
   "id": "f0743e1e-4ad8-4a5c-b09c-503829e333a1",
@@ -603,7 +828,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 1,
-  "rank": 24
+  "rank": 33
  },
  {
   "id": "68e78c21-ad96-4fe2-a425-a81ddd551b3e",
@@ -632,7 +857,7 @@
   "codec": "AAC+",
   "bitrate": 128,
   "votes": 1,
-  "rank": 25
+  "rank": 34
  },
  {
   "id": "3e784b7f-9d21-4ef6-a076-2bec7874c164",
@@ -659,7 +884,30 @@
   "codec": "MP3",
   "bitrate": 0,
   "votes": 1,
-  "rank": 26
+  "rank": 35
+ },
+ {
+  "id": "a6b7289f-9bcc-4767-b00e-534644099c83",
+  "name": "Quechua FM",
+  "city": "Cochabamba",
+  "department": "Cochabamba",
+  "genre": "Baladas en español",
+  "frequency": "",
+  "stream_url": "https://stream-174.zeno.fm/e78z1h3drd0uv?zs=ikWueaMmSDeduBx58DWGtQ",
+  "secure": true,
+  "logo_url": "https://img.webme.com/pic/q/quechuafm/FB_IMG_1656200719278.jpg",
+  "cover_url": "https://theme.webme.com/designs/professional/screen.jpg",
+  "color": "#e76f51",
+  "description": "",
+  "is_featured": false,
+  "website": "https://quechuafm.es.tl/",
+  "links": {},
+  "programs": [],
+  "language": "quechua,spanish",
+  "codec": "MP3",
+  "bitrate": 128,
+  "votes": 1,
+  "rank": 36
  },
  {
   "id": "33cdf264-03de-4ece-ba12-978bb120cbdf",
@@ -682,7 +930,30 @@
   "codec": "AAC",
   "bitrate": 192,
   "votes": 1,
-  "rank": 27
+  "rank": 37
+ },
+ {
+  "id": "eb954ea6-7c56-4890-90a9-702a962db7bf",
+  "name": "Radio Betania",
+  "city": "Santa Cruz de la Sierra",
+  "department": "Santa Cruz",
+  "genre": "Variada",
+  "frequency": "93.7 FM",
+  "stream_url": "https://emiteradio.com/proxy/radiobetania?mp=%2Fstream",
+  "secure": true,
+  "logo_url": "https://ui-avatars.com/api/?name=Radio+Betania&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "cover_url": "",
+  "color": "#7b2cbf",
+  "description": "",
+  "is_featured": false,
+  "website": "https://emiteradio.com/login/index.php",
+  "links": {},
+  "programs": [],
+  "language": "spanish",
+  "codec": "MP3",
+  "bitrate": 160,
+  "votes": 1,
+  "rank": 38
  },
  {
   "id": "0bf04a6e-74d9-494f-895b-17c1a8b883b4",
@@ -705,7 +976,57 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 1,
-  "rank": 28
+  "rank": 39
+ },
+ {
+  "id": "31267d19-361a-4636-9474-3d39096eeba8",
+  "name": "Radio Clasica",
+  "city": "Cochabamba",
+  "department": "Cochabamba",
+  "genre": "Variada",
+  "frequency": "100.3 FM",
+  "stream_url": "https://live.turadiotv.com/9976/stream",
+  "secure": true,
+  "logo_url": "https://ui-avatars.com/api/?name=Radio+Clasica&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "cover_url": "",
+  "color": "#fb5607",
+  "description": "",
+  "is_featured": false,
+  "website": "https://turadiotv.com/",
+  "links": {},
+  "programs": [],
+  "language": "spanish",
+  "codec": "AAC+",
+  "bitrate": 128,
+  "votes": 1,
+  "rank": 40
+ },
+ {
+  "id": "ef19b711-37b6-4dbb-9820-cb8c3f7a5bc3",
+  "name": "Radio El Deber",
+  "city": "Santa Cruz de la Sierra",
+  "department": "Santa Cruz",
+  "genre": "Variada",
+  "frequency": "103.3 FM",
+  "stream_url": "https://cast5.asurahosting.com/proxy/eldeberm/stream",
+  "secure": true,
+  "logo_url": "https://ui-avatars.com/api/?name=Radio+El+Deber&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "cover_url": "https://pxcdn.eldeber.com.bo/eldeber/092025/1758229699421.jpg",
+  "color": "#8338ec",
+  "description": "Explorá la actualidad de Bolivia en EL DEBER. Noticias de última hora, análisis y reportajes sobre política, economía, deportes y cultura. Mantente informado de las últimas novedades en Santa Cruz, Cochabamba y todo el...",
+  "is_featured": false,
+  "website": "https://eldeber.com.bo",
+  "links": {
+   "facebook": "https://www.facebook.com/GrupoELDEBER",
+   "instagram": "https://www.instagram.com/eldeber.com.bo",
+   "twitter": "https://x.com/@grupoeldeber"
+  },
+  "programs": [],
+  "language": "spanish",
+  "codec": "MP3",
+  "bitrate": 128,
+  "votes": 1,
+  "rank": 41
  },
  {
   "id": "6a2e245b-524f-449d-a849-a4b49afb7c67",
@@ -728,30 +1049,34 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 1,
-  "rank": 29
+  "rank": 42
  },
  {
-  "id": "a7616ac6-e2a6-40b2-bea0-461ee72fb369",
-  "name": "Radio Erbol",
+  "id": "67dd0518-e0ed-45af-8fb9-34ff0a1688c4",
+  "name": "Radio Estelar 92.5 La Paz Bolivia",
   "city": "La Paz",
   "department": "La Paz",
   "genre": "Variada",
-  "frequency": "",
-  "stream_url": "https://radio.erbol.com.bo/",
+  "frequency": "92.5 FM",
+  "stream_url": "https://emiteradio.com/proxy/estelar?mp=/stream",
   "secure": true,
-  "logo_url": "https://ui-avatars.com/api/?name=Radio+Erbol&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "logo_url": "https://www.estelarfm.com/EstelarFm.jpg",
   "cover_url": "",
-  "color": "#8338ec",
+  "color": "#e63946",
   "description": "",
   "is_featured": false,
-  "website": "https://radio.erbol.com.bo/",
-  "links": {},
+  "website": "https://www.estelarfm.com/",
+  "links": {
+   "facebook": "https://www.facebook.com/RadioEstelar925",
+   "instagram": "https://instagram.com/radioestelar925?igshid=k1xmq1tdgnbq",
+   "whatsapp": "https://api.whatsapp.com/send?phone=59176201653&text=Hola Estelar FM"
+  },
   "programs": [],
-  "language": "spanish",
-  "codec": "MP3",
-  "bitrate": 128,
+  "language": "espanol e ingles,español - latinoamerica",
+  "codec": "AAC",
+  "bitrate": 48,
   "votes": 1,
-  "rank": 30
+  "rank": 43
  },
  {
   "id": "fbf15cba-dfde-4bce-bc70-8f556154924e",
@@ -776,53 +1101,53 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 1,
-  "rank": 31
+  "rank": 44
  },
  {
-  "id": "7e3acae8-85da-4ae5-bb50-4008dc9bd8b8",
-  "name": "Radio Fides Tarija",
-  "city": "Tarija",
-  "department": "Tarija",
-  "genre": "Spanish oldies",
-  "frequency": "89.1 FM",
-  "stream_url": "https://usa14.fastcast4u.com/proxy/fidestarija?mp=/1",
+  "id": "9aa46b0c-00cd-407d-b48e-ac592b6a7397",
+  "name": "Radio Fama",
+  "city": "Santa Cruz de la Sierra",
+  "department": "Santa Cruz",
+  "genre": "Variada",
+  "frequency": "101.5 FM",
+  "stream_url": "https://srvstream.elitteradio.com/fama",
   "secure": true,
-  "logo_url": "",
+  "logo_url": "https://ui-avatars.com/api/?name=Radio+Fama&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
   "cover_url": "",
   "color": "#ef476f",
   "description": "",
   "is_featured": false,
-  "website": "https://online.radiofides.com/tarija.html",
+  "website": "https://srvstream.elitteradio.com/",
   "links": {},
   "programs": [],
-  "language": "espaňol",
-  "codec": "MP3",
+  "language": "spanish",
+  "codec": "AAC+",
   "bitrate": 96,
   "votes": 1,
-  "rank": 32
+  "rank": 45
  },
  {
-  "id": "0ade8f6a-7c48-4c82-8441-44297f396b9b",
-  "name": "Radio Folklorica Uyuni",
-  "city": "Potosí",
-  "department": "Potosí",
-  "genre": "Folklore",
+  "id": "721576eb-37e2-4bcb-8901-39b72de1ab3e",
+  "name": "Radio Instrumental U",
+  "city": "La Paz",
+  "department": "La Paz",
+  "genre": "Variada",
   "frequency": "",
-  "stream_url": "https://emiteradio.com/proxy/uyuni?mp=/stream",
+  "stream_url": "https://emiteradio.com/proxy/instrumental?mp=%2Fstream",
   "secure": true,
-  "logo_url": "https://uyuni.org/favicon.png",
+  "logo_url": "https://ui-avatars.com/api/?name=Radio+Instrumental+U&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
   "cover_url": "",
-  "color": "#d63384",
-  "description": "Explore 278 radio stations and channels across 76 music genres, with historical profiles and links to sources.",
+  "color": "#2a9d8f",
+  "description": "",
   "is_featured": false,
-  "website": "https://uyuni.org/",
+  "website": "https://emiteradio.com/login/index.php",
   "links": {},
   "programs": [],
-  "language": "castilian,spanish",
+  "language": "spanish",
   "codec": "MP3",
   "bitrate": 128,
   "votes": 1,
-  "rank": 33
+  "rank": 46
  },
  {
   "id": "534350a0-182a-4041-a22e-094ba400c56c",
@@ -848,7 +1173,30 @@
   "codec": "AAC",
   "bitrate": 96,
   "votes": 1,
-  "rank": 34
+  "rank": 47
+ },
+ {
+  "id": "7e9147d3-b3ae-49d2-8e22-402bd00e7e3f",
+  "name": "Radio Latina de Viacha",
+  "city": "La Paz",
+  "department": "La Paz",
+  "genre": "Variada",
+  "frequency": "",
+  "stream_url": "https://stream.zeno.fm/yt4c2wfyx1zuv",
+  "secure": true,
+  "logo_url": "https://ui-avatars.com/api/?name=Radio+Latina+de+Viacha&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "cover_url": "",
+  "color": "#7b2cbf",
+  "description": "",
+  "is_featured": false,
+  "website": "",
+  "links": {},
+  "programs": [],
+  "language": "spanish",
+  "codec": "MP3",
+  "bitrate": 128,
+  "votes": 1,
+  "rank": 48
  },
  {
   "id": "d72a4f57-f55b-4856-bdd1-dea4836c6e1e",
@@ -871,30 +1219,33 @@
   "codec": "MP3",
   "bitrate": 80,
   "votes": 1,
-  "rank": 35
+  "rank": 49
  },
  {
-  "id": "3ddb2073-6273-41d8-850d-8ca01e81b6aa",
-  "name": "Radio Rock",
-  "city": "",
-  "department": "",
-  "genre": "Variada",
-  "frequency": "",
-  "stream_url": "https://stream.zeno.fm/tavpaaphq18uv",
+  "id": "3eeaaae7-3a58-44ad-8fe5-fe3c120965fd",
+  "name": "Radio Ritmo 97.3 FM",
+  "city": "Cochabamba",
+  "department": "Cochabamba",
+  "genre": "1980s",
+  "frequency": "97.3 FM",
+  "stream_url": "https://azura1.bitstreaming.net/listen/radio_ritmo/radio.aac",
   "secure": true,
-  "logo_url": "https://ui-avatars.com/api/?name=Radio+Rock&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-  "cover_url": "",
-  "color": "#f4a300",
-  "description": "",
+  "logo_url": "https://radioritmobolivia.com/wp-content/uploads/2019/01/1024x500.png",
+  "cover_url": "https://radioritmobolivia.com/wp-content/uploads/2019/01/cropped-1024x500.png",
+  "color": "#e63946",
+  "description": "Escucha Radio Ritmo 97.3 FM.... Donde toca tu música. Cochabamba - Bolivia, Descarga nuestra aplicación para Android. Misión EDUCAR, INFORMAR Y ENTRETENER",
   "is_featured": false,
-  "website": "",
-  "links": {},
+  "website": "https://radioritmobolivia.com/",
+  "links": {
+   "facebook": "https://www.facebook.com/radioritmobolivia",
+   "whatsapp": "https://wa.me/59168581489"
+  },
   "programs": [],
   "language": "spanish",
-  "codec": "MP3",
+  "codec": "AAC",
   "bitrate": 128,
   "votes": 1,
-  "rank": 36
+  "rank": 50
  },
  {
   "id": "2140295f-aa03-482f-8804-3148c890f746",
@@ -917,7 +1268,122 @@
   "codec": "AAC",
   "bitrate": 96,
   "votes": 1,
-  "rank": 37
+  "rank": 51
+ },
+ {
+  "id": "7e108fa3-14e4-4eb8-be5c-9c78329112b2",
+  "name": "Radio Television Bolivia",
+  "city": "",
+  "department": "",
+  "genre": "Variada",
+  "frequency": "",
+  "stream_url": "https://stream.zeno.fm/2m26ee71x68uv",
+  "secure": true,
+  "logo_url": "https://ui-avatars.com/api/?name=Radio+Television+Bolivia&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "cover_url": "",
+  "color": "#e76f51",
+  "description": "",
+  "is_featured": false,
+  "website": "",
+  "links": {},
+  "programs": [],
+  "language": "spanish",
+  "codec": "MP3",
+  "bitrate": 128,
+  "votes": 1,
+  "rank": 52
+ },
+ {
+  "id": "def2c8cd-e422-4934-9653-343ec96700a3",
+  "name": "Radio Transamericana Oruro",
+  "city": "Oruro",
+  "department": "Oruro",
+  "genre": "Variada",
+  "frequency": "",
+  "stream_url": "https://server.laradio.online/proxy/transamericana?mp=%2Fstream",
+  "secure": true,
+  "logo_url": "https://ui-avatars.com/api/?name=Radio+Transamericana+Oruro&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "cover_url": "",
+  "color": "#8338ec",
+  "description": "",
+  "is_featured": false,
+  "website": "https://server.laradio.online/",
+  "links": {},
+  "programs": [],
+  "language": "spanish",
+  "codec": "MP3",
+  "bitrate": 128,
+  "votes": 1,
+  "rank": 53
+ },
+ {
+  "id": "117b4e15-e476-4258-849a-b32a936b1540",
+  "name": "Radio Uno",
+  "city": "",
+  "department": "",
+  "genre": "Variada",
+  "frequency": "",
+  "stream_url": "https://stream.zeno.fm/6grnv4ypb78uv",
+  "secure": true,
+  "logo_url": "https://ui-avatars.com/api/?name=Radio+Uno&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "cover_url": "",
+  "color": "#06a77d",
+  "description": "",
+  "is_featured": false,
+  "website": "",
+  "links": {},
+  "programs": [],
+  "language": "spanish",
+  "codec": "MP3",
+  "bitrate": 128,
+  "votes": 1,
+  "rank": 54
+ },
+ {
+  "id": "ec26df8a-42ab-497f-bea7-0461fd657adc",
+  "name": "Radio Сruceña 93.3",
+  "city": "",
+  "department": "",
+  "genre": "Variada",
+  "frequency": "93.3 FM",
+  "stream_url": "https://stream.zeno.fm/ahcu2n7xgnruv",
+  "secure": true,
+  "logo_url": "https://ui-avatars.com/api/?name=Radio+%D0%A1ruce%C3%B1a+93.3&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "cover_url": "",
+  "color": "#2a9d8f",
+  "description": "",
+  "is_featured": false,
+  "website": "",
+  "links": {},
+  "programs": [],
+  "language": "spanish",
+  "codec": "MP3",
+  "bitrate": 128,
+  "votes": 1,
+  "rank": 55
+ },
+ {
+  "id": "c8b5a4ba-0fa1-4b58-845f-f7038dfae82a",
+  "name": "RadioRed Ambana",
+  "city": "",
+  "department": "",
+  "genre": "Variada",
+  "frequency": "",
+  "stream_url": "https://s02.transmissaodigital.com:7354/stream/1/",
+  "secure": true,
+  "logo_url": "https://ui-avatars.com/api/?name=RadioRed+Ambana&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "cover_url": "",
+  "color": "#d63384",
+  "description": "",
+  "is_featured": false,
+  "website": "https://s02.transmissaodigital.com/",
+  "links": {},
+  "programs": [],
+  "language": "spanish",
+  "codec": "AAC+",
+  "bitrate": 64,
+  "votes": 1,
+  "rank": 56
  },
  {
   "id": "9d4985e1-0163-4339-9bc6-2ea2cacac5b5",
@@ -940,7 +1406,30 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 1,
-  "rank": 38
+  "rank": 57
+ },
+ {
+  "id": "357a4484-2848-4d71-8588-1391928c92c4",
+  "name": "Tuti internacional (cliza)",
+  "city": "Cochabamba",
+  "department": "Cochabamba",
+  "genre": "Música en español",
+  "frequency": "",
+  "stream_url": "https://stream.zeno.fm/nplf6hpufi5uv",
+  "secure": true,
+  "logo_url": "https://img.webme.com/pic/v/vavizacli/tuti.jpg",
+  "cover_url": "https://theme.webme.com/designs/professional/screen.jpg",
+  "color": "#f4a300",
+  "description": "",
+  "is_featured": false,
+  "website": "https://vavizacli.es.tl/RADIO-TUTI-EN-VIVO.htm",
+  "links": {},
+  "programs": [],
+  "language": "castellano. español",
+  "codec": "MP3",
+  "bitrate": 128,
+  "votes": 1,
+  "rank": 58
  },
  {
   "id": "8c63d1b1-78fe-4d9c-9210-0c82ff270129",
@@ -963,7 +1452,7 @@
   "codec": "AAC",
   "bitrate": 64,
   "votes": 0,
-  "rank": 39
+  "rank": 59
  },
  {
   "id": "de3c5d03-22fc-4e81-81ea-97b422791bee",
@@ -988,7 +1477,7 @@
   "codec": "AAC",
   "bitrate": 128,
   "votes": 0,
-  "rank": 40
+  "rank": 60
  },
  {
   "id": "e3c6e013-0019-40cd-aade-c6dbefef8575",
@@ -1011,7 +1500,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 41
+  "rank": 61
  },
  {
   "id": "998b830a-6203-415f-98d5-f70610d2a1d3",
@@ -1034,7 +1523,7 @@
   "codec": "AAC",
   "bitrate": 128,
   "votes": 0,
-  "rank": 42
+  "rank": 62
  },
  {
   "id": "rg-zBGCTZb6",
@@ -1057,7 +1546,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 43
+  "rank": 63
  },
  {
   "id": "cceef6a0-aded-4300-8ec6-3dce9ac5a291",
@@ -1080,7 +1569,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 44
+  "rank": 64
  },
  {
   "id": "rg-5OYFv9iK",
@@ -1103,7 +1592,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 45
+  "rank": 65
  },
  {
   "id": "rg-H6SizYuB",
@@ -1126,7 +1615,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 46
+  "rank": 66
  },
  {
   "id": "dd021861-0090-4d98-b95d-160ec5d675a6",
@@ -1149,7 +1638,7 @@
   "codec": "AAC+",
   "bitrate": 128,
   "votes": 0,
-  "rank": 47
+  "rank": 67
  },
  {
   "id": "151e5b46-11aa-460b-a261-7dc4de5117a8",
@@ -1172,7 +1661,7 @@
   "codec": "AAC",
   "bitrate": 64,
   "votes": 0,
-  "rank": 48
+  "rank": 68
  },
  {
   "id": "rg-8doiMc0X",
@@ -1197,7 +1686,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 49
+  "rank": 69
  },
  {
   "id": "959a63c3-57e3-40f3-95db-1ecf2956a07c",
@@ -1220,7 +1709,7 @@
   "codec": "MP3",
   "bitrate": 160,
   "votes": 0,
-  "rank": 50
+  "rank": 70
  },
  {
   "id": "0b5f05a5-2ba4-4dd8-a605-c6fcb1851bb6",
@@ -1243,7 +1732,7 @@
   "codec": "MP3",
   "bitrate": 80,
   "votes": 0,
-  "rank": 51
+  "rank": 71
  },
  {
   "id": "7cde0a5e-c94b-4280-b8df-96261e720b1f",
@@ -1266,7 +1755,7 @@
   "codec": "AAC",
   "bitrate": 48,
   "votes": 0,
-  "rank": 52
+  "rank": 72
  },
  {
   "id": "20946309-05cd-4710-bba9-57b0987617b6",
@@ -1289,7 +1778,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 53
+  "rank": 73
  },
  {
   "id": "15b218ca-03c6-42ac-87df-d6b736c08a94",
@@ -1312,7 +1801,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 54
+  "rank": 74
  },
  {
   "id": "rg-YeLrKnN_",
@@ -1335,7 +1824,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 55
+  "rank": 75
  },
  {
   "id": "rg-lJTZeyiD",
@@ -1358,34 +1847,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 56
- },
- {
-  "id": "743d7547-be32-479c-ad11-508f9c19d3a6",
-  "name": "Cristo Viene La Red",
-  "city": "Cochabamba",
-  "department": "Cochabamba",
-  "genre": "Bible",
-  "frequency": "90.7 FM",
-  "stream_url": "https://stream20.usastreams.com:7000/stream",
-  "secure": true,
-  "logo_url": "https://static.mytuner.mobi/media/tvos_radios/kjxabnz92vvu.png",
-  "cover_url": "",
-  "color": "#0066cc",
-  "description": "Escucha Cristo Viene La Red, tu radio cristiana en vivo. Sintoniza la mejor radio en vivo con prédicas y música online, o en 90.7 FM y 100.6 FM en Bolivia.",
-  "is_featured": false,
-  "website": "https://www.radios-bolivia.com/cristo-viene-la-red",
-  "links": {
-   "facebook": "https://www.facebook.com/ricardoclaurep",
-   "instagram": "https://www.instagram.com/ricardoclaurep",
-   "twitter": "https://twitter.com/ricardoclaurecv"
-  },
-  "programs": [],
-  "language": "spanish",
-  "codec": "MP3",
-  "bitrate": 96,
-  "votes": 0,
-  "rank": 57
+  "rank": 76
  },
  {
   "id": "rg-4j0VOJK6",
@@ -1408,7 +1870,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 58
+  "rank": 77
  },
  {
   "id": "rg-0D9tQQZC",
@@ -1431,7 +1893,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 59
+  "rank": 78
  },
  {
   "id": "0c80eb6e-140e-4b4e-bf7a-62cb6c224511",
@@ -1454,7 +1916,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 60
+  "rank": 79
  },
  {
   "id": "9e87e1b4-a9a9-4967-b90c-6f151cb34ccb",
@@ -1481,7 +1943,7 @@
   "codec": "MP3",
   "bitrate": 96,
   "votes": 0,
-  "rank": 61
+  "rank": 80
  },
  {
   "id": "31cd1741-fc0d-40a2-8f3a-5af71801dfc7",
@@ -1509,7 +1971,7 @@
   "codec": "MP3",
   "bitrate": 192,
   "votes": 0,
-  "rank": 62
+  "rank": 81
  },
  {
   "id": "rg-FkDKi4mM",
@@ -1534,30 +1996,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 63
- },
- {
-  "id": "69ac1b0a-4ff2-4866-8ede-a1259a2ef80e",
-  "name": "Emet 441",
-  "city": "",
-  "department": "",
-  "genre": "Variada",
-  "frequency": "",
-  "stream_url": "https://radio.atlantidafm903.com:8010/emet441_radio.mp3",
-  "secure": true,
-  "logo_url": "https://emet441.com/logo-emet441.png",
-  "cover_url": "",
-  "color": "#118ab2",
-  "description": "",
-  "is_featured": false,
-  "website": "https://emet441.com/",
-  "links": {},
-  "programs": [],
-  "language": "",
-  "codec": "MP3",
-  "bitrate": 192,
-  "votes": 0,
-  "rank": 64
+  "rank": 82
  },
  {
   "id": "rg-S2iaVTE2",
@@ -1586,7 +2025,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 65
+  "rank": 83
  },
  {
   "id": "rg-FxQsCCcJ",
@@ -1609,36 +2048,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 66
- },
- {
-  "id": "c55c2fba-1807-48ad-84e9-911eb5721979",
-  "name": "FM La Paz",
-  "city": "La Paz",
-  "department": "La Paz",
-  "genre": "Clásicos",
-  "frequency": "96.7 FM",
-  "stream_url": "https://spanel.gcomstreaming.com:7008/stream",
-  "secure": true,
-  "logo_url": "https://fmlapaz.bo/wp-content/uploads/2017/11/cropped-LOGO-LPM-512x512-1-180x180.png",
-  "cover_url": "https://fmlapaz.bo/wp-content/uploads/2026/04/LOGO-LA-PAZ-MEDIA-redondo-RRSS.png",
-  "color": "#e76f51",
-  "description": "REDES SOCIALES Warning: Undefined variable $count in /home/fmlapazc/fmlapaz.bo/wp-content/plugins/penci-framework/inc/social-counter/social-counter.php on line 407 Warning: Undefined variable $count in...",
-  "is_featured": false,
-  "website": "https://fmlapaz.bo/en-vivo/",
-  "links": {
-   "facebook": "https://www.facebook.com/lapazmedia967",
-   "instagram": "https://instagram.com/lapazmedia967",
-   "tiktok": "https://www.tiktok.com/@lapazmedia967",
-   "twitter": "https://twitter.com/lapazmedia967",
-   "youtube": "https://www.youtube.com/@lapazmedia967"
-  },
-  "programs": [],
-  "language": "",
-  "codec": "MP3",
-  "bitrate": 128,
-  "votes": 0,
-  "rank": 67
+  "rank": 84
  },
  {
   "id": "rg-hqmodV7S",
@@ -1664,7 +2074,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 68
+  "rank": 85
  },
  {
   "id": "rg-JxpbtXC8",
@@ -1689,7 +2099,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 69
+  "rank": 86
  },
  {
   "id": "23e60d4a-8a80-4513-b4dc-8531ec2e8a00",
@@ -1712,7 +2122,7 @@
   "codec": "AAC",
   "bitrate": 96,
   "votes": 0,
-  "rank": 70
+  "rank": 87
  },
  {
   "id": "497da112-b10b-45a6-b9a1-bcc10fb31fa9",
@@ -1735,34 +2145,7 @@
   "codec": "AAC+",
   "bitrate": 112,
   "votes": 0,
-  "rank": 71
- },
- {
-  "id": "3cfb8d49-ac94-490c-9075-84d8965b0272",
-  "name": "Maritima fm",
-  "city": "Santa Cruz de la Sierra",
-  "department": "Santa Cruz",
-  "genre": "Local news",
-  "frequency": "100.9 FM",
-  "stream_url": "https://spanel.gcomstreaming.com/8004/stream",
-  "secure": true,
-  "logo_url": "https://maritimafm.com/wp-content/uploads/2024/08/cropped-icono-maritima-180x180.png",
-  "cover_url": "https://maritimafm.com/wp-content/uploads/2024/08/Hero-Maritima-mujer.webp",
-  "color": "#e63946",
-  "description": "Radio Marítima te ofrece una programación con amplia cobertura de noticias locales y nacionales, con segmentos de economía, deportes y más",
-  "is_featured": false,
-  "website": "https://maritimafm.com/",
-  "links": {
-   "facebook": "https://www.facebook.com/profile.php?id=100063892362286",
-   "instagram": "https://www.instagram.com/maritimaradio/",
-   "youtube": "https://www.youtube.com/@MARITIMADigital"
-  },
-  "programs": [],
-  "language": "spanish",
-  "codec": "MP3",
-  "bitrate": 24,
-  "votes": 0,
-  "rank": 72
+  "rank": 88
  },
  {
   "id": "a9f830b8-06bc-4d6a-b255-44878f8ba874",
@@ -1785,7 +2168,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 73
+  "rank": 89
  },
  {
   "id": "f19ed716-60a1-45c0-ab79-c3b13181fd1d",
@@ -1808,7 +2191,7 @@
   "codec": "AAC+",
   "bitrate": 96,
   "votes": 0,
-  "rank": 74
+  "rank": 90
  },
  {
   "id": "698ec31f-ad8f-459c-b467-ed9827e14f12",
@@ -1831,7 +2214,7 @@
   "codec": "MP3",
   "bitrate": 0,
   "votes": 0,
-  "rank": 75
+  "rank": 91
  },
  {
   "id": "4b6831d7-c28a-4210-94b3-f2197ca71044",
@@ -1854,7 +2237,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 76
+  "rank": 92
  },
  {
   "id": "rg-e0blGU5L",
@@ -1877,7 +2260,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 77
+  "rank": 93
  },
  {
   "id": "c5703c6b-2d90-4f22-af1a-d33d3cac8d97",
@@ -1900,7 +2283,7 @@
   "codec": "MP3",
   "bitrate": 112,
   "votes": 0,
-  "rank": 78
+  "rank": 94
  },
  {
   "id": "b70ed91a-a0c3-40b9-abe1-d5a5c856bc5f",
@@ -1923,15 +2306,15 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 79
+  "rank": 95
  },
  {
   "id": "e5e6d25d-a622-480e-9bf1-68b280607782",
   "name": "Oxigeno/Radio",
-  "city": "",
-  "department": "",
+  "city": "Cochabamba",
+  "department": "Cochabamba",
   "genre": "Variada",
-  "frequency": "",
+  "frequency": "107.5 FM",
   "stream_url": "https://stream.zeno.fm/akau8u93p98uv",
   "secure": true,
   "logo_url": "https://ui-avatars.com/api/?name=Oxigeno%2FRadio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
@@ -1946,7 +2329,7 @@
   "codec": "AAC",
   "bitrate": 96,
   "votes": 0,
-  "rank": 80
+  "rank": 96
  },
  {
   "id": "e0187c39-e032-4c05-9bcc-bda525dc7100",
@@ -1969,7 +2352,7 @@
   "codec": "MP3",
   "bitrate": 192,
   "votes": 0,
-  "rank": 81
+  "rank": 97
  },
  {
   "id": "4647f586-14d1-45ce-9c0e-16e009b10b14",
@@ -1992,30 +2375,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 82
- },
- {
-  "id": "a6b7289f-9bcc-4767-b00e-534644099c83",
-  "name": "Quechua FM",
-  "city": "Cochabamba",
-  "department": "Cochabamba",
-  "genre": "Baladas en español",
-  "frequency": "",
-  "stream_url": "https://stream-174.zeno.fm/e78z1h3drd0uv?zs=ikWueaMmSDeduBx58DWGtQ",
-  "secure": true,
-  "logo_url": "https://img.webme.com/pic/q/quechuafm/FB_IMG_1656200719278.jpg",
-  "cover_url": "https://theme.webme.com/designs/professional/screen.jpg",
-  "color": "#e76f51",
-  "description": "",
-  "is_featured": false,
-  "website": "https://quechuafm.es.tl/",
-  "links": {},
-  "programs": [],
-  "language": "quechua,spanish",
-  "codec": "MP3",
-  "bitrate": 128,
-  "votes": 0,
-  "rank": 83
+  "rank": 98
  },
  {
   "id": "d89b1354-3ae1-4cfe-9a61-f5dcca80b8f6",
@@ -2043,7 +2403,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 84
+  "rank": 99
  },
  {
   "id": "f63dde06-33c7-45d2-94f4-ad87e352a6a0",
@@ -2066,7 +2426,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 85
+  "rank": 100
  },
  {
   "id": "rg-JDD4JiK2",
@@ -2089,7 +2449,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 86
+  "rank": 101
  },
  {
   "id": "65523a12-8427-4e09-ae7b-c71d0bddd10a",
@@ -2119,7 +2479,7 @@
   "codec": "AAC+",
   "bitrate": 128,
   "votes": 0,
-  "rank": 87
+  "rank": 102
  },
  {
   "id": "6dca19af-4c1c-4de9-b907-dbe47b74cc92",
@@ -2142,7 +2502,7 @@
   "codec": "AAC+",
   "bitrate": 128,
   "votes": 0,
-  "rank": 88
+  "rank": 103
  },
  {
   "id": "rg-QGmFWyrj",
@@ -2170,7 +2530,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 89
+  "rank": 104
  },
  {
   "id": "b9257541-f542-40b2-9067-64c9979b09e9",
@@ -2193,7 +2553,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 90
+  "rank": 105
  },
  {
   "id": "b82efaec-e099-4823-adb8-23fd5eeee229",
@@ -2216,7 +2576,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 91
+  "rank": 106
  },
  {
   "id": "rg-yKNCVhBN",
@@ -2239,7 +2599,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 92
+  "rank": 107
  },
  {
   "id": "863c09a6-cef8-42cc-a1a1-6e580b6446aa",
@@ -2262,7 +2622,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 93
+  "rank": 108
  },
  {
   "id": "a5a07511-7310-435a-ac31-182c6dc6db77",
@@ -2285,7 +2645,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 94
+  "rank": 109
  },
  {
   "id": "2549fa31-ee00-4082-9e34-65ccaf4db92d",
@@ -2308,7 +2668,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 95
+  "rank": 110
  },
  {
   "id": "rg-YfFcwOfd",
@@ -2331,7 +2691,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 96
+  "rank": 111
  },
  {
   "id": "rg-Uvz0Cr_q",
@@ -2354,7 +2714,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 97
+  "rank": 112
  },
  {
   "id": "rg-KDOGKaWO",
@@ -2377,30 +2737,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 98
- },
- {
-  "id": "eb954ea6-7c56-4890-90a9-702a962db7bf",
-  "name": "Radio Betania",
-  "city": "Santa Cruz de la Sierra",
-  "department": "Santa Cruz",
-  "genre": "Variada",
-  "frequency": "93.7 FM",
-  "stream_url": "https://emiteradio.com/proxy/radiobetania?mp=%2Fstream",
-  "secure": true,
-  "logo_url": "https://ui-avatars.com/api/?name=Radio+Betania&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-  "cover_url": "",
-  "color": "#7b2cbf",
-  "description": "",
-  "is_featured": false,
-  "website": "https://emiteradio.com/login/index.php",
-  "links": {},
-  "programs": [],
-  "language": "spanish",
-  "codec": "MP3",
-  "bitrate": 160,
-  "votes": 0,
-  "rank": 99
+  "rank": 113
  },
  {
   "id": "rg-JjdWc77c",
@@ -2423,7 +2760,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 100
+  "rank": 114
  },
  {
   "id": "98fe94d1-c5d4-49e1-b83e-63c7d22ec60b",
@@ -2446,7 +2783,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 101
+  "rank": 115
  },
  {
   "id": "rg-k1gTOIPC",
@@ -2471,7 +2808,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 102
+  "rank": 116
  },
  {
   "id": "b1ac8464-f63b-41c8-be00-db7ecf37b189",
@@ -2494,32 +2831,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 103
- },
- {
-  "id": "rg-5lrF1tlK",
-  "name": "Radio Carigso",
-  "city": "Santa Cruz de la Sierra",
-  "department": "Santa Cruz",
-  "genre": "Variada",
-  "frequency": "",
-  "stream_url": "https://dattavolt.com:8156/stream",
-  "secure": true,
-  "logo_url": "https://radiocarigso.com/wp-content/uploads/2026/11/cropped-LOGO-CON-LETRAS-BLANCAS-180x180.png",
-  "cover_url": "",
-  "color": "#d63384",
-  "description": "LA RADIO Y LA TV JUNTAS EN UNA SOLA EMISIÓN CONTRATA LA DIFUSIÓN DE LA PUBLICIDAD DE TU NEGOCIO CON NOSOTROS",
-  "is_featured": false,
-  "website": "https://radiocarigso.com",
-  "links": {
-   "whatsapp": "https://api.whatsapp.com/send?text=Portada%20https%3A%2F%2Fradiocarigso.com%2F"
-  },
-  "programs": [],
-  "language": "",
-  "codec": "",
-  "bitrate": 0,
-  "votes": 0,
-  "rank": 104
+  "rank": 117
  },
  {
   "id": "rg-91EvcAwS",
@@ -2548,7 +2860,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 105
+  "rank": 118
  },
  {
   "id": "ae312ed0-f145-4d3a-9d07-d666cc3a48ef",
@@ -2571,7 +2883,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 106
+  "rank": 119
  },
  {
   "id": "rg-kK_RMFBs",
@@ -2594,7 +2906,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 107
+  "rank": 120
  },
  {
   "id": "50c86b5d-d447-436b-ab91-adbf2228bb1c",
@@ -2617,7 +2929,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 108
+  "rank": 121
  },
  {
   "id": "rg-SW-CmQnN",
@@ -2645,30 +2957,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 109
- },
- {
-  "id": "31267d19-361a-4636-9474-3d39096eeba8",
-  "name": "Radio Clasica",
-  "city": "Cochabamba",
-  "department": "Cochabamba",
-  "genre": "Variada",
-  "frequency": "100.3 FM",
-  "stream_url": "https://live.turadiotv.com/9976/stream",
-  "secure": true,
-  "logo_url": "https://ui-avatars.com/api/?name=Radio+Clasica&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-  "cover_url": "",
-  "color": "#fb5607",
-  "description": "",
-  "is_featured": false,
-  "website": "https://turadiotv.com/",
-  "links": {},
-  "programs": [],
-  "language": "spanish",
-  "codec": "AAC+",
-  "bitrate": 128,
-  "votes": 0,
-  "rank": 110
+  "rank": 122
  },
  {
   "id": "rg-3GSJW7Gh",
@@ -2691,7 +2980,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 111
+  "rank": 123
  },
  {
   "id": "e7aa33da-cb20-4f69-9099-f0dd3690cec4",
@@ -2716,7 +3005,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 112
+  "rank": 124
  },
  {
   "id": "rg-iRPMuqCi",
@@ -2739,7 +3028,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 113
+  "rank": 125
  },
  {
   "id": "bbd5e5ab-8f41-41ac-8750-e9fa30dbaf6d",
@@ -2762,7 +3051,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 114
+  "rank": 126
  },
  {
   "id": "rg-zABCk1nd",
@@ -2788,7 +3077,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 115
+  "rank": 127
  },
  {
   "id": "rg-C4Euo8Vv",
@@ -2817,7 +3106,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 116
+  "rank": 128
  },
  {
   "id": "rg-GcUE049D",
@@ -2840,84 +3129,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 117
- },
- {
-  "id": "ef19b711-37b6-4dbb-9820-cb8c3f7a5bc3",
-  "name": "Radio El Deber",
-  "city": "Santa Cruz de la Sierra",
-  "department": "Santa Cruz",
-  "genre": "Variada",
-  "frequency": "103.3 FM",
-  "stream_url": "https://cast5.asurahosting.com/proxy/eldeberm/stream",
-  "secure": true,
-  "logo_url": "https://ui-avatars.com/api/?name=Radio+El+Deber&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-  "cover_url": "https://pxcdn.eldeber.com.bo/eldeber/092025/1758229699421.jpg",
-  "color": "#8338ec",
-  "description": "Explorá la actualidad de Bolivia en EL DEBER. Noticias de última hora, análisis y reportajes sobre política, economía, deportes y cultura. Mantente informado de las últimas novedades en Santa Cruz, Cochabamba y todo el...",
-  "is_featured": false,
-  "website": "https://eldeber.com.bo",
-  "links": {
-   "facebook": "https://www.facebook.com/GrupoELDEBER",
-   "instagram": "https://www.instagram.com/eldeber.com.bo",
-   "twitter": "https://x.com/@grupoeldeber"
-  },
-  "programs": [],
-  "language": "spanish",
-  "codec": "MP3",
-  "bitrate": 128,
-  "votes": 0,
-  "rank": 118
- },
- {
-  "id": "67dd0518-e0ed-45af-8fb9-34ff0a1688c4",
-  "name": "Radio Estelar 92.5 La Paz Bolivia",
-  "city": "La Paz",
-  "department": "La Paz",
-  "genre": "Variada",
-  "frequency": "92.5 FM",
-  "stream_url": "https://emiteradio.com/proxy/estelar?mp=/stream",
-  "secure": true,
-  "logo_url": "https://www.estelarfm.com/EstelarFm.jpg",
-  "cover_url": "",
-  "color": "#e63946",
-  "description": "",
-  "is_featured": false,
-  "website": "https://www.estelarfm.com/",
-  "links": {
-   "facebook": "https://www.facebook.com/RadioEstelar925",
-   "instagram": "https://instagram.com/radioestelar925?igshid=k1xmq1tdgnbq",
-   "whatsapp": "https://api.whatsapp.com/send?phone=59176201653&text=Hola Estelar FM"
-  },
-  "programs": [],
-  "language": "espanol e ingles,español - latinoamerica",
-  "codec": "AAC",
-  "bitrate": 48,
-  "votes": 0,
-  "rank": 119
- },
- {
-  "id": "9aa46b0c-00cd-407d-b48e-ac592b6a7397",
-  "name": "Radio Fama",
-  "city": "Santa Cruz de la Sierra",
-  "department": "Santa Cruz",
-  "genre": "Variada",
-  "frequency": "101.5 FM",
-  "stream_url": "https://srvstream.elitteradio.com/fama",
-  "secure": true,
-  "logo_url": "https://ui-avatars.com/api/?name=Radio+Fama&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-  "cover_url": "",
-  "color": "#ef476f",
-  "description": "",
-  "is_featured": false,
-  "website": "https://srvstream.elitteradio.com/",
-  "links": {},
-  "programs": [],
-  "language": "spanish",
-  "codec": "AAC+",
-  "bitrate": 96,
-  "votes": 0,
-  "rank": 120
+  "rank": 129
  },
  {
   "id": "584e060e-cb60-4961-9176-dbf342893a60",
@@ -2940,7 +3152,7 @@
   "codec": "MP3",
   "bitrate": 96,
   "votes": 0,
-  "rank": 121
+  "rank": 130
  },
  {
   "id": "03905bc4-5963-437f-ac2e-f9bd3e12e978",
@@ -2963,7 +3175,36 @@
   "codec": "AAC+",
   "bitrate": 96,
   "votes": 0,
-  "rank": 122
+  "rank": 131
+ },
+ {
+  "id": "rg-rM06pIMf",
+  "name": "Radio Fides La Paz 760 AM",
+  "city": "La Paz",
+  "department": "La Paz",
+  "genre": "Variada",
+  "frequency": "",
+  "stream_url": "https://usa7.fastcast4u.com/proxy/grflores?mp=/1",
+  "secure": true,
+  "logo_url": "",
+  "cover_url": "",
+  "color": "#f4a300",
+  "description": "Noticias de Bolivia y el mundo, análisis y transmisión en vivo de Radio Fides. Información confiable las 24 horas.",
+  "is_featured": false,
+  "website": "https://radiofides.com/",
+  "links": {
+   "facebook": "https://www.facebook.com/RadioFidesBolivia",
+   "twitter": "https://twitter.com/GrupoFides",
+   "instagram": "https://www.instagram.com/radiofidesbolivia",
+   "tiktok": "https://www.tiktok.com/@radiofidesboliviaoficial",
+   "youtube": "https://www.youtube.com/@RadioFidesdeBolivia"
+  },
+  "programs": [],
+  "language": "",
+  "codec": "",
+  "bitrate": 0,
+  "votes": 0,
+  "rank": 132
  },
  {
   "id": "ffece55e-4507-4ce8-9cc3-cc5482570ed4",
@@ -2986,7 +3227,7 @@
   "codec": "AAC",
   "bitrate": 128,
   "votes": 0,
-  "rank": 123
+  "rank": 133
  },
  {
   "id": "c28ab73c-0075-49a0-b11d-8861c1637cf1",
@@ -3009,7 +3250,7 @@
   "codec": "AAC",
   "bitrate": 96,
   "votes": 0,
-  "rank": 124
+  "rank": 134
  },
  {
   "id": "rg-fXrYn4KQ",
@@ -3035,7 +3276,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 125
+  "rank": 135
  },
  {
   "id": "78d8ee76-f939-4673-82d9-90ed64a73ce7",
@@ -3058,7 +3299,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 126
+  "rank": 136
  },
  {
   "id": "rg-LBfuSOOq",
@@ -3081,7 +3322,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 127
+  "rank": 137
  },
  {
   "id": "f48d5e9e-ffc5-47cd-9517-72bc5a06da0e",
@@ -3104,7 +3345,7 @@
   "codec": "AAC",
   "bitrate": 128,
   "votes": 0,
-  "rank": 128
+  "rank": 138
  },
  {
   "id": "rg-gfWgP--x",
@@ -3129,30 +3370,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 129
- },
- {
-  "id": "721576eb-37e2-4bcb-8901-39b72de1ab3e",
-  "name": "Radio Instrumental U",
-  "city": "La Paz",
-  "department": "La Paz",
-  "genre": "Variada",
-  "frequency": "",
-  "stream_url": "https://emiteradio.com/proxy/instrumental?mp=%2Fstream",
-  "secure": true,
-  "logo_url": "https://ui-avatars.com/api/?name=Radio+Instrumental+U&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-  "cover_url": "",
-  "color": "#2a9d8f",
-  "description": "",
-  "is_featured": false,
-  "website": "https://emiteradio.com/login/index.php",
-  "links": {},
-  "programs": [],
-  "language": "spanish",
-  "codec": "MP3",
-  "bitrate": 128,
-  "votes": 0,
-  "rank": 130
+  "rank": 139
  },
  {
   "id": "rg-19j7szQa",
@@ -3179,7 +3397,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 131
+  "rank": 140
  },
  {
   "id": "rg-zUVVsrF3",
@@ -3202,7 +3420,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 132
+  "rank": 141
  },
  {
   "id": "675d64d1-d7cc-4b2e-a265-70fa8b4b96c7",
@@ -3225,7 +3443,7 @@
   "codec": "AAC",
   "bitrate": 128,
   "votes": 0,
-  "rank": 133
+  "rank": 142
  },
  {
   "id": "rg-2TggHcdB",
@@ -3248,7 +3466,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 134
+  "rank": 143
  },
  {
   "id": "d59a6534-38a6-4626-ac01-e952b6f398ac",
@@ -3271,7 +3489,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 135
+  "rank": 144
  },
  {
   "id": "5817a688-d5a7-465a-8890-24f3caf45b3d",
@@ -3294,30 +3512,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 136
- },
- {
-  "id": "7e9147d3-b3ae-49d2-8e22-402bd00e7e3f",
-  "name": "Radio Latina de Viacha",
-  "city": "La Paz",
-  "department": "La Paz",
-  "genre": "Variada",
-  "frequency": "",
-  "stream_url": "https://stream.zeno.fm/yt4c2wfyx1zuv",
-  "secure": true,
-  "logo_url": "https://ui-avatars.com/api/?name=Radio+Latina+de+Viacha&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-  "cover_url": "",
-  "color": "#7b2cbf",
-  "description": "",
-  "is_featured": false,
-  "website": "",
-  "links": {},
-  "programs": [],
-  "language": "spanish",
-  "codec": "MP3",
-  "bitrate": 128,
-  "votes": 0,
-  "rank": 137
+  "rank": 145
  },
  {
   "id": "57991834-7198-4212-af40-ad83e7daa87b",
@@ -3342,7 +3537,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 138
+  "rank": 146
  },
  {
   "id": "2f47acac-8a7c-49a6-8c3a-14f16bbfe951",
@@ -3365,7 +3560,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 139
+  "rank": 147
  },
  {
   "id": "220f2a3b-8bbf-4939-b9eb-9104258c4ad5",
@@ -3388,7 +3583,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 140
+  "rank": 148
  },
  {
   "id": "e18c60e4-da3c-4f87-8c5f-f20961ee4112",
@@ -3411,7 +3606,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 141
+  "rank": 149
  },
  {
   "id": "400b12e4-ff2a-441b-aa6f-961f3adda5c7",
@@ -3434,7 +3629,30 @@
   "codec": "MP3",
   "bitrate": 192,
   "votes": 0,
-  "rank": 142
+  "rank": 150
+ },
+ {
+  "id": "rg-T5ZYOo18",
+  "name": "Radio Mediterraneo Oruro",
+  "city": "Oruro",
+  "department": "Oruro",
+  "genre": "Variada",
+  "frequency": "",
+  "stream_url": "http://5.135.183.124:8165/stream",
+  "secure": false,
+  "logo_url": "",
+  "cover_url": "",
+  "color": "#3a86ff",
+  "description": "",
+  "is_featured": false,
+  "website": "http://www.mediterraneofm.com/",
+  "links": {},
+  "programs": [],
+  "language": "",
+  "codec": "",
+  "bitrate": 0,
+  "votes": 0,
+  "rank": 151
  },
  {
   "id": "c7a0ea30-245c-4369-9f40-ece49d0fd245",
@@ -3457,7 +3675,7 @@
   "codec": "MP3",
   "bitrate": 112,
   "votes": 0,
-  "rank": 143
+  "rank": 152
  },
  {
   "id": "rg-f-ZFTFhW",
@@ -3484,7 +3702,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 144
+  "rank": 153
  },
  {
   "id": "63b68c60-2967-4f27-a34e-bd8116866b68",
@@ -3510,7 +3728,7 @@
   "codec": "AAC+",
   "bitrate": 32,
   "votes": 0,
-  "rank": 145
+  "rank": 154
  },
  {
   "id": "cf886773-a75f-4df4-9265-94bb23dff7ca",
@@ -3533,7 +3751,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 146
+  "rank": 155
  },
  {
   "id": "rg-UvMr63ab",
@@ -3560,7 +3778,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 147
+  "rank": 156
  },
  {
   "id": "rg-4-iYUuET",
@@ -3587,7 +3805,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 148
+  "rank": 157
  },
  {
   "id": "rg-ew7wWBdd",
@@ -3614,7 +3832,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 149
+  "rank": 158
  },
  {
   "id": "e8e66954-c8c6-4463-9ea2-6731839ede70",
@@ -3637,7 +3855,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 150
+  "rank": 159
  },
  {
   "id": "rg-WwhFfa8m",
@@ -3664,7 +3882,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 151
+  "rank": 160
  },
  {
   "id": "rg-NUFBKNx0",
@@ -3690,7 +3908,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 152
+  "rank": 161
  },
  {
   "id": "dbf22f7d-360c-4fba-9fe7-58e395d1ec1f",
@@ -3710,10 +3928,10 @@
   "links": {},
   "programs": [],
   "language": "spanish",
-  "codec": "MP3",
-  "bitrate": 96,
+  "codec": "AAC",
+  "bitrate": 64,
   "votes": 0,
-  "rank": 153
+  "rank": 162
  },
  {
   "id": "rg-SCJ631ll",
@@ -3736,33 +3954,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 154
- },
- {
-  "id": "3eeaaae7-3a58-44ad-8fe5-fe3c120965fd",
-  "name": "Radio Ritmo 97.3 FM",
-  "city": "Cochabamba",
-  "department": "Cochabamba",
-  "genre": "1980s",
-  "frequency": "97.3 FM",
-  "stream_url": "https://azura1.bitstreaming.net/listen/radio_ritmo/radio.aac",
-  "secure": true,
-  "logo_url": "https://radioritmobolivia.com/wp-content/uploads/2019/01/1024x500.png",
-  "cover_url": "https://radioritmobolivia.com/wp-content/uploads/2019/01/cropped-1024x500.png",
-  "color": "#e63946",
-  "description": "Escucha Radio Ritmo 97.3 FM.... Donde toca tu música. Cochabamba - Bolivia, Descarga nuestra aplicación para Android. Misión EDUCAR, INFORMAR Y ENTRETENER",
-  "is_featured": false,
-  "website": "https://radioritmobolivia.com/",
-  "links": {
-   "facebook": "https://www.facebook.com/radioritmobolivia",
-   "whatsapp": "https://wa.me/59168581489"
-  },
-  "programs": [],
-  "language": "spanish",
-  "codec": "AAC",
-  "bitrate": 128,
-  "votes": 0,
-  "rank": 155
+  "rank": 163
  },
  {
   "id": "rg-Mjcxav5K",
@@ -3791,7 +3983,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 156
+  "rank": 164
  },
  {
   "id": "ca8f85c2-464c-411a-a8b1-8507da3f6558",
@@ -3820,7 +4012,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 157
+  "rank": 165
  },
  {
   "id": "61fa6198-eed5-4f87-aef7-e324759ddc8f",
@@ -3843,7 +4035,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 158
+  "rank": 166
  },
  {
   "id": "cbbc409c-bff4-4f59-a07a-5b690cb8ebc8",
@@ -3868,7 +4060,7 @@
   "codec": "AAC",
   "bitrate": 48,
   "votes": 0,
-  "rank": 159
+  "rank": 167
  },
  {
   "id": "rg-M10tiQe3",
@@ -3891,7 +4083,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 160
+  "rank": 168
  },
  {
   "id": "rg-wumDfw2p",
@@ -3914,7 +4106,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 161
+  "rank": 169
  },
  {
   "id": "rg-I89GGWEX",
@@ -3939,7 +4131,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 162
+  "rank": 170
  },
  {
   "id": "fc2911da-d20f-4449-a451-0ab746b6f7c8",
@@ -3962,7 +4154,7 @@
   "codec": "AAC",
   "bitrate": 96,
   "votes": 0,
-  "rank": 163
+  "rank": 171
  },
  {
   "id": "a9221acb-3926-4ce3-948e-7ab71029754f",
@@ -3985,30 +4177,34 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 164
+  "rank": 172
  },
  {
-  "id": "7e108fa3-14e4-4eb8-be5c-9c78329112b2",
-  "name": "Radio Television Bolivia",
-  "city": "",
-  "department": "",
+  "id": "rg-UWTtw0W5",
+  "name": "Radio Top 91.1 FM",
+  "city": "Camiri",
+  "department": "Santa Cruz",
   "genre": "Variada",
-  "frequency": "",
-  "stream_url": "https://stream.zeno.fm/2m26ee71x68uv",
+  "frequency": "91.1 FM",
+  "stream_url": "https://live.turadiotv.com/8222/stream",
   "secure": true,
-  "logo_url": "https://ui-avatars.com/api/?name=Radio+Television+Bolivia&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "logo_url": "",
   "cover_url": "",
-  "color": "#e76f51",
+  "color": "#e63946",
   "description": "",
   "is_featured": false,
-  "website": "",
-  "links": {},
+  "website": "https://topcamiri.rtvenvivo.com",
+  "links": {
+   "facebook": "https://www.facebook.com/TopRadio91.1/?locale=es_LA",
+   "tiktok": "https://vm.tiktok.com/ZMHnYPnAobCeT-Qr8Iu/",
+   "whatsapp": "https://wa.me/59171341886"
+  },
   "programs": [],
-  "language": "spanish",
-  "codec": "MP3",
-  "bitrate": 128,
+  "language": "",
+  "codec": "",
+  "bitrate": 0,
   "votes": 0,
-  "rank": 165
+  "rank": 173
  },
  {
   "id": "rg-dDedyPE0",
@@ -4037,7 +4233,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 166
+  "rank": 174
  },
  {
   "id": "rg-buCRjEcK",
@@ -4064,30 +4260,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 167
- },
- {
-  "id": "def2c8cd-e422-4934-9653-343ec96700a3",
-  "name": "Radio Transamericana Oruro",
-  "city": "Oruro",
-  "department": "Oruro",
-  "genre": "Variada",
-  "frequency": "",
-  "stream_url": "https://server.laradio.online/proxy/transamericana?mp=%2Fstream",
-  "secure": true,
-  "logo_url": "https://ui-avatars.com/api/?name=Radio+Transamericana+Oruro&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-  "cover_url": "",
-  "color": "#8338ec",
-  "description": "",
-  "is_featured": false,
-  "website": "https://server.laradio.online/",
-  "links": {},
-  "programs": [],
-  "language": "spanish",
-  "codec": "MP3",
-  "bitrate": 128,
-  "votes": 0,
-  "rank": 168
+  "rank": 175
  },
  {
   "id": "rg-gKOm0BRp",
@@ -4112,30 +4285,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 169
- },
- {
-  "id": "117b4e15-e476-4258-849a-b32a936b1540",
-  "name": "Radio Uno",
-  "city": "",
-  "department": "",
-  "genre": "Variada",
-  "frequency": "",
-  "stream_url": "https://stream.zeno.fm/6grnv4ypb78uv",
-  "secure": true,
-  "logo_url": "https://ui-avatars.com/api/?name=Radio+Uno&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-  "cover_url": "",
-  "color": "#06a77d",
-  "description": "",
-  "is_featured": false,
-  "website": "",
-  "links": {},
-  "programs": [],
-  "language": "spanish",
-  "codec": "MP3",
-  "bitrate": 128,
-  "votes": 0,
-  "rank": 170
+  "rank": 176
  },
  {
   "id": "dc47a868-4b77-4045-99b1-74d0424df7f0",
@@ -4161,7 +4311,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 171
+  "rank": 177
  },
  {
   "id": "rg-JvwmsjsC",
@@ -4184,7 +4334,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 172
+  "rank": 178
  },
  {
   "id": "28cabf8f-52f3-48e5-bb3a-d417945c9f58",
@@ -4207,7 +4357,7 @@
   "codec": "MP3",
   "bitrate": 64,
   "votes": 0,
-  "rank": 173
+  "rank": 179
  },
  {
   "id": "e6c16e35-2ab3-4f75-a915-f3fcabaa6f68",
@@ -4218,7 +4368,7 @@
   "frequency": "",
   "stream_url": "https://stream.zeno.fm/rtui1p0xscetv",
   "secure": true,
-  "logo_url": "https://images.app.goo.gl/HYF8eBmKqrDNNxap8",
+  "logo_url": "",
   "cover_url": "",
   "color": "#118ab2",
   "description": "",
@@ -4230,30 +4380,7 @@
   "codec": "MP3",
   "bitrate": 112,
   "votes": 0,
-  "rank": 174
- },
- {
-  "id": "ec26df8a-42ab-497f-bea7-0461fd657adc",
-  "name": "Radio Сruceña 93.3",
-  "city": "",
-  "department": "",
-  "genre": "Variada",
-  "frequency": "93.3 FM",
-  "stream_url": "https://stream.zeno.fm/ahcu2n7xgnruv",
-  "secure": true,
-  "logo_url": "https://ui-avatars.com/api/?name=Radio+%D0%A1ruce%C3%B1a+93.3&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-  "cover_url": "",
-  "color": "#2a9d8f",
-  "description": "",
-  "is_featured": false,
-  "website": "",
-  "links": {},
-  "programs": [],
-  "language": "spanish",
-  "codec": "MP3",
-  "bitrate": 128,
-  "votes": 0,
-  "rank": 175
+  "rank": 180
  },
  {
   "id": "e1fa50c7-f2d9-4cd9-b197-647a7358d018",
@@ -4276,30 +4403,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 176
- },
- {
-  "id": "c8b5a4ba-0fa1-4b58-845f-f7038dfae82a",
-  "name": "RadioRed Ambana",
-  "city": "",
-  "department": "",
-  "genre": "Variada",
-  "frequency": "",
-  "stream_url": "https://s02.transmissaodigital.com:7354/stream/1/",
-  "secure": true,
-  "logo_url": "https://ui-avatars.com/api/?name=RadioRed+Ambana&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-  "cover_url": "",
-  "color": "#d63384",
-  "description": "",
-  "is_featured": false,
-  "website": "https://s02.transmissaodigital.com/",
-  "links": {},
-  "programs": [],
-  "language": "spanish",
-  "codec": "AAC+",
-  "bitrate": 64,
-  "votes": 0,
-  "rank": 177
+  "rank": 181
  },
  {
   "id": "rg-mNsHi7dI",
@@ -4322,7 +4426,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 178
+  "rank": 182
  },
  {
   "id": "9e9123f6-156b-45b8-a601-c230f38a1412",
@@ -4345,7 +4449,7 @@
   "codec": "AAC",
   "bitrate": 56,
   "votes": 0,
-  "rank": 179
+  "rank": 183
  },
  {
   "id": "84ee924b-dde7-4842-afcf-6c4879d4af24",
@@ -4368,7 +4472,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 180
+  "rank": 184
  },
  {
   "id": "e88bd957-8f3e-4082-8c67-a1b29348442e",
@@ -4391,7 +4495,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 181
+  "rank": 185
  },
  {
   "id": "1f893e5c-692b-4bb4-8134-f872cdee676f",
@@ -4414,7 +4518,7 @@
   "codec": "AAC+",
   "bitrate": 192,
   "votes": 0,
-  "rank": 182
+  "rank": 186
  },
  {
   "id": "rg-09abGSAq",
@@ -4440,7 +4544,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 183
+  "rank": 187
  },
  {
   "id": "65fc0fef-d5d6-4fc1-a856-0bb949ca5710",
@@ -4451,7 +4555,7 @@
   "frequency": "",
   "stream_url": "https://stream.zeno.fm/gli54dgn5kwuv",
   "secure": true,
-  "logo_url": "https://sucremantatv.com/wp-content/uploads/2022/10/cropped-logo-Sucremanta-192x192.png",
+  "logo_url": "",
   "cover_url": "",
   "color": "#118ab2",
   "description": "sucremantatv.com",
@@ -4463,7 +4567,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 184
+  "rank": 188
  },
  {
   "id": "rg-NKH5TRjS",
@@ -4488,30 +4592,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 185
- },
- {
-  "id": "357a4484-2848-4d71-8588-1391928c92c4",
-  "name": "Tuti internacional (cliza)",
-  "city": "Cochabamba",
-  "department": "Cochabamba",
-  "genre": "Música en español",
-  "frequency": "",
-  "stream_url": "https://stream.zeno.fm/nplf6hpufi5uv",
-  "secure": true,
-  "logo_url": "https://img.webme.com/pic/v/vavizacli/tuti.jpg",
-  "cover_url": "https://theme.webme.com/designs/professional/screen.jpg",
-  "color": "#f4a300",
-  "description": "",
-  "is_featured": false,
-  "website": "https://vavizacli.es.tl/RADIO-TUTI-EN-VIVO.htm",
-  "links": {},
-  "programs": [],
-  "language": "castellano. español",
-  "codec": "MP3",
-  "bitrate": 128,
-  "votes": 0,
-  "rank": 186
+  "rank": 189
  },
  {
   "id": "3d9747b6-16a4-4f46-bf12-eaa7928a7db3",
@@ -4522,7 +4603,7 @@
   "frequency": "106.9 FM",
   "stream_url": "https://streamlov.alsolnet.com/grupocentrobo/live/playlist.m3u8",
   "secure": true,
-  "logo_url": "https://www.instagram.com/grupocentro.bo/",
+  "logo_url": "",
   "cover_url": "https://grupocentro.com.bo/assets/fondos/cover-min.jpg",
   "color": "#ef476f",
   "description": "Toda la información en un solo lugar",
@@ -4532,9 +4613,9 @@
   "programs": [],
   "language": "",
   "codec": "AAC",
-  "bitrate": 2237,
+  "bitrate": 2263,
   "votes": 0,
-  "rank": 187
+  "rank": 190
  },
  {
   "id": "rg-p2OIroTw",
@@ -4557,7 +4638,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 188
+  "rank": 191
  },
  {
   "id": "4cca9544-5925-41e2-b4cd-235dac57abd2",
@@ -4580,7 +4661,7 @@
   "codec": "MP3",
   "bitrate": 80,
   "votes": 0,
-  "rank": 189
+  "rank": 192
  },
  {
   "id": "rg-mTvfeeYk",
@@ -4610,34 +4691,7 @@
   "codec": "",
   "bitrate": 0,
   "votes": 0,
-  "rank": 190
- },
- {
-  "id": "9f1ae022-59e1-4dcc-a5d4-af9bae2750a6",
-  "name": "www.LaPaz.Fm",
-  "city": "",
-  "department": "",
-  "genre": "Variada",
-  "frequency": "",
-  "stream_url": "https://stream.consultoradas.com/8354/stream",
-  "secure": true,
-  "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fconsultoradas.com&size=128",
-  "cover_url": "",
-  "color": "#0b8a1e",
-  "description": "ConsultoRadas: hosting web, dominios, radio y video streaming, desarrollo de aplicaciones, diseño web y marketing digital en Bolivia.",
-  "is_featured": false,
-  "website": "https://consultoradas.com/",
-  "links": {
-   "facebook": "https://www.facebook.com/consultoradas/",
-   "whatsapp": "https://wa.me/59175852653?text=Hola%2C%20quiero%20cotizar%3A%20App%20iOS",
-   "youtube": "https://www.youtube.com/channel/UCEjySEu1evzhJlZVTp2gYxA"
-  },
-  "programs": [],
-  "language": "spanish",
-  "codec": "AAC",
-  "bitrate": 128,
-  "votes": 0,
-  "rank": 191
+  "rank": 193
  },
  {
   "id": "35e01b19-6431-45f5-81be-9e3b137d18d9",
@@ -4660,7 +4714,7 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 192
+  "rank": 194
  },
  {
   "id": "d8c798a1-0462-477c-bd3a-6012352d7185",
@@ -4683,6 +4737,6 @@
   "codec": "MP3",
   "bitrate": 128,
   "votes": 0,
-  "rank": 193
+  "rank": 195
  }
 ]

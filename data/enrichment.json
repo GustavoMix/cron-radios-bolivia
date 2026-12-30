@@ -1253,18 +1253,6 @@
   "checked": 1798286526,
   "ok": false
  },
- "rg-5lrF1tlK": {
-  "checked": 1797028487,
-  "color": "",
-  "cover_url": "",
-  "description": "LA RADIO Y LA TV JUNTAS EN UNA SOLA EMISIÓN CONTRATA LA DIFUSIÓN DE LA PUBLICIDAD DE TU NEGOCIO CON NOSOTROS",
-  "links": {
-   "whatsapp": "https://api.whatsapp.com/send?text=Portada%20https%3A%2F%2Fradiocarigso.com%2F"
-  },
-  "logo_url": "https://radiocarigso.com/wp-content/uploads/2026/11/cropped-LOGO-CON-LETRAS-BLANCAS-180x180.png",
-  "ok": true,
-  "website": "https://radiocarigso.com"
- },
  "rg-8doiMc0X": {
   "checked": 1796844833,
   "color": "",
@@ -1520,6 +1508,24 @@
   "ok": true,
   "website": "https://ceprabolivia.org/radio"
  },
+ "rg-T5ZYOo18": {
+  "checked": 1798636683,
+  "ok": false
+ },
+ "rg-UWTtw0W5": {
+  "checked": 1798636683,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {
+   "facebook": "https://www.facebook.com/TopRadio91.1/?locale=es_LA",
+   "tiktok": "https://vm.tiktok.com/ZMHnYPnAobCeT-Qr8Iu/",
+   "whatsapp": "https://wa.me/59171341886"
+  },
+  "logo_url": "",
+  "ok": true,
+  "website": "https://topcamiri.rtvenvivo.com"
+ },
  "rg-UvMr63ab": {
   "checked": 1796060318,
   "color": "",
@@ -1756,6 +1762,22 @@
  "rg-p2OIroTw": {
   "checked": 1798286526,
   "ok": false
+ },
+ "rg-rM06pIMf": {
+  "checked": 1798636683,
+  "color": "",
+  "cover_url": "",
+  "description": "Noticias de Bolivia y el mundo, análisis y transmisión en vivo de Radio Fides. Información confiable las 24 horas.",
+  "links": {
+   "facebook": "https://www.facebook.com/RadioFidesBolivia",
+   "instagram": "https://www.instagram.com/radiofidesbolivia",
+   "tiktok": "https://www.tiktok.com/@radiofidesboliviaoficial",
+   "twitter": "https://twitter.com/GrupoFides",
+   "youtube": "https://www.youtube.com/@RadioFidesdeBolivia"
+  },
+  "logo_url": "",
+  "ok": true,
+  "website": "https://radiofides.com/"
  },
  "rg-wumDfw2p": {
   "checked": 1797193908,
