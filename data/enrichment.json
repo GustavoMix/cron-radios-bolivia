@@ -20,6 +20,34 @@
   "checked": 1798202730,
   "ok": false
  },
+ "06184bfa-3e2f-41c0-8bef-1cabf6860a10": {
+  "checked": 1798724188,
+  "color": "",
+  "cover_url": "",
+  "description": "Instituto Radiofónico Fé y Alegría Bolivia",
+  "links": {
+   "facebook": "https://www.facebook.com/FundacionIRFAbolivia/",
+   "instagram": "https://www.instagram.com/radiosantacruzb/",
+   "twitter": "https://x.com/FundacionIrfa"
+  },
+  "logo_url": "https://www.irfabolivia.org/wp-content/uploads/2022/04/cropped-irfa-cuadrado-1-180x180.png",
+  "ok": true,
+  "website": "https://www.irfabolivia.org/radio-santa-cruz-fm-92-2/"
+ },
+ "093a1d95-a9c8-4901-89a2-e4ed4ca84cf0": {
+  "checked": 1798724188,
+  "color": "#1ed9b4",
+  "cover_url": "https://assets.laut.fm/585f87c1c9a38401bf2a2e1604d120c9?t=_640x640",
+  "description": "\"ECODISCÓ RADÍO\" es una emisora online que transmitimos Música Folklórica, donde las melodías suenen fuerte en tu diario vivir, conectando emociones, cultura y tradición, llevando el ritmo y la alegría. .",
+  "links": {
+   "facebook": "https://de-de.facebook.com/laut.fm/",
+   "instagram": "https://instagram.com/ecodiscoradio",
+   "twitter": "https://twitter.com/ecodiscoradio"
+  },
+  "logo_url": "https://assets.laut.fm/585f87c1c9a38401bf2a2e1604d120c9?t=_120x120",
+  "ok": true,
+  "website": "https://laut.fm/ecodiscoradio"
+ },
  "0ade8f6a-7c48-4c82-8441-44297f396b9b": {
   "checked": 1797678618,
   "color": "",
@@ -100,6 +128,21 @@
   "logo_url": "https://ui-avatars.com/api/?name=Radio+Maria&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
   "ok": true,
   "website": "https://www.radiomaria.org.bo/"
+ },
+ "1f5b81fa-2e45-4c28-8ae3-bc569090c951": {
+  "checked": 1798724188,
+  "color": "",
+  "cover_url": "",
+  "description": "Radio Activa Bolivia: información y humor las 24 horas del día. Escucha los hits y la música de moda que más te gusta. ¡Tu radio preferida!",
+  "links": {
+   "facebook": "https://www.facebook.com/RADIOACTIVA919/",
+   "instagram": "https://www.instagram.com/radioactivabolivia/",
+   "whatsapp": "https://wa.me/59177069991",
+   "youtube": "https://www.youtube.com/channel/UCVhmz_DiPWfcnErVwzVZF9Q"
+  },
+  "logo_url": "https://www.919radioactiva.com/favicon.png",
+  "ok": true,
+  "website": "https://www.919radioactiva.com/"
  },
  "1f893e5c-692b-4bb4-8134-f872cdee676f": {
   "checked": 1796276866,
@@ -191,6 +234,10 @@
   "logo_url": "https://www.radioaymara.com/wp-content/uploads/2021/01/cropped-AYMARA-270x270.png",
   "ok": true,
   "website": "https://www.radioaymara.com/"
+ },
+ "29d66bdd-6275-4f8f-96ea-5f2135b4ff64": {
+  "checked": 1798724188,
+  "ok": false
  },
  "2f47acac-8a7c-49a6-8c3a-14f16bbfe951": {
   "checked": 1796276864,
@@ -379,6 +426,22 @@
   "ok": true,
   "website": "https://www.classicafm.com/"
  },
+ "55f426bf-5321-4daa-8b64-583a746508aa": {
+  "checked": 1798724188,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {
+   "facebook": "https://www.facebook.com/SplendidNoticias",
+   "instagram": "https://www.instagram.com/radiosplendid/",
+   "tiktok": "https://www.tiktok.com/@radiosplendid",
+   "twitter": "https://x.com/RadioSplendid",
+   "whatsapp": "https://wa.me/59172015984"
+  },
+  "logo_url": "https://radiosplendid.bo/wp-content/uploads/2026/12/cropped-Favicon-Splendid-2025-300x300.png",
+  "ok": true,
+  "website": "https://radiosplendid.bo/"
+ },
  "5702c958-7e30-4b21-8467-2973927c4e00": {
   "checked": 1797028482,
   "color": "",
@@ -421,6 +484,19 @@
  "584e060e-cb60-4961-9176-dbf342893a60": {
   "checked": 1798202730,
   "ok": false
+ },
+ "5d510dc4-63ce-4073-b361-054b43fed6dd": {
+  "checked": 1798724188,
+  "color": "",
+  "cover_url": "https://www.majestadfm.com/img/default.jpg",
+  "description": "Unidos por su Palabra, Radio Majestad 105.7 FM transmitiendo en vivo desde El Alto, La Paz, Bolivia, Radio Majestad 105.7 FM - Unidos por su Palabra | La Paz - Bolivia",
+  "links": {
+   "facebook": "https://www.facebook.com/profile.php?id=197377907018727",
+   "youtube": "https://www.youtube.com/user/majestadfm/videos?live_view=500&sort=dd&view=0&flow=grid"
+  },
+  "logo_url": "",
+  "ok": true,
+  "website": "https://www.majestadfm.com/"
  },
  "5ea203cb-9213-44e3-b918-712b7736157e": {
   "checked": 1797028485,
@@ -536,7 +612,7 @@
   "website": "https://emet441.com/"
  },
  "6a2e245b-524f-449d-a849-a4b49afb7c67": {
-  "checked": 1798116850,
+  "checked": 1798724188,
   "ok": false
  },
  "6d65c14d-65a8-4084-a7d4-ed92dbb4b2bc": {
@@ -669,6 +745,37 @@
   "ok": true,
   "website": "https://bo.radiodisney.com/"
  },
+ "8fbcef2e-20d4-4f19-a784-e0e789c201a9": {
+  "checked": 1798724188,
+  "color": "",
+  "cover_url": "",
+  "description": "Día de la Reforma CONOCE MÁS Hace más de quinientos años, en medio del silencio religioso y la oscuridad espiritual de una Europa dominada por la tradición, surgieron voces que se atrevieron a hablar. RADIO ... Read More",
+  "links": {
+   "facebook": "https://www.facebook.com/rtmbolivia.fm",
+   "instagram": "https://www.instagram.com/rtmbolivia",
+   "twitter": "https://x.com/rtmbolivia",
+   "whatsapp": "https://wa.me/59174606806",
+   "youtube": "https://www.youtube.com/@rtmbolivia"
+  },
+  "logo_url": "https://rtmbolivia.org/wp-content/uploads/2020/03/ICON_RTM.png",
+  "ok": true,
+  "website": "https://rtmbolivia.org/"
+ },
+ "93127c76-4a35-444a-9d50-cb96772bde01": {
+  "checked": 1798724189,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {
+   "facebook": "https://www.facebook.com/RadioLuisdeFuentesFM93.1",
+   "instagram": "https://www.instagram.com/radioluisdefuentes93.1/",
+   "tiktok": "https://www.tiktok.com/@radioluisdefuentes",
+   "youtube": "https://www.youtube.com/channel/UC4mKGkc-1ZA3d9BDf3Ni5sQ"
+  },
+  "logo_url": "https://radioluisdefuentes.com/wp-content/uploads/2020/02/cropped-icono2020-1-180x180.png",
+  "ok": true,
+  "website": "https://radioluisdefuentes.com/"
+ },
  "959a63c3-57e3-40f3-95db-1ecf2956a07c": {
   "checked": 1798202730,
   "ok": false
@@ -698,6 +805,22 @@
  "9d4985e1-0163-4339-9bc6-2ea2cacac5b5": {
   "checked": 1798202730,
   "ok": false
+ },
+ "9d9a0cbc-7410-4881-a8bd-0b1dcef19ffa": {
+  "checked": 1798724188,
+  "color": "#b80000",
+  "cover_url": "https://fmbolivia.com.bo/uploads/2026/07/identidad/logo-20260730-173830.png",
+  "description": "FmBolivia es un medio de comunicación boliviano con noticias de Bolivia y Los Yungas, entrevistas, deportes, opinión y transmisiones en vivo desde Chulumani, La Paz.",
+  "links": {
+   "facebook": "https://www.facebook.com/FmBolivia",
+   "instagram": "https://www.instagram.com/fmbolivia/",
+   "tiktok": "https://www.tiktok.com/@fmbolivia",
+   "whatsapp": "https://wa.me/59173007200",
+   "youtube": "https://www.youtube.com/@FmBoliviaFHD"
+  },
+  "logo_url": "https://fmbolivia.com.bo/uploads/identidad/2026/08/favicon-20260820-072515.png",
+  "ok": true,
+  "website": "https://fmbolivia.com.bo/"
  },
  "9e87e1b4-a9a9-4967-b90c-6f151cb34ccb": {
   "checked": 1797109885,
@@ -730,6 +853,23 @@
   "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fconsultoradas.com&size=128",
   "ok": true,
   "website": "https://consultoradas.com/"
+ },
+ "a3ad09c4-f9e9-4a0e-b456-aa293bf26f93": {
+  "checked": 1798724188,
+  "color": "",
+  "cover_url": "https://www.wkmradio.com/wp-content/uploads/2024/02/WKMRadioWeb1.webp",
+  "description": "Bienvenidos a WKM Radio OnDemand. Ecucha programas de radio, podcasts, especiales y contenido exclusivo cuando quieras y donde quieras.",
+  "links": {
+   "facebook": "https://www.facebook.com/WKMRadio",
+   "instagram": "https://www.instagram.com/wkmradio",
+   "tiktok": "https://tiktok.com/@wkmradio",
+   "twitter": "https://x.com/WKMRadio",
+   "whatsapp": "https://api.whatsapp.com/send/?phone=59164040408",
+   "youtube": "https://www.youtube.com/WKMRadioTv"
+  },
+  "logo_url": "https://www.wkmradio.com/wp-content/uploads/2023/06/cropped-Favicon2-180x180.png",
+  "ok": true,
+  "website": "https://www.wkmradio.com/"
  },
  "a5a07511-7310-435a-ac31-182c6dc6db77": {
   "checked": 1796276866,
@@ -779,6 +919,10 @@
   "ok": true,
   "website": "https://www.radioking.com/"
  },
+ "b0dcb56c-84de-4af7-ab29-d9bf67414727": {
+  "checked": 1798724188,
+  "ok": false
+ },
  "b1ac8464-f63b-41c8-be00-db7ecf37b189": {
   "checked": 1798202730,
   "ok": false
@@ -790,6 +934,16 @@
  "b70ed91a-a0c3-40b9-abe1-d5a5c856bc5f": {
   "checked": 1798202730,
   "ok": false
+ },
+ "b73ca763-15eb-41cc-b98c-ac35d75e7a61": {
+  "checked": 1798724188,
+  "color": "",
+  "cover_url": "https://www.radioguadalupellallagua.com/assets/redes.png",
+  "description": "Las Mejores Radios del Momento",
+  "links": {},
+  "logo_url": "https://www.radioguadalupellallagua.com/assets/favicon.png",
+  "ok": true,
+  "website": "https://www.radioguadalupellallagua.com/"
  },
  "b82efaec-e099-4823-adb8-23fd5eeee229": {
   "checked": 1798202730,
@@ -812,6 +966,19 @@
  "c28ab73c-0075-49a0-b11d-8861c1637cf1": {
   "checked": 1798202730,
   "ok": false
+ },
+ "c4092678-29c3-4544-b67b-fa2b0b6dca28": {
+  "checked": 1798724188,
+  "color": "#1ed9b4",
+  "cover_url": "https://assets.laut.fm/e4b5dbb2faa558bf20ce12ace483f602?t=_640x640",
+  "description": "Pop greatest Hits 80s 90s and 2000.",
+  "links": {
+   "facebook": "https://de-de.facebook.com/laut.fm/",
+   "twitter": "https://x.com/laut_fm"
+  },
+  "logo_url": "https://assets.laut.fm/e4b5dbb2faa558bf20ce12ace483f602?t=_120x120",
+  "ok": true,
+  "website": "https://laut.fm/radioedk"
  },
  "c55c2fba-1807-48ad-84e9-911eb5721979": {
   "checked": 1797944731,
@@ -914,6 +1081,20 @@
   "logo_url": "https://qhana.com.bo/wp-content/uploads/2024/03/logo_nav.png",
   "ok": true,
   "website": "https://qhana.com.bo/"
+ },
+ "cf2ade19-a55c-4a7c-9a10-ee0b3f642057": {
+  "checked": 1798724188,
+  "color": "",
+  "cover_url": "https://radioadvenir.org/og.png",
+  "description": "Radio ADvenir Internacional — 88.9 FM en Santa Cruz, Bolivia. 24 horas de programación continua anunciando el Evangelio de Cristo, por FM, internet, aplicación móvil y señal satelital. Música que eleva el alma y...",
+  "links": {
+   "facebook": "https://www.facebook.com/radioadvenir",
+   "whatsapp": "https://wa.me/59177178919",
+   "youtube": "https://www.youtube.com/@radioadvenir"
+  },
+  "logo_url": "https://radioadvenir.org/img/apple-icon.png",
+  "ok": true,
+  "website": "https://radioadvenir.org/"
  },
  "cf886773-a75f-4df4-9265-94bb23dff7ca": {
   "checked": 1798202730,
@@ -1203,20 +1384,6 @@
   "ok": true,
   "website": "https://radiodimensionfm1031.blogspot.com"
  },
- "rg-19j7szQa": {
-  "checked": 1798373777,
-  "color": "",
-  "cover_url": "",
-  "description": "",
-  "links": {
-   "facebook": "https://www.facebook.com/Radio-Integraci%C3%B3n-640-AM-524275041268579",
-   "twitter": "https://twitter.com/integracion640",
-   "youtube": "https://www.youtube.com/channel/UCTFFjnbcYyU0trRtDB7KBag"
-  },
-  "logo_url": "",
-  "ok": true,
-  "website": "https://www.radiointegracion.com"
- },
  "rg-2TggHcdB": {
   "checked": 1798286526,
   "ok": false
@@ -1224,20 +1391,6 @@
  "rg-3GSJW7Gh": {
   "checked": 1798286526,
   "ok": false
- },
- "rg-4-iYUuET": {
-  "checked": 1796060318,
-  "color": "",
-  "cover_url": "",
-  "description": "",
-  "links": {
-   "facebook": "https://www.facebook.com/radiomundialbolivia",
-   "instagram": "https://www.instagram.com/radiomundial_bo/",
-   "whatsapp": "https://wa.me/59175440823"
-  },
-  "logo_url": "https://mundial.fm/wp-content/uploads/2026/09/cropped-site-icon-180x180.png",
-  "ok": true,
-  "website": "https://mundial.fm/"
  },
  "rg-4j0VOJK6": {
   "checked": 1797028490,
@@ -1339,18 +1492,6 @@
   "ok": true,
   "website": "https://www.audiokiss.com/"
  },
- "rg-I89GGWEX": {
-  "checked": 1796365781,
-  "color": "",
-  "cover_url": "",
-  "description": "",
-  "links": {
-   "twitter": "https://x.com/RadioSplendid"
-  },
-  "logo_url": "https://radiosplendid.bo/wp-content/uploads/cropped-Favicon-Splendid-2025-180x180.png",
-  "ok": true,
-  "website": "https://radiosplendid.bo"
- },
  "rg-JDD4JiK2": {
   "checked": 1797028488,
   "color": "",
@@ -1407,10 +1548,6 @@
   "ok": true,
   "website": "https://www.radioguadalupellallagua.com"
  },
- "rg-M10tiQe3": {
-  "checked": 1798286526,
-  "ok": false
- },
  "rg-Mjcxav5K": {
   "checked": 1797028492,
   "color": "",
@@ -1451,21 +1588,6 @@
   "logo_url": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQcpEyEBOb0NSVItj_UjtKhgWcb9Iy55DJyhoUqLjImp87QcytW6_aFSywXwarkwygKJKfJ4XjlgMr0pBhl1D4ig_0csTaUfl-vXMThlub5zl9ktB2XCGXWllnnHmEyEoo1ycbRGaxV-LTpLDILEhUTMJtImCDzGOn1ThKe5NKLHqx2k-91bi-DZnYMp6HJVZWINVBoxJITjFWPnFdC7iFurIQ",
   "ok": true,
   "website": "https://www.radiopionera.com"
- },
- "rg-QGmFWyrj": {
-  "checked": 1797028487,
-  "color": "",
-  "cover_url": "",
-  "description": "Radio Activa Bolivia: información y humor las 24 horas del día. Escucha los hits y la música de moda que más te gusta. ¡Tu radio preferida!",
-  "links": {
-   "facebook": "https://www.facebook.com/RADIOACTIVA919/",
-   "instagram": "https://www.instagram.com/radioactivabolivia/",
-   "whatsapp": "https://wa.me/59177069991",
-   "youtube": "https://www.youtube.com/channel/UCVhmz_DiPWfcnErVwzVZF9Q"
-  },
-  "logo_url": "https://www.919radioactiva.com/favicon.png",
-  "ok": true,
-  "website": "https://www.919radioactiva.com"
  },
  "rg-S2iaVTE2": {
   "checked": 1797028489,
@@ -1526,20 +1648,6 @@
   "ok": true,
   "website": "https://topcamiri.rtvenvivo.com"
  },
- "rg-UvMr63ab": {
-  "checked": 1796060318,
-  "color": "",
-  "cover_url": "",
-  "description": "",
-  "links": {
-   "facebook": "https://www.facebook.com/radiomundialbolivia",
-   "instagram": "https://www.instagram.com/radiomundial_bo/",
-   "whatsapp": "https://wa.me/59175440823"
-  },
-  "logo_url": "https://mundial.fm/wp-content/uploads/2026/09/cropped-site-icon-180x180.png",
-  "ok": true,
-  "website": "https://mundial.fm/"
- },
  "rg-Uvz0Cr_q": {
   "checked": 1797765515,
   "color": "",
@@ -1591,22 +1699,6 @@
   "logo_url": "https://transamericana.com/wp-content/uploads/2023/07/favicon.png",
   "ok": true,
   "website": "https://transamericana.com/"
- },
- "rg-dDedyPE0": {
-  "checked": 1797028488,
-  "color": "",
-  "cover_url": "",
-  "description": "Día de la Reforma CONOCE MÁS Hace más de quinientos años, en medio del silencio religioso y la oscuridad espiritual de una Europa dominada por la tradición, surgieron voces que se atrevieron a hablar. RADIO ... Read More",
-  "links": {
-   "facebook": "https://www.facebook.com/rtmbolivia.fm",
-   "instagram": "https://www.instagram.com/rtmbolivia",
-   "twitter": "https://x.com/rtmbolivia",
-   "whatsapp": "https://wa.me/59174606806",
-   "youtube": "https://www.youtube.com/@rtmbolivia"
-  },
-  "logo_url": "https://rtmbolivia.org/wp-content/uploads/2020/03/ICON_RTM.png",
-  "ok": true,
-  "website": "https://rtmbolivia.org/"
  },
  "rg-e0blGU5L": {
   "checked": 1798286526,
@@ -1741,23 +1833,6 @@
   "logo_url": "",
   "ok": true,
   "website": "https://www.boliviapuntotv.com/cgi-sys/suspendedpage.cgi"
- },
- "rg-mTvfeeYk": {
-  "checked": 1797028490,
-  "color": "",
-  "cover_url": "https://www.wkmradio.com/wp-content/uploads/2024/02/WKMRadioWeb1.webp",
-  "description": "Bienvenidos a WKM Radio OnDemand. Ecucha programas de radio, podcasts, especiales y contenido exclusivo cuando quieras y donde quieras.",
-  "links": {
-   "facebook": "https://www.facebook.com/WKMRadio",
-   "instagram": "https://www.instagram.com/wkmradio",
-   "tiktok": "https://tiktok.com/@wkmradio",
-   "twitter": "https://x.com/WKMRadio",
-   "whatsapp": "https://api.whatsapp.com/send/?phone=59164040408",
-   "youtube": "https://www.youtube.com/WKMRadioTv"
-  },
-  "logo_url": "https://www.wkmradio.com/wp-content/uploads/2023/06/cropped-Favicon2-180x180.png",
-  "ok": true,
-  "website": "https://www.wkmradio.com/"
  },
  "rg-p2OIroTw": {
   "checked": 1798286526,
