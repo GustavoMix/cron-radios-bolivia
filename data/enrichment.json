@@ -16,9 +16,42 @@
   "ok": true,
   "website": "https://www.radiosatbolivia.com/"
  },
+ "01a2cec1-853d-7013-9410-24e713b8c56a": {
+  "checked": 1798812291,
+  "color": "",
+  "cover_url": "",
+  "description": "Sitio web oficial de Radio Mosoj Chaski (3.310 KHz • Cochabamba, Bolivia). Señal en vivo las 24 horas, programación, novedades, proyectos y librería.",
+  "links": {
+   "facebook": "https://www.facebook.com/123bfhr",
+   "whatsapp": "https://wa.me/59173461629?text=Hola%20Radio%20Mosoj%20Chaski%2C%20deseo%20enviar%20un%20reporte%20de%20sinton%C3%ADa."
+  },
+  "logo_url": "https://www.mosojchaski.org/assets/logos/isotipo.png",
+  "ok": true,
+  "website": "https://www.mosojchaski.org/"
+ },
+ "01f9eff1-b8a8-42e6-8184-bcb4be55ab12": {
+  "checked": 1798812282,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {},
+  "logo_url": "",
+  "ok": true,
+  "website": "https://www.retromaniaradio.com/"
+ },
  "03905bc4-5963-437f-ac2e-f9bd3e12e978": {
-  "checked": 1798202730,
+  "checked": 1798812291,
   "ok": false
+ },
+ "05a5a4d3-4ca3-4775-b881-ce64884feab2": {
+  "checked": 1798812283,
+  "color": "",
+  "cover_url": "https://monteronoticias.com/wp-content/uploads/2021/06/Sello-MN.png",
+  "description": "Noticias de Montero I Salud I Educación I Política I Deportes I Cultura I Somos el primer periódico digital de Montero y el norte cruceño.",
+  "links": {},
+  "logo_url": "https://archive.org/download/radiostationlogos/Bolivia/montero-noticias-radio.png",
+  "ok": true,
+  "website": "https://monteronoticias.com/"
  },
  "06184bfa-3e2f-41c0-8bef-1cabf6860a10": {
   "checked": 1798724188,
@@ -88,8 +121,29 @@
   "ok": true,
   "website": "https://www.dosisdiariabolivia.com/"
  },
+ "115d426b-5742-484b-8403-c0b272bdb6cf": {
+  "checked": 1798812282,
+  "ok": false
+ },
  "117b4e15-e476-4258-849a-b32a936b1540": {
-  "checked": 1798202730,
+  "checked": 1798812282,
+  "ok": false
+ },
+ "1392cc49-5e4e-4882-b048-51e194b82633": {
+  "checked": 1798812289,
+  "color": "",
+  "cover_url": "https://n25bo.com/wp-content/uploads/2022/06/LOGO-N25BO.png",
+  "description": "na voz disidente en la era digital! Nosotros, en N25, nos declaramos como un medio de comunicación digital no tradicional y no alineado a los medios hegemónicos. Rompemos con los esquemas establecidos y nos destacamos...",
+  "links": {
+   "facebook": "https://www.facebook.com/n25bo",
+   "tiktok": "https://www.tiktok.com/@n25booficial"
+  },
+  "logo_url": "https://archive.org/download/radiostationlogos/Bolivia/radio-n25bo.png",
+  "ok": true,
+  "website": "https://n25bo.com/"
+ },
+ "13d93e53-44ad-4ccd-bbea-15abdb29a184": {
+  "checked": 1798812282,
   "ok": false
  },
  "151e5b46-11aa-460b-a261-7dc4de5117a8": {
@@ -111,6 +165,21 @@
   "logo_url": "https://ui-avatars.com/api/?name=CESAR+the+Classic&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
   "ok": true,
   "website": "https://cesarradio.realserver.es/login"
+ },
+ "1b8cdfe4-199b-46a7-a0b0-810c02898609": {
+  "checked": 1798812288,
+  "color": "",
+  "cover_url": "",
+  "description": "Últimas Noticias El norte de Potosí exigirá al PDC cumplir su promesa de legalizar autos chutos Atentado en sinagoga durante",
+  "links": {
+   "facebook": "https://www.facebook.com/profile.php?id=100092187279072",
+   "tiktok": "https://www.tiktok.com/@radio.potosi",
+   "whatsapp": "https://api.whatsapp.com/send?text=https%3A%2F%2Fradiopotosi.com",
+   "youtube": "https://youtube.com/@radiopotosi100.3"
+  },
+  "logo_url": "https://archive.org/download/radiostationlogos/Bolivia/radio-potosi-100-3-fm.png",
+  "ok": true,
+  "website": "https://radiopotosi.com/"
  },
  "1ce84a75-b227-4677-9756-5832b71ddd44": {
   "checked": 1798286526,
@@ -155,7 +224,7 @@
   "website": "https://turadiotv.com/"
  },
  "20946309-05cd-4710-bba9-57b0987617b6": {
-  "checked": 1798202730,
+  "checked": 1798812282,
   "ok": false
  },
  "20c84d77-3097-4443-bad8-d81145d89068": {
@@ -179,12 +248,46 @@
   "website": "https://radiosol.poderdedios.net/public/lapaz"
  },
  "220f2a3b-8bbf-4939-b9eb-9104258c4ad5": {
-  "checked": 1798202730,
+  "checked": 1798812283,
+  "ok": false
+ },
+ "2260ac2d-bd56-4bbb-a155-683759a4db60": {
+  "checked": 1798812292,
   "ok": false
  },
  "23e60d4a-8a80-4513-b4dc-8531ec2e8a00": {
-  "checked": 1798202730,
+  "checked": 1798812291,
   "ok": false
+ },
+ "2426360c-55c4-42f8-9531-ac4b271d7c0a": {
+  "checked": 1798812283,
+  "color": "#2c3e50",
+  "cover_url": "https://jallallatv.com/img/cover-social.jpg",
+  "description": "Experiencias culturales auténticas: Transmisiones en vivo, producción de eventos y promoción del arte boliviano. ¡Sé parte de nuestra tradición!",
+  "links": {
+   "facebook": "https://www.facebook.com/profile.php?id=100063467291638",
+   "instagram": "https://www.instagram.com/roxanitachambi?utm_source=qr&igsh=cmU3MWVpbWp6d2Fk",
+   "tiktok": "https://www.tiktok.com/@jallalla.producciones",
+   "whatsapp": "https://wa.me/59167236016?text=Hola%20JallallaTV%2C%20quiero%20más%20información.",
+   "youtube": "https://www.youtube.com/channel/UCbG6vyAki4mnAexg0lu4pcw"
+  },
+  "logo_url": "https://archive.org/download/radiostationlogos/Bolivia/jallalla-producciones.png",
+  "ok": true,
+  "website": "https://jallallatv.com/"
+ },
+ "2548f14a-6156-42dd-afbb-1a26bbcbc8a2": {
+  "checked": 1798812282,
+  "color": "",
+  "cover_url": "https://static.wixstatic.com/media/cb5410_ec0c3852e81645cabb19387fb33337a2%7Emv2.png/v1/fit/w_2500,h_1330,al_c/cb5410_ec0c3852e81645cabb19387fb33337a2%7Emv2.png",
+  "description": "",
+  "links": {
+   "facebook": "https://facebook.com/beat21hits",
+   "tiktok": "https://www.tiktok.com/@beat21dancehits",
+   "youtube": "https://www.youtube.com/@beat21dancehits"
+  },
+  "logo_url": "https://archive.org/download/radiostationlogos/Bolivia/beat-21-dance-hits.png",
+  "ok": true,
+  "website": "https://beat21dancehits.wixsite.com/beat21"
  },
  "2549fa31-ee00-4082-9e34-65ccaf4db92d": {
   "checked": 1796276866,
@@ -211,6 +314,16 @@
   "ok": true,
   "website": "https://stereo97.fm/"
  },
+ "25b13afd-e74c-4c43-90c0-02b7f74c089a": {
+  "checked": 1798812292,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {},
+  "logo_url": "",
+  "ok": true,
+  "website": "https://magicaradiotv.com/"
+ },
  "28cabf8f-52f3-48e5-bb3a-d417945c9f58": {
   "checked": 1796276866,
   "color": "",
@@ -220,6 +333,22 @@
   "logo_url": "https://ui-avatars.com/api/?name=Radio+voz+de+Esperanza&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
   "ok": true,
   "website": "https://emiteradio.com/login/index.php"
+ },
+ "294459d4-6a0b-4c36-97ec-bdb908f04754": {
+  "checked": 1798812282,
+  "color": "",
+  "cover_url": "",
+  "description": "Iglesia Central: una comunidad de fe centrada en la Palabra. Cultos dominicales, Renuevo Radio en vivo 24/7, mensajes en YouTube y más.",
+  "links": {
+   "facebook": "https://facebook.com/iglesiacentral",
+   "instagram": "https://instagram.com/iglesiacentral",
+   "tiktok": "https://tiktok.com/@iglesiacentral",
+   "whatsapp": "https://wa.me/59168677334?text=Hola%2C%20me%20gustar%C3%ADa%20visitar%20la%20iglesia%20este%20domingo.%20%C2%BFCu%C3%A1l%20es%20la%20direcci%C3%B3n%3F",
+   "youtube": "https://www.youtube.com/@iglesiacentralpotosi"
+  },
+  "logo_url": "",
+  "ok": true,
+  "website": "https://iglcentpo.vercel.app/"
  },
  "298a715b-a1e0-443b-bbf2-10ea2c3cdf85": {
   "checked": 1797028481,
@@ -249,6 +378,16 @@
   "ok": true,
   "website": "https://emiteradio.com/login/index.php"
  },
+ "30fd7ae4-b304-4361-b860-66bb30907c34": {
+  "checked": 1798812292,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {},
+  "logo_url": "",
+  "ok": true,
+  "website": "https://agredajunior123.wixsite.com/radio-la-noche-onlin"
+ },
  "31267d19-361a-4636-9474-3d39096eeba8": {
   "checked": 1796276864,
   "color": "",
@@ -275,8 +414,21 @@
   "website": "https://www.elfindelsilencio.com/"
  },
  "33cdf264-03de-4ece-ba12-978bb120cbdf": {
-  "checked": 1798202730,
+  "checked": 1798812282,
   "ok": false
+ },
+ "33db4544-1f49-41d6-9a97-d935b1755b3a": {
+  "checked": 1798812282,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {
+   "facebook": "https://www.facebook.com/centrodepreparaciondeltabolivia",
+   "youtube": "https://www.youtube.com/channel/UC6YXA70lZD7AsMC1NkGsSsg"
+  },
+  "logo_url": "https://archive.org/download/radiostationlogos/Bolivia/delta-bolivia-ong.jpg",
+  "ok": true,
+  "website": "https://deltaboliviainstitucion.org/"
  },
  "357a4484-2848-4d71-8588-1391928c92c4": {
   "checked": 1797028483,
@@ -357,12 +509,34 @@
   "ok": true,
   "website": "https://radioritmobolivia.com/"
  },
+ "3faa4756-967a-42ac-9f06-0c4ddb1cc247": {
+  "checked": 1798812294,
+  "color": "",
+  "cover_url": "https://static.wixstatic.com/media/01b005_bccb3e626d874a8780f08dd32d317844%7Emv2.png/v1/fit/w_2500,h_1330,al_c/01b005_bccb3e626d874a8780f08dd32d317844%7Emv2.png",
+  "description": "RADIO 7 VOCES Caranavi emite su señal desde el 1 de octubre del 2017, centralizado en el mensaje del evangelio eterno de nuestro Señor Jesucristo.",
+  "links": {},
+  "logo_url": "",
+  "ok": true,
+  "website": "https://7voces.wixsite.com/radio-7-voces-plus"
+ },
  "400b12e4-ff2a-441b-aa6f-961f3adda5c7": {
-  "checked": 1798202730,
+  "checked": 1798812288,
   "ok": false
  },
+ "427f4beb-52ab-46df-b41e-12720d255a57": {
+  "checked": 1798812285,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {
+   "facebook": "https://www.facebook.com/RadioImpactoBolivia"
+  },
+  "logo_url": "https://archive.org/download/radiostationlogos/Bolivia/radio-impacto-bolivia.png",
+  "ok": true,
+  "website": "https://impactobolivia.com/"
+ },
  "4647f586-14d1-45ce-9c0e-16e009b10b14": {
-  "checked": 1798202730,
+  "checked": 1798812282,
   "ok": false
  },
  "497da112-b10b-45a6-b9a1-bcc10fb31fa9": {
@@ -375,9 +549,32 @@
   "ok": true,
   "website": "https://turadiotv.com/"
  },
+ "4a6547e5-7ed6-4b25-80eb-04921ee9286a": {
+  "checked": 1798812282,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {},
+  "logo_url": "",
+  "ok": true,
+  "website": "https://www.loyola.edu.bo/"
+ },
  "4b6831d7-c28a-4210-94b3-f2197ca71044": {
-  "checked": 1798202730,
+  "checked": 1798812291,
   "ok": false
+ },
+ "4c7112ae-9430-453d-8dbf-a8cd59a90d03": {
+  "checked": 1798812288,
+  "color": "",
+  "cover_url": "https://rutaonline.boliviaplay.com.bo/assets/tenants/c3546320-bc65-4c70-867a-3fa977b2ab7f/branding/icon-192.png",
+  "description": "Si son clásicos es Ruta Online",
+  "links": {
+   "facebook": "https://www.facebook.com/ruta80s90s",
+   "tiktok": "https://www.tiktok.com/@ruta_90s"
+  },
+  "logo_url": "https://archive.org/download/radiostationlogos/Bolivia/rutaonline.jpg",
+  "ok": true,
+  "website": "https://rutaonline.boliviaplay.com.bo/"
  },
  "4cca9544-5925-41e2-b4cd-235dac57abd2": {
   "checked": 1796276864,
@@ -389,6 +586,30 @@
   "ok": true,
   "website": "https://emiteradio.com/login/index.php"
  },
+ "4f1ddcbf-93aa-41c7-83b9-3e3663855479": {
+  "checked": 1798812282,
+  "color": "",
+  "cover_url": "https://electraradio.weebly.com/uploads/1/2/5/8/125836261/editor/e-logo-2.png?1664120370",
+  "description": "BIENVENIDOS",
+  "links": {
+   "facebook": "https://www.facebook.com/ELECTRARadioDance/"
+  },
+  "logo_url": "https://archive.org/download/radiostationlogos/Bolivia/electra-radio-dance.png",
+  "ok": true,
+  "website": "https://electraradio.weebly.com/"
+ },
+ "5009969e-569c-45ae-9d6c-5fadb9fa193f": {
+  "checked": 1798812291,
+  "color": "",
+  "cover_url": "https://static.wixstatic.com/media/6977f5_fa2cb40c53d24929bd65ca7d0aac53ed%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/6977f5_fa2cb40c53d24929bd65ca7d0aac53ed%7Emv2.jpg",
+  "description": "En Sound Classic radio escucharas canciones de los 70s, 80s, 90s y parte de los 2mil, un reencuentro con la música que te gusta.",
+  "links": {
+   "facebook": "https://www.facebook.com/gonzalo.aquinoh"
+  },
+  "logo_url": "https://archive.org/download/radiostationlogos/Bolivia/sound-classic-radio.png",
+  "ok": true,
+  "website": "https://zaloaquino.wixsite.com/soundclassic-online"
+ },
  "50c86b5d-d447-436b-ab91-adbf2228bb1c": {
   "checked": 1797028486,
   "color": "",
@@ -398,6 +619,36 @@
   "logo_url": "",
   "ok": true,
   "website": "https://grupocentro.com.bo/"
+ },
+ "5151fdb2-6df9-43fc-a335-37a319fdc142": {
+  "checked": 1798812282,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {},
+  "logo_url": "",
+  "ok": true,
+  "website": "https://tv.zoymilton.com/admin/"
+ },
+ "515f945c-1085-4271-b602-203aa6f41c8a": {
+  "checked": 1798812295,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {},
+  "logo_url": "",
+  "ok": true,
+  "website": "https://radiolanuevaerabolivia.blogspot.com/"
+ },
+ "52132cda-0041-474d-881f-d58ea5815ece": {
+  "checked": 1798812290,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {},
+  "logo_url": "https://archive.org/download/radiostationlogos/Bolivia/radio-sudamericana-sucre.jpg",
+  "ok": true,
+  "website": "https://sudamericanasucre.com/"
  },
  "534350a0-182a-4041-a22e-094ba400c56c": {
   "checked": 1797028481,
@@ -411,6 +662,26 @@
   "logo_url": "https://radiokollasuyo.bo/wp-content/uploads/2024/12/favicon-152.png",
   "ok": true,
   "website": "https://radiokollasuyo.bo/"
+ },
+ "541eae39-033b-4576-8e43-5bc829a1a2dd": {
+  "checked": 1798812294,
+  "ok": false
+ },
+ "54fb19c4-1967-4eca-9e47-6e16d787130b": {
+  "checked": 1798812283,
+  "color": "",
+  "cover_url": "",
+  "description": "Ads",
+  "links": {
+   "facebook": "https://facebook.com/interbolivia",
+   "instagram": "https://www.instagram.com/inter.bolivia",
+   "tiktok": "https://www.tiktok.com/@interbolivia",
+   "twitter": "https://www.twitter.com/interbolivia",
+   "youtube": "https://www.youtube.com/interbolivia"
+  },
+  "logo_url": "https://archive.org/download/radiostationlogos/Bolivia/interbolivia.png",
+  "ok": true,
+  "website": "https://interbolivia.com/"
  },
  "55752904-d5b9-4bc6-9cb5-3c26d8e40a54": {
   "checked": 1797944731,
@@ -471,6 +742,22 @@
   "ok": true,
   "website": "https://prodhcam.wixsite.com/radioletanias"
  },
+ "580d3262-37d5-4d5a-b9ad-2e8621828ac8": {
+  "checked": 1798812284,
+  "color": "",
+  "cover_url": "",
+  "description": "Escucha la radio en vivo, conoce las noticias y participa de nuestra comunidad.",
+  "links": {
+   "facebook": "https://facebook.com/MundoLaboralRadio",
+   "instagram": "https://www.instagram.com/carlosfernandoaguilare/",
+   "tiktok": "https://www.tiktok.com/@carlosfer_1971",
+   "whatsapp": "https://wa.me/59168785216?text=Hola%20Mundo%20Laboral%20Radio%2C%20quiero%20participar",
+   "youtube": "https://www.youtube.com/@mundolaboralradio"
+  },
+  "logo_url": "https://archive.org/download/radiostationlogos/Bolivia/mundo-laboral-radio.jpg",
+  "ok": true,
+  "website": "https://mundolaboral.radio.com.bo/"
+ },
  "5817a688-d5a7-465a-8890-24f3caf45b3d": {
   "checked": 1796276863,
   "color": "",
@@ -482,8 +769,53 @@
   "website": "https://cloudstream2030.conectarhosting.com/cp/"
  },
  "584e060e-cb60-4961-9176-dbf342893a60": {
-  "checked": 1798202730,
+  "checked": 1798812291,
   "ok": false
+ },
+ "5b78a168-6b7f-4f83-9a36-6991442ba195": {
+  "checked": 1798812286,
+  "color": "",
+  "cover_url": "",
+  "description": "Escucha Radio Chacaltaya 93.7 , Radio Chacaltaya 93.7 - Escucha radio Chacaltaya 93.7 Música Tropical con Altura Radio Lo mejor de la música en Bolivia, Noticias de Bolivia y el mundo, entretenimiento, farándula...",
+  "links": {
+   "facebook": "https://www.facebook.com/chacaltaya93.7",
+   "youtube": "https://www.youtube.com/channel/UCJxeZCGw_-8nyhajI68EEkQ"
+  },
+  "logo_url": "https://archive.org/download/radiostationlogos/Bolivia/radio-chacaltaya.png",
+  "ok": true,
+  "website": "https://radiochacaltayafm.com.bo/"
+ },
+ "5bc04941-e627-4e28-8fcc-19f40e4f86a0": {
+  "checked": 1798812282,
+  "color": "#ffc811",
+  "cover_url": "",
+  "description": "SOMOS LA PRIMERA RADIO ONLINE DE BOLIVIA, TENEMOS PRESENCIA A NIVEL NACIONAL E INTERNACIONAL. BRINDAMOS A NUESTRA RADIOAUDIENCIA LOS MEJORES PROGRAMAS, SIEMPRE ACOMPAÑADOS DE LA MEJOR MÚSICA.",
+  "links": {
+   "facebook": "https://www.facebook.com/radiogavilancbba",
+   "instagram": "https://www.instagram.com/radiogavilandigital?utm_source=qr&igsh=c2F1NTViNHVrcGQy",
+   "tiktok": "https://www.tiktok.com/@radiogavilandigital",
+   "twitter": "https://x.com/GavilanRadioBo?t=gBURUEhWtt5xIimqylr_ew&s=09",
+   "whatsapp": "https://api.whatsapp.com/send?phone=59176934366&text=Hola,%20me%20gustaría%20saber%20más%20sobre%20los%20servicios%20que%20ofrecen.",
+   "youtube": "https://www.youtube.com/@radiogavilandigitalBO"
+  },
+  "logo_url": "",
+  "ok": true,
+  "website": "https://radiogavilan.com/"
+ },
+ "5d3323aa-40a4-46d7-a778-462ba57244d5": {
+  "checked": 1798812291,
+  "color": "",
+  "cover_url": "https://d1yei2z3i6k35z.cloudfront.net/14648005/697e88aedc10d_DigitalLogoblanco.jpeg",
+  "description": "Senda Digital Comunicación & educación",
+  "links": {
+   "facebook": "https://www.facebook.com/ramirinradialista",
+   "instagram": "https://www.instagram.com/senda_educativa?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+   "tiktok": "https://www.tiktok.com/@sendaeducativa?_t=ZM-90CYnq6NJcZ&_r=1",
+   "youtube": "https://www.youtube.com/@sendaeducativa2187"
+  },
+  "logo_url": "https://archive.org/download/radiostationlogos/Bolivia/senda-digital-radio.jpg",
+  "ok": true,
+  "website": "https://sendaeducativabolivia.systeme.io/senda"
  },
  "5d510dc4-63ce-4073-b361-054b43fed6dd": {
   "checked": 1798724188,
@@ -513,22 +845,44 @@
   "ok": true,
   "website": "https://stereo97.fm/"
  },
- "61fa6198-eed5-4f87-aef7-e324759ddc8f": {
-  "checked": 1798202730,
-  "ok": false
- },
- "63b68c60-2967-4f27-a34e-bd8116866b68": {
-  "checked": 1798116850,
+ "60bee6e1-4fed-4c38-8fed-423df8280ba8": {
+  "checked": 1798812293,
   "color": "",
   "cover_url": "",
   "description": "",
   "links": {
-   "instagram": "https://www.instagram.com/radiomonumental",
-   "youtube": "https://youtube.com/@monumentalfm"
+   "facebook": "https://www.facebook.com/LaSuperSTACION24.7/",
+   "tiktok": "https://tiktok.com/@lasuperstacion",
+   "twitter": "https://twitter.com/YOUR_USERNAME",
+   "whatsapp": "https://wa.me/message/TOC6V52HMFZUF1"
   },
-  "logo_url": "https://monumental.fm/wp-content/uploads/2026/06/logo_monumental.png",
+  "logo_url": "",
   "ok": true,
-  "website": "https://monumental.fm/"
+  "website": "https://lasuperstacion-radio.blogspot.com/"
+ },
+ "61fa6198-eed5-4f87-aef7-e324759ddc8f": {
+  "checked": 1798812282,
+  "ok": false
+ },
+ "637906c4-b651-4743-b3d5-8a4f6d7c0993": {
+  "checked": 1798812284,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {},
+  "logo_url": "https://archive.org/download/radiostationlogos/Bolivia/radio-atipiri-840-am.jpg",
+  "ok": true,
+  "website": "https://www.radioatipiri.com/"
+ },
+ "63dd5a75-022f-4b9e-b9ed-4d421d67a3a6": {
+  "checked": 1798812295,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {},
+  "logo_url": "",
+  "ok": true,
+  "website": "https://radiomarkabolivia.totalh.net/"
  },
  "65523a12-8427-4e09-ae7b-c71d0bddd10a": {
   "checked": 1797028484,
@@ -558,7 +912,7 @@
   "website": "https://sucremantatv.com/"
  },
  "675d64d1-d7cc-4b2e-a265-70fa8b4b96c7": {
-  "checked": 1798202730,
+  "checked": 1798812282,
   "ok": false
  },
  "67dd0518-e0ed-45af-8fb9-34ff0a1688c4": {
@@ -650,6 +1004,14 @@
   "ok": true,
   "website": "https://radiomelodia.fm/"
  },
+ "6fe3c85f-214b-4eaa-9f19-1523f9f179e7": {
+  "checked": 1798812296,
+  "ok": false
+ },
+ "7167a4b7-60ef-4d74-b479-18023722dc48": {
+  "checked": 1798812290,
+  "ok": false
+ },
  "721576eb-37e2-4bcb-8901-39b72de1ab3e": {
   "checked": 1796276867,
   "color": "",
@@ -659,6 +1021,10 @@
   "logo_url": "https://ui-avatars.com/api/?name=Radio+Instrumental+U&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
   "ok": true,
   "website": "https://emiteradio.com/login/index.php"
+ },
+ "73881860-9d59-46e7-81b3-a463ab2c0948": {
+  "checked": 1798812292,
+  "ok": false
  },
  "743d7547-be32-479c-ad11-508f9c19d3a6": {
   "checked": 1797028482,
@@ -674,16 +1040,51 @@
   "ok": true,
   "website": "https://www.radios-bolivia.com/cristo-viene-la-red"
  },
+ "76e6fbf9-dd5d-448a-b1ce-951ca2500bf1": {
+  "checked": 1798812283,
+  "color": "",
+  "cover_url": "https://actualidadcontenidos.com.bo/og.png",
+  "description": "Noticias de Santa Cruz y Bolivia",
+  "links": {},
+  "logo_url": "https://archive.org/download/radiostationlogos/Bolivia/radio-actualidad.png",
+  "ok": true,
+  "website": "https://actualidadcontenidos.com.bo/"
+ },
+ "7797d246-a040-4341-af61-e781b5b61d1e": {
+  "checked": 1798812289,
+  "color": "",
+  "cover_url": "",
+  "description": "Radio Poderosa FM: música, noticias, cultura y entretenimiento para acompañarte todos los días.",
+  "links": {
+   "facebook": "https://www.facebook.com/radiolapoderosa100.3fm"
+  },
+  "logo_url": "https://archive.org/download/radiostationlogos/Bolivia/radio-la-poderosa-bolivia.jpg",
+  "ok": true,
+  "website": "https://radiolapoderosabolivia.com/"
+ },
  "78d8ee76-f939-4673-82d9-90ed64a73ce7": {
-  "checked": 1798202730,
+  "checked": 1798812292,
   "ok": false
  },
+ "7b9e0e19-77fd-4efb-bc9b-8f6c981dac83": {
+  "checked": 1798812282,
+  "color": "",
+  "cover_url": "https://lamega973fm.com/images/radio-mega-logo.png",
+  "description": "La mejor música latina y adulto contemporáneo. Escúchanos en vivo desde Santa Cruz de la Sierra, Bolivia.",
+  "links": {
+   "facebook": "https://www.facebook.com/lamega97.3fm",
+   "whatsapp": "https://wa.me/59175025244"
+  },
+  "logo_url": "https://archive.org/download/radiostationlogos/Bolivia/la-mega-97-3-fm.png",
+  "ok": true,
+  "website": "https://lamega973fm.com/"
+ },
  "7cde0a5e-c94b-4280-b8df-96261e720b1f": {
-  "checked": 1798202730,
+  "checked": 1798812295,
   "ok": false
  },
  "7e108fa3-14e4-4eb8-be5c-9c78329112b2": {
-  "checked": 1798202730,
+  "checked": 1798812282,
   "ok": false
  },
  "7e3acae8-85da-4ae5-bb50-4008dc9bd8b8": {
@@ -691,16 +1092,75 @@
   "ok": false
  },
  "7e9147d3-b3ae-49d2-8e22-402bd00e7e3f": {
-  "checked": 1798202730,
+  "checked": 1798812282,
   "ok": false
+ },
+ "7f87521b-84bd-4457-8fcb-0145f8672b87": {
+  "checked": 1798812294,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {
+   "facebook": "https://www.facebook.com/AlianzaSegurosyReaseguros"
+  },
+  "logo_url": "https://radiocamba.com.bo/wp-content/uploads/2022/06/cropped-radio-camba-logo-2-180x180.png",
+  "ok": true,
+  "website": "https://radiocamba.com.bo/"
+ },
+ "8031c8c9-c70a-46a3-99cc-9edaa0560d81": {
+  "checked": 1798812294,
+  "color": "",
+  "cover_url": "",
+  "description": "Transmisiones de Radio On Line del Centro Púrpura, una propuesta alternativa para la difusión de cultura y contracultura.",
+  "links": {
+   "facebook": "https://www.facebook.com/gorillagasrecords?__cft__%5b0%5d=AZa3-PZG6yMmoo47aVzbbwiDdFNwHN2MPzBl53BY8g8574Yz_WAg8VZBA4Hce16mXbrp9I5v0oQa5kHTtU-qnIVOWrO_aixYdpw3XszYqIG41n59RdAoEOMMu2v0lWwHsh_KhVukkZa-osvRw7Afe1vZqv583qd9vcngdmVvo5h2PtaXSleI_n2DeofEv91iIOnJNUNKKMdiitIVRyxCUQWdpdxm4t-f13rLpxHiaY5SEQ&__tn__=-UC%2CP-R",
+   "youtube": "https://www.youtube.com/purpuraenlinea"
+  },
+  "logo_url": "",
+  "ok": true,
+  "website": "https://purpuraenlinea.blogspot.com/"
  },
  "8042b312-1b60-471b-bf6e-aabdbb4c2512": {
   "checked": 1798286526,
   "ok": false
  },
+ "80b40064-c342-41e6-81e2-8d92c9cff499": {
+  "checked": 1798812287,
+  "color": "",
+  "cover_url": "",
+  "description": "Actualités récentes 171 178 199 192 156 25 74 30 23 78 119 39 69 118 93 114 141 25 169 84 15 161 113 52 46 59 33 43 185 54 18 26 17 45 192 93 28 36 38 53 131 45 145 10 32 79 48 17 47 84 25 298 148 […]",
+  "links": {},
+  "logo_url": "https://archive.org/download/radiostationlogos/Bolivia/radio-generacion-de-fuego.png",
+  "ok": true,
+  "website": "https://generaciondefuego.com/"
+ },
+ "81c476d0-ec36-4bb6-9561-aebff9f82945": {
+  "checked": 1798812293,
+  "color": "",
+  "cover_url": "",
+  "description": "Rock es cultura...",
+  "links": {},
+  "logo_url": "",
+  "ok": true,
+  "website": "https://explorock.blogspot.com/"
+ },
  "81d58170-2f06-47fb-be37-e6c638f09bdf": {
   "checked": 1798286526,
   "ok": false
+ },
+ "84426644-714e-4f2b-b05a-8b94d858f3d9": {
+  "checked": 1798812295,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {
+   "facebook": "https://www.facebook.com/pages/category/Radio-Station/Radio-Enlace-1037-FM-La-Paz-440542969381491/",
+   "twitter": "https://twitter.com/fm_enlace",
+   "youtube": "https://www.youtube.com/watch?v=QaXhVryxVBk"
+  },
+  "logo_url": "",
+  "ok": true,
+  "website": "https://www.enlacefm.com.bo/"
  },
  "84ee924b-dde7-4842-afcf-6c4879d4af24": {
   "checked": 1796276863,
@@ -712,8 +1172,23 @@
   "ok": true,
   "website": "https://sc10.conectarhosting.com/login/index.php"
  },
+ "84f1c2a5-abc9-4bf3-8132-7094d97c68f6": {
+  "checked": 1798812287,
+  "color": "",
+  "cover_url": "https://firebasestorage.googleapis.com/v0/b/radio-global-776a4.firebasestorage.app/o/metadata%2Fog-image.webp?alt=media&token=ccdbb324-1f0d-4017-bdb5-6172cabae7b1",
+  "description": "Radio Global. De Sucre, para el mundo.",
+  "links": {
+   "facebook": "https://www.facebook.com/radioglobalbolivia",
+   "instagram": "https://www.instagram.com/radioglobalbolivia/",
+   "tiktok": "https://www.tiktok.com/@radioglobalbolivia",
+   "youtube": "https://www.youtube.com/@radioglobalbolivia"
+  },
+  "logo_url": "https://archive.org/download/radiostationlogos/Bolivia/radio-global-sucre.png",
+  "ok": true,
+  "website": "https://radioglobalbolivia.com/"
+ },
  "863c09a6-cef8-42cc-a1a1-6e580b6446aa": {
-  "checked": 1798202730,
+  "checked": 1798812291,
   "ok": false
  },
  "8b413e6a-64b9-46df-9361-49d32188d27b": {
@@ -732,7 +1207,7 @@
   "website": "https://elpueblobolivia.blogspot.com/"
  },
  "8c63d1b1-78fe-4d9c-9210-0c82ff270129": {
-  "checked": 1798202730,
+  "checked": 1798812282,
   "ok": false
  },
  "8c8087b7-8df8-4930-b115-aac2ba6b3bab": {
@@ -744,6 +1219,40 @@
   "logo_url": "",
   "ok": true,
   "website": "https://bo.radiodisney.com/"
+ },
+ "8ebf5dfd-0426-4f40-b25c-d625dd8fcd07": {
+  "checked": 1798812295,
+  "color": "",
+  "cover_url": "https://zeno.fm/_og/d/c_Entity,title_Listen+to+Bartolina+TV,subtitle_General,image_~aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvOGYzMWEyYWUtMzY2MS00MjMxLWE3ODUtNzY4ZWI4YzhmNzMyL2ltYWdlLz91PTE2ODUxNDA1MTgwMDA,p_Ii9yYWRpby9iYXJ0b2xpbmEtdHYvIg,s_q8LvLUfl95HpHWQZ.png",
+  "description": "Tune in to Bartolina TV and enjoy the best of General radio. Stream live broadcasts, catch up on past episodes, and stay updated with the latest news and announcements.",
+  "links": {},
+  "logo_url": "https://zeno.fm/apple-touch-icon.png",
+  "ok": true,
+  "website": "https://zeno.fm/radio/bartolina-tv/"
+ },
+ "8ec3eb1e-7c80-4f05-9689-e60dc971f427": {
+  "checked": 1798812291,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {},
+  "logo_url": "https://archive.org/download/radiostationlogos/Bolivia/univalle-radio.png",
+  "ok": true,
+  "website": "https://www.univalle.edu/"
+ },
+ "8f48f9ad-71c4-4dc6-a1e9-e4e09d6f3ee1": {
+  "checked": 1798812293,
+  "ok": false
+ },
+ "8f9e0c59-bacf-4644-bfa3-c4717f682828": {
+  "checked": 1798812294,
+  "color": "",
+  "cover_url": "",
+  "description": "Tu radio preferida de todo los dias",
+  "links": {},
+  "logo_url": "",
+  "ok": true,
+  "website": "https://radioandamarcabolivia.blogspot.com/"
  },
  "8fbcef2e-20d4-4f19-a784-e0e789c201a9": {
   "checked": 1798724188,
@@ -761,6 +1270,24 @@
   "ok": true,
   "website": "https://rtmbolivia.org/"
  },
+ "90df8613-698b-4d99-b54f-9be7a9afcf35": {
+  "checked": 1798812293,
+  "ok": false
+ },
+ "910082be-bcf9-45f4-ad34-309cf815ed3b": {
+  "checked": 1798812293,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {},
+  "logo_url": "",
+  "ok": true,
+  "website": "https://www.emapa.gob.bo/"
+ },
+ "91ac29f3-b142-4302-b621-68f5a14975de": {
+  "checked": 1798812295,
+  "ok": false
+ },
  "93127c76-4a35-444a-9d50-cb96772bde01": {
   "checked": 1798724189,
   "color": "",
@@ -777,7 +1304,7 @@
   "website": "https://radioluisdefuentes.com/"
  },
  "959a63c3-57e3-40f3-95db-1ecf2956a07c": {
-  "checked": 1798202730,
+  "checked": 1798812291,
   "ok": false
  },
  "961e4d72-0601-11e8-ae97-52543be04c81": {
@@ -790,20 +1317,60 @@
   "ok": true,
   "website": "https://www.radioclasica100.com/"
  },
+ "96aec940-a0c9-4f92-81ad-0d01058c4352": {
+  "checked": 1798812293,
+  "color": "",
+  "cover_url": "https://theme.webme.com/designs/clean/screen.jpg",
+  "description": "",
+  "links": {},
+  "logo_url": "https://wtheme.webme.com/img/main/ios_icons/apple-touch-icon-152x152.png",
+  "ok": true,
+  "website": "https://lainolvidableriq.es.tl/"
+ },
  "98fe94d1-c5d4-49e1-b83e-63c7d22ec60b": {
-  "checked": 1798202730,
+  "checked": 1798812292,
   "ok": false
  },
  "998b830a-6203-415f-98d5-f70610d2a1d3": {
-  "checked": 1798202730,
+  "checked": 1798812283,
   "ok": false
  },
  "9aa46b0c-00cd-407d-b48e-ac592b6a7397": {
-  "checked": 1798202730,
+  "checked": 1798812282,
   "ok": false
  },
+ "9b3eb5b1-d315-4477-af3c-a23ccaafae1b": {
+  "checked": 1798812282,
+  "color": "",
+  "cover_url": "",
+  "description": "Aquí la mejor selección de Éxitos 24/7. SIGUE LOS MEJORES ÉXITOS CON WORLD HITS RADIO!",
+  "links": {
+   "facebook": "https://facebook.com/worldhitsradio",
+   "twitter": "https://twitter.com/worldhitsradio1"
+  },
+  "logo_url": "",
+  "ok": true,
+  "website": "https://www.worldhitsradio.com/"
+ },
+ "9bb0d97d-5dc8-4181-a1f0-d938f91a4e51": {
+  "checked": 1798812282,
+  "ok": false
+ },
+ "9c937856-3c39-4966-bf54-9019b725c103": {
+  "checked": 1798812286,
+  "color": "",
+  "cover_url": "https://encontrados.com.bo/assets/img/rrss-encontrados.png",
+  "description": "Noticias de Bolivia y el mundo, análisis, entrevistas, opinión, radio, streaming y TV desde La Paz en Encontrados con Gonzalo Rivera.",
+  "links": {
+   "whatsapp": "https://wa.me/59175236772",
+   "youtube": "https://www.youtube.com/watch?v=wdIaUSewvfI"
+  },
+  "logo_url": "https://archive.org/download/radiostationlogos/Bolivia/radio-encontrados.jpg",
+  "ok": true,
+  "website": "https://encontrados.com.bo/"
+ },
  "9d4985e1-0163-4339-9bc6-2ea2cacac5b5": {
-  "checked": 1798202730,
+  "checked": 1798812282,
   "ok": false
  },
  "9d9a0cbc-7410-4881-a8bd-0b1dcef19ffa": {
@@ -822,6 +1389,22 @@
   "ok": true,
   "website": "https://fmbolivia.com.bo/"
  },
+ "9e7a0689-aa5f-4dec-adb2-0ffb495126b4": {
+  "checked": 1798812284,
+  "color": "",
+  "cover_url": "",
+  "description": "Un recorrido por el pasado, presente y futuro, en la pista de información.",
+  "links": {
+   "facebook": "https://www.facebook.com/PerspectivaTemporal/",
+   "instagram": "https://www.instagram.com/perspectivatemporal/",
+   "tiktok": "https://www.tiktok.com/@perspectivatemporal",
+   "whatsapp": "https://wa.me/?text=Bonanza%2C%20cerramos%20el%202026%20con%20el%20coraz%C3%B3n%20agradecido%20https%3A%2F%2Fwww.facebook.com%2Fbonanzaboliviaof%2Fposts%2Fpfbid0JJLVVAXg4AqzAkyz8WMJWCgEyJ5heLU9EPWxwtyPktCQsfL4G17cQn76fgFypqril",
+   "youtube": "https://www.youtube.com/watch?v=nUsrYVxrDwI"
+  },
+  "logo_url": "https://archive.org/download/radiostationlogos/Bolivia/perspectiva-temporal-radio.png",
+  "ok": true,
+  "website": "https://perspectivatemporal.org/"
+ },
  "9e87e1b4-a9a9-4967-b90c-6f151cb34ccb": {
   "checked": 1797109885,
   "color": "",
@@ -837,8 +1420,33 @@
   "website": "https://www.elderribador.com/"
  },
  "9e9123f6-156b-45b8-a601-c230f38a1412": {
-  "checked": 1798202730,
+  "checked": 1798812282,
   "ok": false
+ },
+ "9ea91f30-df14-4883-a475-bca618ce33cd": {
+  "checked": 1798812285,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {
+   "facebook": "https://www.facebook.com/radiocvs94.0",
+   "instagram": "https://www.instagram.com/cvsradio/",
+   "tiktok": "https://www.tiktok.com/@cvsradio",
+   "whatsapp": "https://wa.me/59174839958?text=Hola%2C%20CVS%20Radio%2C"
+  },
+  "logo_url": "https://archive.org/download/radiostationlogos/Bolivia/radio-espada.png",
+  "ok": true,
+  "website": "https://cdvglobal.org/radio/"
+ },
+ "9ecfcac0-0bd4-44c9-a447-40f38b0a83ad": {
+  "checked": 1798812289,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {},
+  "logo_url": "https://archive.org/download/radiostationlogos/Bolivia/radio-paraiso.png",
+  "ok": true,
+  "website": "https://radioparaisofm1075.com/"
  },
  "9f1ae022-59e1-4dcc-a5d4-af9bae2750a6": {
   "checked": 1796276865,
@@ -853,6 +1461,10 @@
   "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fconsultoradas.com&size=128",
   "ok": true,
   "website": "https://consultoradas.com/"
+ },
+ "a09acc70-a4cf-4b25-acff-4ce77c408e56": {
+  "checked": 1798812282,
+  "ok": false
  },
  "a3ad09c4-f9e9-4a0e-b456-aa293bf26f93": {
   "checked": 1798724188,
@@ -892,7 +1504,7 @@
   "website": "https://quechuafm.es.tl/"
  },
  "a7616ac6-e2a6-40b2-bea0-461ee72fb369": {
-  "checked": 1798202730,
+  "checked": 1798812282,
   "ok": false
  },
  "a9221acb-3926-4ce3-948e-7ab71029754f": {
@@ -905,8 +1517,21 @@
   "ok": true,
   "website": "https://emiteradio.com/login/index.php"
  },
+ "a9dadac9-21dc-4485-956f-70c521b73dbe": {
+  "checked": 1798812286,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {
+   "facebook": "https://www.facebook.com/radiocomerciobolivia",
+   "tiktok": "https://www.tiktok.com/@radiocomerciobolivia"
+  },
+  "logo_url": "https://archive.org/download/radiostationlogos/Bolivia/radio-comercio.jpg",
+  "ok": true,
+  "website": "https://radiocomerciobolivia.com/"
+ },
  "a9f830b8-06bc-4d6a-b255-44878f8ba874": {
-  "checked": 1798202730,
+  "checked": 1798812282,
   "ok": false
  },
  "ae312ed0-f145-4d3a-9d07-d666cc3a48ef": {
@@ -924,15 +1549,39 @@
   "ok": false
  },
  "b1ac8464-f63b-41c8-be00-db7ecf37b189": {
-  "checked": 1798202730,
+  "checked": 1798812294,
   "ok": false
  },
- "b21ce31c-372a-4e91-a0e8-d181bcd6649b": {
-  "checked": 1798286526,
-  "ok": false
+ "b286401c-a1dd-44d2-9891-c86c14921a07": {
+  "checked": 1798812291,
+  "color": "#1ed9b4",
+  "cover_url": "https://assets.laut.fm/2da265f846dfd8b409fdb4292dc7afeb?t=_640x640",
+  "description": "The Best Music Dance from Bolivian DJ-Producers .",
+  "links": {
+   "facebook": "https://www.facebook.com/ELECTRARadioDance/",
+   "instagram": "https://instagram.com/https://www.instagram.com/ELECTRARadioDance/",
+   "twitter": "https://twitter.com/@ELECTRAradiofm"
+  },
+  "logo_url": "https://assets.laut.fm/2da265f846dfd8b409fdb4292dc7afeb?t=_120x120",
+  "ok": true,
+  "website": "https://laut.fm/electraradio"
+ },
+ "b45727d8-16a0-4029-acb2-52e3f715d919": {
+  "checked": 1798812294,
+  "color": "",
+  "cover_url": "https://radioatlantica.com.bo/wp-content/uploads/2024/07/33745979_2009173082681212_8687846308611883008_n-300x300.jpg",
+  "description": "un pueblo en sintonía radio atlántica Es una emisora líder que transmite desde el corazón de Santa Cruz de la Sierra, Bolivia. Con un compromiso firme en ofrecer una programación variada y de alta calidad, DISFRUTA DE...",
+  "links": {
+   "facebook": "https://www.facebook.com/radioatlanticabolivia",
+   "instagram": "https://www.instagram.com/radio_atlantica_fm889/",
+   "whatsapp": "https://wa.me/59170821100"
+  },
+  "logo_url": "https://radioatlantica.com.bo/wp-content/uploads/2024/06/cropped-Aplantica-300-180x180.png",
+  "ok": true,
+  "website": "https://radioatlantica.com.bo/"
  },
  "b70ed91a-a0c3-40b9-abe1-d5a5c856bc5f": {
-  "checked": 1798202730,
+  "checked": 1798812295,
   "ok": false
  },
  "b73ca763-15eb-41cc-b98c-ac35d75e7a61": {
@@ -946,12 +1595,22 @@
   "website": "https://www.radioguadalupellallagua.com/"
  },
  "b82efaec-e099-4823-adb8-23fd5eeee229": {
-  "checked": 1798202730,
+  "checked": 1798812291,
   "ok": false
  },
  "b9257541-f542-40b2-9067-64c9979b09e9": {
-  "checked": 1798202730,
+  "checked": 1798812291,
   "ok": false
+ },
+ "baca8ba2-d032-4a54-94aa-123cf7395b3d": {
+  "checked": 1798812282,
+  "color": "",
+  "cover_url": "",
+  "description": "Cerramos una etapa con gratitud. Gracias a cada lector, colaborador y artista que fue parte de Bloooz.",
+  "links": {},
+  "logo_url": "https://archive.org/download/radiostationlogos/Bolivia/bloooz-radio.png",
+  "ok": true,
+  "website": "https://bloooz.com/"
  },
  "bbd5e5ab-8f41-41ac-8750-e9fa30dbaf6d": {
   "checked": 1797028487,
@@ -963,8 +1622,47 @@
   "ok": true,
   "website": "https://radio-cristiana-bolivia.emisoras.net/"
  },
+ "c0992b59-6b47-4c66-bca8-b76ef75ecd94": {
+  "checked": 1798812296,
+  "color": "#08298a",
+  "cover_url": "",
+  "description": "",
+  "links": {
+   "tiktok": "https://www.tiktok.com/es/",
+   "whatsapp": "https://api.whatsapp.com/send?phone=59177140642&text=Hola, Quisiera saber sobre espacio radial y publicidad"
+  },
+  "logo_url": "",
+  "ok": true,
+  "website": "https://www.radioritmo98.com/"
+ },
+ "c0fe9f5c-0af5-42de-9e0a-4dbd745348f5": {
+  "checked": 1798812293,
+  "color": "",
+  "cover_url": "https://mizarfm.weebly.com/uploads/1/3/7/9/137995005/editor/mizarfmone500.png?1652034536",
+  "description": "MY SITE",
+  "links": {},
+  "logo_url": "",
+  "ok": true,
+  "website": "https://mizarfm.weebly.com/"
+ },
+ "c262b089-bc54-4778-921d-40d2395f6098": {
+  "checked": 1798812286,
+  "color": "#1556d8",
+  "cover_url": "https://radiocatolicacarisma.com/assets/img/marca/compartir-paloma.jpg",
+  "description": "Escucha en vivo desde Montero, Bolivia. Programación, noticias de la Iglesia y cómo ser parte de esta obra.",
+  "links": {
+   "facebook": "https://www.facebook.com/radiocatolicacarisma",
+   "instagram": "https://www.instagram.com/radiocarisma/",
+   "tiktok": "https://www.tiktok.com/@radiocarisma_",
+   "whatsapp": "https://wa.me/59178171471",
+   "youtube": "https://www.youtube.com/@radiocatolicacarisma"
+  },
+  "logo_url": "https://archive.org/download/radiostationlogos/Bolivia/radio-catolica-carisma.png",
+  "ok": true,
+  "website": "https://radiocatolicacarisma.com/"
+ },
  "c28ab73c-0075-49a0-b11d-8861c1637cf1": {
-  "checked": 1798202730,
+  "checked": 1798812291,
   "ok": false
  },
  "c4092678-29c3-4544-b67b-fa2b0b6dca28": {
@@ -997,8 +1695,21 @@
   "website": "https://fmlapaz.bo/en-vivo/"
  },
  "c5703c6b-2d90-4f22-af1a-d33d3cac8d97": {
-  "checked": 1798202730,
+  "checked": 1798812291,
   "ok": false
+ },
+ "c7458612-c942-4617-9888-de8d2372c534": {
+  "checked": 1798812288,
+  "color": "",
+  "cover_url": "https://www.radiobendecida.org/images/lk3y5n78e35p2i4tjw8eua633b2461wo.png",
+  "description": "Radio cristiana en Cochabamba Bolivia: escucha música de adoración, sermones inspiradores y alabanzas en vivo que llenan tu corazón de esperanza y fe.",
+  "links": {
+   "facebook": "https://www.facebook.com/profile.php?id=61590263234829",
+   "whatsapp": "https://wa.me/59168525547"
+  },
+  "logo_url": "https://archive.org/download/radiostationlogos/Bolivia/radio-la-iglesia-mas-bendecida.jpg",
+  "ok": true,
+  "website": "https://www.radiobendecida.org/"
  },
  "c7a0ea30-245c-4369-9f40-ece49d0fd245": {
   "checked": 1797765515,
@@ -1010,6 +1721,16 @@
   "ok": true,
   "website": "https://radiomegatv.com/"
  },
+ "c888cbc9-df63-493e-aa5a-4941afd8e9d2": {
+  "checked": 1798812282,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {},
+  "logo_url": "",
+  "ok": true,
+  "website": "https://radiodimensionfm1031.blogspot.com/"
+ },
  "c8b5a4ba-0fa1-4b58-845f-f7038dfae82a": {
   "checked": 1796276866,
   "color": "",
@@ -1019,6 +1740,16 @@
   "logo_url": "https://ui-avatars.com/api/?name=RadioRed+Ambana&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
   "ok": true,
   "website": "https://s02.transmissaodigital.com/"
+ },
+ "ca1f8d33-c2a8-4a84-ad18-56a12b3f8c9d": {
+  "checked": 1798812283,
+  "color": "",
+  "cover_url": "https://theme.webme.com/designs/clean/screen.jpg",
+  "description": "",
+  "links": {},
+  "logo_url": "https://archive.org/download/radiostationlogos/Bolivia/radio-purpura.jpg",
+  "ok": true,
+  "website": "https://purpurafm.es.tl/"
  },
  "ca8f85c2-464c-411a-a8b1-8507da3f6558": {
   "checked": 1797109885,
@@ -1039,6 +1770,21 @@
  "cb1fb8a2-99eb-457a-9628-04f7cba06958": {
   "checked": 1798373777,
   "ok": false
+ },
+ "cb96fe3a-148d-4b3c-a9cd-56a8a66ff01a": {
+  "checked": 1798812284,
+  "color": "",
+  "cover_url": "https://www.radioeducativa1003.com/wp-content/uploads/2024/10/cropped-edu512.png",
+  "description": "Noticias LANZAMIENTO OFICIAL DE EXPOCRUZ 2025 DEL 19 AL 28 DE SEPTIEMBRE junio 30, 2025 Infinix presenta el nuevo NOTE 50 PRO en colaboración de Design Works by BMW; la nueva era de la carga rápida y la tecnología de...",
+  "links": {
+   "facebook": "https://www.facebook.com/RadioEducativa1003",
+   "instagram": "https://www.instagram.com/radioeducativa1003",
+   "tiktok": "https://www.tiktok.com/@radioeducativa1003",
+   "whatsapp": "https://api.whatsapp.com/send?phone=59163418472"
+  },
+  "logo_url": "https://archive.org/download/radiostationlogos/Bolivia/radio-educativa.png",
+  "ok": true,
+  "website": "https://www.radioeducativa1003.com/"
  },
  "cbbc409c-bff4-4f59-a07a-5b690cb8ebc8": {
   "checked": 1797028482,
@@ -1082,6 +1828,10 @@
   "ok": true,
   "website": "https://qhana.com.bo/"
  },
+ "cef673cf-3909-4505-927d-88e40b0ee48b": {
+  "checked": 1798812282,
+  "ok": false
+ },
  "cf2ade19-a55c-4a7c-9a10-ee0b3f642057": {
   "checked": 1798724188,
   "color": "",
@@ -1097,11 +1847,25 @@
   "website": "https://radioadvenir.org/"
  },
  "cf886773-a75f-4df4-9265-94bb23dff7ca": {
-  "checked": 1798202730,
+  "checked": 1798812291,
+  "ok": false
+ },
+ "d022e5da-f099-40ad-85c0-6418d3cb034f": {
+  "checked": 1798812283,
+  "color": "",
+  "cover_url": "",
+  "description": "",
+  "links": {},
+  "logo_url": "https://archive.org/download/radiostationlogos/Bolivia/fm-energy.jpg",
+  "ok": true,
+  "website": "https://energy.boliviasitios.com/"
+ },
+ "d107a087-0232-4136-9170-51c8e05bcffe": {
+  "checked": 1798812294,
   "ok": false
  },
  "d59a6534-38a6-4626-ac01-e952b6f398ac": {
-  "checked": 1798202730,
+  "checked": 1798812282,
   "ok": false
  },
  "d72a4f57-f55b-4856-bdd1-dea4836c6e1e": {
@@ -1123,9 +1887,60 @@
   "ok": true,
   "website": "https://zeno.fm/"
  },
+ "d8c42d72-0108-4763-a16c-e966123f230b": {
+  "checked": 1798812290,
+  "color": "#ff5a00",
+  "cover_url": "https://www.rockpopradio.com/assets/logo.webp",
+  "description": "Escuchá Rock & Pop 87.5 FM en vivo. Rock, pop y la mejor música.",
+  "links": {
+   "facebook": "https://www.facebook.com/profile.php?id=61593267316396&locale=es_LA",
+   "tiktok": "https://tiktok.com/@rock.pop.bolivia",
+   "whatsapp": "https://wa.me/59171747909",
+   "youtube": "https://www.youtube.com/channel/UCDNKInK8P_H554v9amxoL4w"
+  },
+  "logo_url": "https://archive.org/download/radiostationlogos/Bolivia/rock-pop-87-5.jpg",
+  "ok": true,
+  "website": "https://www.rockpopradio.com/"
+ },
  "d8c798a1-0462-477c-bd3a-6012352d7185": {
   "checked": 1798286526,
   "ok": false
+ },
+ "d9e364b4-86e4-47d0-8275-6f04bd4138f8": {
+  "checked": 1798812296,
+  "color": "",
+  "cover_url": "https://sites.google.com/sitesv-images-rt/APXyLQe5B-sLZbLixm65pNSkbIoIaaGr4qUCkRz6HGTRZjo_EXGUcuQ8wJOAnQmw3mKmOUvdR1xhrj9zS2uerh9QmkMloMfKtrVI4XJ228ZZajOOW4J9k99VAi4ySDxybPW4g_xBq2Lq_1xUgXzOci19XEV7LkgKJphsCFGJvA35XgS6Rs7Pcvr_g6RHoy02qD0=w16383",
+  "description": "DISFRUTA DE LOS MEJORES ÉXITOS",
+  "links": {},
+  "logo_url": "https://sites.google.com/sitesv-images-rt/APXyLQchdBCrULSRUcc6ordrgWRRTz7OsZlfHMUpOev7qJzTltrbxoHqenmFq_e2qj52jaZVF4mcJ8ut1whSqLh9cQVq2lPvuWA6psRN3BAxxYLZWP0oHrvSVmM4kefvoXxBjQJeyRdWHvqgyl6zSqV8hZxkupvaFa-hgXQL01iGDVsP3tRz2lsyE3yMm9puO1CxPgraJj-1fgbH0E6NlnBflAzLXw",
+  "ok": true,
+  "website": "https://sites.google.com/view/radio-spacio-96-1-fm/principal"
+ },
+ "d9eb01dc-befd-4f01-b720-a14bfdb60266": {
+  "checked": 1798812288,
+  "color": "",
+  "cover_url": "",
+  "description": "Universidad Salesiana: Ofrecemos carreras y programas en diversas áreas como ingeniería, derecho, psicomotricidad, gastronomía y más. ¡Tu futuro empieza aquí!",
+  "links": {
+   "facebook": "https://www.facebook.com/universidadsalesianadebolivia",
+   "instagram": "https://instagram.com/usalesiana?lang=es",
+   "tiktok": "https://www.tiktok.com/search?q=universidad%20salesiana%20de%20bolivia&t=1726235842014",
+   "whatsapp": "https://api.whatsapp.com/send?phone=59178458937",
+   "youtube": "https://www.youtube.com/channel/UCi3srOpsjeCFR5K35oyh2AA?view_as=subscriber"
+  },
+  "logo_url": "https://archive.org/download/radiostationlogos/Bolivia/radio-salesiana.png",
+  "ok": true,
+  "website": "https://usalesiana.edu.bo/principal/es"
+ },
+ "da3452a2-52d6-4f59-8249-c6f1e6614048": {
+  "checked": 1798812287,
+  "color": "",
+  "cover_url": "https://www.radiorestauracion.org/images/9unvgyamskhbv08hhcgk89x9c3ryplik.png",
+  "description": "Escucha radio cristiana en Bolivia: alabanzas, himnos y mensajes bíblicos que llenan tu vida de paz y esperanza.",
+  "links": {},
+  "logo_url": "https://archive.org/download/radiostationlogos/Bolivia/radio-restauracion-del-espiritu-santo-potosi.jpg",
+  "ok": true,
+  "website": "https://www.radiorestauracion.org/"
  },
  "dbf22f7d-360c-4fba-9fe7-58e395d1ec1f": {
   "checked": 1796276866,
@@ -1138,8 +1953,23 @@
   "website": "https://emiteradio.com/login/index.php"
  },
  "dc20a729-0237-41ce-888f-3472a0038b4e": {
-  "checked": 1798202730,
+  "checked": 1798812282,
   "ok": false
+ },
+ "dc25a755-bd3b-4647-880e-ff09c5ca6502": {
+  "checked": 1798812287,
+  "color": "",
+  "cover_url": "",
+  "description": "Radio Concierto FM. Oruro, Bolivia",
+  "links": {
+   "facebook": "https://www.facebook.com/InstitutoConcierto/",
+   "tiktok": "https://www.tiktok.com/@radioconciertobolivia",
+   "whatsapp": "https://api.whatsapp.com/send?phone=59162816013&text=Hola%20RADIO%20CONCIERTO%20me%20gusta%20la%20cancion%20de:",
+   "youtube": "https://www.youtube.com/conciertotv"
+  },
+  "logo_url": "https://archive.org/download/radiostationlogos/Bolivia/radio-concierto.png",
+  "ok": true,
+  "website": "https://www.radioconciertofm.com/"
  },
  "dc47a868-4b77-4045-99b1-74d0424df7f0": {
   "checked": 1797028486,
@@ -1155,7 +1985,7 @@
   "website": "https://urbana.com.bo/"
  },
  "dd021861-0090-4d98-b95d-160ec5d675a6": {
-  "checked": 1798202730,
+  "checked": 1798812282,
   "ok": false
  },
  "de3c5d03-22fc-4e81-81ea-97b422791bee": {
@@ -1210,8 +2040,18 @@
   "ok": true,
   "website": "https://radio.radiobolivia.net/login"
  },
+ "e319e31a-30bb-4f60-976b-a212099e139a": {
+  "checked": 1798812292,
+  "color": "",
+  "cover_url": "",
+  "description": "Radio de música electrónica 24/7 desde Bolivia: DJ Academy gratis, glosario, géneros, historia del rave y Escenario Abierto para DJs y productores.",
+  "links": {},
+  "logo_url": "",
+  "ok": true,
+  "website": "https://djincradio.com/"
+ },
  "e3c6e013-0019-40cd-aade-c6dbefef8575": {
-  "checked": 1798202730,
+  "checked": 1798812283,
   "ok": false
  },
  "e5e6d25d-a622-480e-9bf1-68b280607782": {
@@ -1223,6 +2063,16 @@
   "logo_url": "https://ui-avatars.com/api/?name=Oxigeno%2FRadio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
   "ok": true,
   "website": "https://oxigenofm.jimdofree.com"
+ },
+ "e64a4d9c-f6ad-499d-8e52-b3b15f99a63b": {
+  "checked": 1798812282,
+  "color": "",
+  "cover_url": "",
+  "description": "CONTACTOS A CEL.68088130-74064673",
+  "links": {},
+  "logo_url": "",
+  "ok": true,
+  "website": "https://radiowinayqhana.blogspot.com/"
  },
  "e6c16e35-2ab3-4f75-a915-f3fcabaa6f68": {
   "checked": 1798286526,
@@ -1241,7 +2091,7 @@
   "website": "https://www.radioconstelacionbolivia.com/"
  },
  "e88bd957-8f3e-4082-8c67-a1b29348442e": {
-  "checked": 1798202730,
+  "checked": 1798812291,
   "ok": false
  },
  "e8e66954-c8c6-4463-9ea2-6731839ede70": {
@@ -1259,7 +2109,7 @@
   "website": "https://emiteradio.com/login/index.php"
  },
  "ec26df8a-42ab-497f-bea7-0461fd657adc": {
-  "checked": 1798202730,
+  "checked": 1798812282,
   "ok": false
  },
  "ef19b711-37b6-4dbb-9820-cb8c3f7a5bc3": {
@@ -1335,6 +2185,45 @@
   "ok": true,
   "website": "https://zeno.fm/radio/24dejulio/"
  },
+ "f803f9fe-4c64-4576-b9a6-3a0caabd7e87": {
+  "checked": 1798812285,
+  "color": "#30d338",
+  "cover_url": "",
+  "description": "Liberacion Radio Tv - Oruro",
+  "links": {
+   "facebook": "https://www.facebook.com/Liberaci%C3%B3n-Radio-Tv-FM-1009-2189097824506783/"
+  },
+  "logo_url": "https://archive.org/download/radiostationlogos/Bolivia/liberacion-radio-tv.png",
+  "ok": true,
+  "website": "https://liberacionradiotv.com/"
+ },
+ "f99b803f-4e4a-4421-bb83-58c2807132e4": {
+  "checked": 1798812289,
+  "color": "#c77a9a",
+  "cover_url": "https://mision.alfasistemas.com/img/1024.png",
+  "description": "radio, mision, 107.2, oruro, bolivia, alfa, sistemas, online, hd, cristiana.",
+  "links": {
+   "facebook": "https://www.facebook.com/IDMBTagareteOruro",
+   "twitter": "https://twitter.com/alfasistemasbo",
+   "whatsapp": "https://wa.me/59172482682"
+  },
+  "logo_url": "https://archive.org/download/radiostationlogos/Bolivia/radio-la-mision.jpg",
+  "ok": true,
+  "website": "https://mision.alfasistemas.com/"
+ },
+ "fbdee6c0-62bd-46d3-a505-6a418a226d56": {
+  "checked": 1798812283,
+  "color": "#e8a33d",
+  "cover_url": "https://ondaretroclasicos.radio.com.bo/assets/og-image.jpg",
+  "description": "Escucha Radio Online Onda Retro Clasicos, musica de los años 70, 80 y 90. Descarga nuestra app para Android . Escucha nuestros programas diarios",
+  "links": {
+   "facebook": "https://www.facebook.com/ONDA-RETRO-Bolivia-Cl%C3%A1sicos-317121528912063/",
+   "whatsapp": "https://wa.me/59177225002"
+  },
+  "logo_url": "https://archive.org/download/radiostationlogos/Bolivia/onda-retro-clasicos.jpg",
+  "ok": true,
+  "website": "https://ondaretroclasicos.radio.com.bo/"
+ },
  "fbf15cba-dfde-4bce-bc70-8f556154924e": {
   "checked": 1797028483,
   "color": "",
@@ -1357,6 +2246,16 @@
   "ok": true,
   "website": "https://zeno.fm/radio/radio-supermixj/"
  },
+ "fda5b30e-eafc-4ead-adc7-94c4be6d94ac": {
+  "checked": 1798812292,
+  "color": "",
+  "cover_url": "https://codigowm.com/wp-content/uploads/2025/08/slide1-1068x601-1.png",
+  "description": "Explora la mejor selección de Radio en linea y disfruta de tus programas favoritos en cualquier momento.",
+  "links": {},
+  "logo_url": "https://codigowm.com/wp-content/uploads/2025/08/cropped-w-150x150-1-180x180.png",
+  "ok": true,
+  "website": "https://codigowm.com"
+ },
  "ffece55e-4507-4ce8-9cc3-cc5482570ed4": {
   "checked": 1798553257,
   "ok": false
@@ -1374,15 +2273,19 @@
   "ok": true,
   "website": "https://www.studio94.com.bo/"
  },
- "rg-0D9tQQZC": {
-  "checked": 1797028491,
+ "rg-19j7szQa": {
+  "checked": 1798812296,
   "color": "",
   "cover_url": "",
   "description": "",
-  "links": {},
+  "links": {
+   "facebook": "https://www.facebook.com/Radio-Integraci%C3%B3n-640-AM-524275041268579",
+   "twitter": "https://twitter.com/integracion640",
+   "youtube": "https://www.youtube.com/channel/UCTFFjnbcYyU0trRtDB7KBag"
+  },
   "logo_url": "",
   "ok": true,
-  "website": "https://radiodimensionfm1031.blogspot.com"
+  "website": "https://www.radiointegracion.com"
  },
  "rg-2TggHcdB": {
   "checked": 1798286526,
@@ -1418,22 +2321,6 @@
   "ok": true,
   "website": "https://radiodj1071.com"
  },
- "rg-91EvcAwS": {
-  "checked": 1797028490,
-  "color": "#1556d8",
-  "cover_url": "https://radiocatolicacarisma.com/assets/img/marca/compartir-paloma.jpg",
-  "description": "Escucha en vivo desde Montero, Bolivia. Programación, noticias de la Iglesia y cómo ser parte de esta obra.",
-  "links": {
-   "facebook": "https://www.facebook.com/radiocatolicacarisma",
-   "instagram": "https://www.instagram.com/radiocarisma/",
-   "tiktok": "https://www.tiktok.com/@radiocarisma_",
-   "whatsapp": "https://wa.me/59178171471",
-   "youtube": "https://www.youtube.com/@radiocatolicacarisma"
-  },
-  "logo_url": "https://radiocatolicacarisma.com/assets/img/marca/icono-v2-180.png",
-  "ok": true,
-  "website": "https://radiocatolicacarisma.com/"
- },
  "rg-C4Euo8Vv": {
   "checked": 1797193908,
   "color": "",
@@ -1449,28 +2336,6 @@
   "logo_url": "https://radiodeseo.com/wp-content/uploads/2018/06/cropped-r-deseo-180x180.png",
   "ok": true,
   "website": "https://radiodeseo.com/"
- },
- "rg-FkDKi4mM": {
-  "checked": 1797028490,
-  "color": "",
-  "cover_url": "https://electraradio.weebly.com/uploads/1/2/5/8/125836261/editor/e-logo-2.png?1664120370",
-  "description": "BIENVENIDOS",
-  "links": {
-   "facebook": "https://www.facebook.com/ELECTRARadioDance/"
-  },
-  "logo_url": "",
-  "ok": true,
-  "website": "https://electraradio.weebly.com"
- },
- "rg-FxQsCCcJ": {
-  "checked": 1797028489,
-  "color": "",
-  "cover_url": "",
-  "description": "",
-  "links": {},
-  "logo_url": "",
-  "ok": true,
-  "website": "https://energy.boliviasitios.com"
  },
  "rg-GcUE049D": {
   "checked": 1797028491,
@@ -1492,16 +2357,6 @@
   "ok": true,
   "website": "https://www.audiokiss.com/"
  },
- "rg-JDD4JiK2": {
-  "checked": 1797028488,
-  "color": "",
-  "cover_url": "",
-  "description": "",
-  "links": {},
-  "logo_url": "",
-  "ok": true,
-  "website": "https://7voces.wixsite.com/radio-7-voces-plus"
- },
  "rg-JjdWc77c": {
   "checked": 1798469935,
   "ok": false
@@ -1515,38 +2370,6 @@
   "logo_url": "",
   "ok": true,
   "website": "https://radiovozdeesperanza.wixsite.com/vozdeesperanzaradio"
- },
- "rg-JxpbtXC8": {
-  "checked": 1797028487,
-  "color": "",
-  "cover_url": "https://zeno.fm/_og/d/c_Entity,title_Listen+to+La+Mega+97.3,subtitle_General,image_~aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJQ3c0WWVxN2drTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ3dvWUdVMFFzTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTczNDY4ODU4NzAwMA,p_Ii9yYWRpby9sYS1tZWdhLTk3My8i,s_RNhUvUbLHVPRoPXp.png",
-  "description": "Tune in to La Mega 97.3 and enjoy the best of Spanish (Bolivia) General radio. Stream live broadcasts, catch up on past episodes, and stay updated with the latest news and announcements.",
-  "links": {
-   "facebook": "https://www.facebook.com/lamega97.3fm/"
-  },
-  "logo_url": "https://zeno.fm/apple-touch-icon.png",
-  "ok": true,
-  "website": "https://zeno.fm/radio/la-mega-973/"
- },
- "rg-KDOGKaWO": {
-  "checked": 1797028491,
-  "color": "",
-  "cover_url": "https://zeno.fm/_og/d/c_Entity,title_Listen+to+Bartolina+TV,subtitle_General,image_~aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvOGYzMWEyYWUtMzY2MS00MjMxLWE3ODUtNzY4ZWI4YzhmNzMyL2ltYWdlLz91PTE2ODUxNDA1MTgwMDA,p_Ii9yYWRpby9iYXJ0b2xpbmEtdHYvIg,s_q8LvLUfl95HpHWQZ.png",
-  "description": "Tune in to Bartolina TV and enjoy the best of General radio. Stream live broadcasts, catch up on past episodes, and stay updated with the latest news and announcements.",
-  "links": {},
-  "logo_url": "https://zeno.fm/apple-touch-icon.png",
-  "ok": true,
-  "website": "https://zeno.fm/radio/bartolina-tv/"
- },
- "rg-LBfuSOOq": {
-  "checked": 1798116850,
-  "color": "",
-  "cover_url": "https://www.radioguadalupellallagua.com/assets/redes.png",
-  "description": "Las Mejores Radios del Momento",
-  "links": {},
-  "logo_url": "https://www.radioguadalupellallagua.com/assets/favicon.png",
-  "ok": true,
-  "website": "https://www.radioguadalupellallagua.com"
  },
  "rg-Mjcxav5K": {
   "checked": 1797028492,
@@ -1648,16 +2471,6 @@
   "ok": true,
   "website": "https://topcamiri.rtvenvivo.com"
  },
- "rg-Uvz0Cr_q": {
-  "checked": 1797765515,
-  "color": "",
-  "cover_url": "",
-  "description": "",
-  "links": {},
-  "logo_url": "",
-  "ok": true,
-  "website": "https://radioatipiri.com"
- },
  "rg-WwhFfa8m": {
   "checked": 1798116850,
   "color": "",
@@ -1700,10 +2513,6 @@
   "ok": true,
   "website": "https://transamericana.com/"
  },
- "rg-e0blGU5L": {
-  "checked": 1798286526,
-  "ok": false
- },
  "rg-ew7wWBdd": {
   "checked": 1797028488,
   "color": "",
@@ -1745,29 +2554,15 @@
   "ok": true,
   "website": "https://radiogigantecbba.com"
  },
- "rg-gKOm0BRp": {
-  "checked": 1796750471,
+ "rg-gpj57rZK": {
+  "checked": 1798812296,
   "color": "",
   "cover_url": "",
-  "description": "La super Sabrosona de \"Montero\"",
-  "links": {
-   "facebook": "https://www.facebook.com/javierespinozaguzman?ref=bookmarks"
-  },
-  "logo_url": "https://radioturbomixmontero.com/templates/untitled/images/designer/7a6bf695dd31e6da761c9ead91705a7e_ICONODEAPP512.png",
+  "description": "app indoamerica",
+  "links": {},
+  "logo_url": "https://www.indoamericalaradio.com/icon-192x192.png",
   "ok": true,
-  "website": "https://radioturbomixmontero.com"
- },
- "rg-gfWgP--x": {
-  "checked": 1797028491,
-  "color": "",
-  "cover_url": "",
-  "description": "",
-  "links": {
-   "facebook": "https://www.facebook.com/RadioImpactoBolivia"
-  },
-  "logo_url": "https://impactobolivia.com/wp-content/uploads/2023/05/impacto.png",
-  "ok": true,
-  "website": "https://impactobolivia.com"
+  "website": "https://www.indoamericalaradio.com"
  },
  "rg-hqmodV7S": {
   "checked": 1797028488,
@@ -1814,16 +2609,6 @@
   "ok": true,
   "website": "https://grupocentro.com.bo"
  },
- "rg-lJTZeyiD": {
-  "checked": 1797765515,
-  "color": "",
-  "cover_url": "https://codigowm.com/wp-content/uploads/2025/08/slide1-1068x601-1.png",
-  "description": "Explora la mejor selección de Radio en linea y disfruta de tus programas favoritos en cualquier momento.",
-  "links": {},
-  "logo_url": "https://codigowm.com/wp-content/uploads/2025/08/cropped-w-150x150-1-180x180.png",
-  "ok": true,
-  "website": "https://codigowm.com"
- },
  "rg-mNsHi7dI": {
   "checked": 1797028492,
   "color": "",
@@ -1863,6 +2648,10 @@
   "logo_url": "https://www.radioshowbolivia.com/assets/logo.png",
   "ok": true,
   "website": "https://www.radioshowbolivia.com"
+ },
+ "rg-x3ffCyI2": {
+  "checked": 1798812296,
+  "ok": false
  },
  "rg-yKNCVhBN": {
   "checked": 1797028489,
